@@ -11334,6 +11334,50 @@
       "ENTREPUERTA METALICA"
     ]
   },
+  "2ea32d5861f055a54b604d3e5c46b5ea": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390583.zip"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 10:50:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "2ea32d5861f055a54b604d3e5c46b5ea",
+    "informe": "informes/2ea32d5861f055a54b604d3e5c46b5ea.md",
+    "keyword": "aluminio + nylon + pvc",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ASSE - Administración de los Servicios de Salud del Estado",
+    "primera_deteccion": "2026-11-30T14:18:11",
+    "que_es": "Licitación de ASSE - Administración de los Servicios de Salud del Estado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «presión, cara interior brillante con laca termosellante a PVC para blíster, impreso en huecograbado. Ancho de la bobina»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 2434/2026",
+    "ultima_actualizacion": "2026-11-30T14:18:11",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390583",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "PERFIL U DE ALUMINIO",
+      "CAMINERO DE PVC"
+    ]
+  },
   "2eb06e50f7cb91a3268b2021bd97ed1b": {
     "cambio_detectado": false,
     "categorias": [
@@ -40248,6 +40292,75 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "arce-municipal:i506972": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-11-26",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i506972",
+    "informe": "informes/arce-municipal_i506972.md",
+    "keyword": "vinilo pegado",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-11-30T14:27:28",
+    "que_es": "Licitación de Intendencia de Canelones — busca Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"vinilo\": «recioUMItem Detalle de Suministros 1 un12300-0001 CARTEL EN VINILO20 2 un67845-0002 IMPRESION DE VINILO (iva basico)100 Subtot»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 2258/2026",
+    "ultima_actualizacion": "2026-11-30T14:27:28",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i506972",
+    "ya_adjudicados": [
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO",
+      "PAPEL VINILO",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "arce-municipal:i507241": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-11-30",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507241",
+    "informe": "informes/arce-municipal_i507241.md",
+    "keyword": "moldura + molduras",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-11-30T14:27:21",
+    "que_es": "Licitación de Intendencia de Canelones — busca Accesorios de instalación. Menciona \"moldura\": «stitucionalesqueutilizalaintendenciadeCanelones. LasmoldurasysalientessepintaránconungrisoscuroasimilablealS»",
+    "score": 21,
+    "simbolo": "★",
+    "titulo": "Compra Directa 2284/2026",
+    "ultima_actualizacion": "2026-11-30T14:27:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507241",
+    "ya_adjudicados": []
+  },
   "b01bdcc16ebff2c607c0b578da05512d": {
     "cambio_detectado": false,
     "categorias": [
@@ -42655,6 +42768,39 @@
     "ya_adjudicados": [
       "ZOCALO EN MDF"
     ]
+  },
+  "b9642f72fa3d0dc55d6823d90132be8b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "contenedores_modulares"
+    ],
+    "categorias_etiquetas": [
+      "Contenedores habitables, garitas y módulos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1378766.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 09:10:25",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "b9642f72fa3d0dc55d6823d90132be8b",
+    "informe": "informes/b9642f72fa3d0dc55d6823d90132be8b.md",
+    "keyword": "baños químicos",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "05/2026",
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-11-30T14:24:46",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Contenedores habitables, garitas y módulos. Menciona \"baños químicos\": «OBJETO: “Arrendamiento y mantenimiento de hasta 7 baños químicos, los cuales se distribuirán en los servicios donde contamo»",
+    "score": 1,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 5/2026",
+    "ultima_actualizacion": "2026-11-30T14:24:46",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378766",
+    "ya_adjudicados": []
   },
   "ba0ab7cd5ab9ed58c7b58bf2f6148145": {
     "cambio_detectado": false,
@@ -54874,6 +55020,35 @@
       "CAMINERO DE PVC",
       "CAMINERO DE ACRILICO"
     ]
+  },
+  "f2817bc142167f2b4efaaa604926694c": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1390385.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 10:40:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "f2817bc142167f2b4efaaa604926694c",
+    "informe": "informes/f2817bc142167f2b4efaaa604926694c.md",
+    "keyword": "poliuretano + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Hospital de Clínicas (UDELAR)",
+    "primera_deteccion": "2026-11-30T14:18:19",
+    "que_es": "Licitación de Hospital de Clínicas (UDELAR) — busca ninguna coincidencia directa de categoría. Texto disponible: «Normas que regulan el presente llamado  Apertura electrónica: Decreto Nº142/018 de 14 de mayo de 2018.  TOCAF: Decreto Nº 150/012 de 11 de junio de 2012, modificativas y concordantes.  Acceso a la información pública: Ley N° 18.381 de 17 de octubre de 2008, modificativa Ley Nº 19.178 de 27 de dic…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Licitación Pública 472027/2026",
+    "ultima_actualizacion": "2026-11-30T14:18:19",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390385",
+    "ya_adjudicados": []
   },
   "f28cd8d0c3eab87a665e31d1b879a11b": {
     "cambio_detectado": false,
