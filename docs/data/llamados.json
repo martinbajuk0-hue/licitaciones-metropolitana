@@ -28206,6 +28206,53 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371094",
     "ya_adjudicados": []
   },
+  "7d9d736de0034709a8866e9a80ab3572": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1390752.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": "2026-12-28",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 14:10:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "7d9d736de0034709a8866e9a80ab3572",
+    "informe": "informes/7d9d736de0034709a8866e9a80ab3572.md",
+    "keyword": "alfombra + alfombras + fibra de vidrio",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "19-26",
+    "organismo": "UDELAR - Universidad de la República",
+    "primera_deteccion": "2026-11-30T23:16:39",
+    "que_es": "Licitación de UDELAR - Universidad de la República — busca Alfombras, Material mencionado (revisar contexto), apertura 2026-12-28. Menciona \"alfombra\": «gulable en altura eléctrico asiento trasero rebatible 60;40 alfombras originales luces automáticas Seguridad freno: discos delan»",
+    "score": 28,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 19/2026",
+    "ultima_actualizacion": "2026-11-30T23:16:39",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390752",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "COLOCACION DE ALFOMBRA",
+      "ALFOMBRA DE GOMA",
+      "ALFOMBRA DE FIELTRO",
+      "ALFOMBRA DE LANA",
+      "ALFOMBRA BOUCLE",
+      "REPARACION DE ALFOMBRA",
+      "LIMPIEZA DE ALFOMBRA",
+      "ALFOMBRA ATRAPA POLVO",
+      "VARILLA DE BRONCE PARA ALFOMBRA",
+      "ALFOMBRA DE YUTE"
+    ]
+  },
   "7daef6190fe4a0926e968ee53a86e1ef": {
     "cambio_detectado": false,
     "categorias": [
@@ -40292,6 +40339,37 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "arce-municipal:i506955": {
+    "cambio_detectado": false,
+    "categorias": [
+      "contenedores_modulares"
+    ],
+    "categorias_etiquetas": [
+      "Contenedores habitables, garitas y módulos"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-11-26",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "arce-municipal:i506955",
+    "informe": "informes/arce-municipal_i506955.md",
+    "keyword": "contenedor habitable",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-11-30T23:23:43",
+    "que_es": "Licitación de Intendencia de Canelones — busca Contenedores habitables, garitas y módulos. Menciona \"contenedor habitable\": «Cantidad PrecioUMItem Detalle de Suministros 1 un11953-0004 CONTENEDOR HABITABLE1 Subtotal IVA Total Observaciones: - Para adjudicar es impr»",
+    "score": 17,
+    "simbolo": "★",
+    "titulo": "Compra Directa 2254/2026",
+    "ultima_actualizacion": "2026-11-30T23:23:43",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i506955",
+    "ya_adjudicados": []
+  },
   "arce-municipal:i506972": {
     "cambio_detectado": false,
     "categorias": [
@@ -43553,6 +43631,39 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "bc85f1d376e681e17bae00cb23ecbc5d": {
+    "cambio_detectado": false,
+    "categorias": [
+      "contenedores_modulares"
+    ],
+    "categorias_etiquetas": [
+      "Contenedores habitables, garitas y módulos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390854.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 16:35:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "bc85f1d376e681e17bae00cb23ecbc5d",
+    "informe": "informes/bc85f1d376e681e17bae00cb23ecbc5d.md",
+    "keyword": "baños químicos",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Desarrollo Social (MIDES)",
+    "primera_deteccion": "2026-11-30T23:09:57",
+    "que_es": "Licitación de Ministerio de Desarrollo Social (MIDES) — busca Contenedores habitables, garitas y módulos. Menciona \"baños químicos\": «, recreativo, participativo y comunitario Arrendamiento de baños químicos. 5k INJU”, así como las restantes normas que rigen la contr»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 334/2026",
+    "ultima_actualizacion": "2026-11-30T23:09:57",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390854",
+    "ya_adjudicados": []
+  },
   "bcaf3ab7ac113c19779ee1154873beb4": {
     "cambio_detectado": false,
     "categorias": [
@@ -44450,6 +44561,48 @@
       "GOMA DE LATEX 1.5 ESPESOR 3 MM",
       "GOMA NATURAL EN PLANCHA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "c1aedc2e2c70ba3195f7ac82bb4bf8aa": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390658.pdf"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": "2026-12-03",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 11:45:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "c1aedc2e2c70ba3195f7ac82bb4bf8aa",
+    "informe": "informes/c1aedc2e2c70ba3195f7ac82bb4bf8aa.md",
+    "keyword": "acero inoxidable + poliester + pvc",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ASSE - Administración de los Servicios de Salud del Estado",
+    "primera_deteccion": "2026-11-30T23:23:20",
+    "que_es": "Licitación de ASSE - Administración de los Servicios de Salud del Estado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos, apertura 2026-12-03. Menciona \"pvc\": «CHILLA ESPÁTULA) UNIDAD 20 unidades 2 SONDA NASOGASTRICA DE PVC / (VARIANTE: DIÁMETRO X LONGITUD 18 X 100) UNIDAD 20 unid»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 19875/2026",
+    "ultima_actualizacion": "2026-11-30T23:23:20",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390658",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC"
     ]
   },
   "c1c956425b36f6a39a907aa26f27f1d1": {
@@ -53446,6 +53599,84 @@
       "PLANCHA DE GOMA EVA",
       "ZOCALO EN MDF",
       "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "ec86bb1d580e5259f0e89e8688dcdaa6": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "errores_comunes",
+      "marcas",
+      "materiales",
+      "pisos_flotantes",
+      "pisos_madera",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Marca de mercado mencionada",
+      "Material mencionado (revisar contexto)",
+      "Pisos de madera",
+      "Pisos flotantes/laminados",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390856.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 30 Nov 2026 16:35:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "ec86bb1d580e5259f0e89e8688dcdaa6",
+    "informe": "informes/ec86bb1d580e5259f0e89e8688dcdaa6.md",
+    "keyword": "acero inoxidable + aluminio + baldosa",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "123.474",
+    "organismo": "UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas",
+    "primera_deteccion": "2026-11-30T23:09:55",
+    "que_es": "Licitación de UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas — busca Abreviatura técnica del rubro, Accesorios de instalación, Marca de mercado mencionada, Material mencionado (revisar contexto), Pisos de madera, Pisos flotantes/laminados, Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «to en baño/cocina desde aparatos o mesada hasta columna en PVC de acuerdo a reglamentación municipal vigente y manuales d»",
+    "score": 39,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 167626/2026",
+    "ultima_actualizacion": "2026-11-30T23:09:55",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390856",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "ALFOMBRA DE GOMA",
+      "BALDOSA LISA",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PISO MODULAR DE PVC",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "PISO DE GOMA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "CAMINERO DE GOMA",
+      "TAPAJUNTAS",
+      "PERFIL U DE ALUMINIO",
+      "BALDOSA VINILICA",
+      "BALDOSA DE GOMA",
+      "COLOCACION DE ZOCALO",
+      "PLANCHA DE GOMA EVA",
+      "ZOCALO EN MDF",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
       "GOMA NATURAL EN PLANCHA",
       "REPARACION DE PISO DE MADERA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
