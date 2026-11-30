@@ -23,6 +23,7 @@ from datetime import datetime
 from html import escape as escapar_html
 
 import requests
+from bs4 import BeautifulSoup
 
 import analyzer
 import catalogo
@@ -525,6 +526,215 @@ def obtener_licitaciones(vistos: dict | None = None) -> list[dict]:
         print(f"RSS también falló: {e}")
 
     return licitaciones
+
+
+# ─── Fetch adicional: llamados de Montevideo/Canelones fuera del feed OCDS ──
+
+# 2026-11-30: investigando por qué la Compra Directa D201226/2026
+# (Intendencia de Montevideo, Centro de Fotografía, "Retiro de fieltro
+# actual, suministro y colocación de nueva moquette") nunca apareció en el
+# mail pese a que el título contiene "moquette" literal, se confirmó
+# directamente contra comprasestatales.gub.uy que el llamado NUNCA estuvo
+# en el feed OCDS/RSS que lee obtener_licitaciones() de arriba (ni el id, ni
+# "moquette", ni "D201226" aparecen en absoluto en el feed mensual; tampoco
+# existe un release llamado-507206 ni aclar_llamado-507206-0 en
+# /ocds/release/<id>). La ficha humana de ARCE para este llamado usa un
+# patrón de URL distinto a todos los demás llamados que SÍ llegan por el
+# feed: /consultas/detalle/mostrar-llamado/1/id/i507206 (prefijo "i" en el
+# id), contra el habitual /consultas/detalle/id/<número plano>.
+#
+# Medido en vivo contra el buscador público de ARCE (19 incisos de
+# Intendencias + una muestra de ministerios/entes): ese prefijo "i" resultó
+# ser el 90%+ (124/137) de TODO lo publicado por Intendencia de Montevideo
+# vigente al momento de la medición, y el 100% (20/20) de lo publicado por
+# Intendencia de Canelones — las dos únicas de las 19 Intendencias con este
+# patrón. Las otras 17, y los organismos nacionales muestreados, usan el
+# sistema estándar de ARCE con id numérico plano, que SÍ llega al feed
+# OCDS/RSS sin problema. Conclusión (ver claude/monitor_pipeline_estado.md
+# del proyecto de Claude, sección "2026-11-30", para el detalle completo de
+# la medición): Montevideo y Canelones publican la gran mayoría de sus
+# propios llamados a través de un sistema municipal propio que ARCE
+# espeja en su buscador público pero que NO pasa por la API/feed de datos
+# estructurados — un blind spot real de cobertura, no un bug de palabras
+# clave (el título de este caso real matcheaba "moquette" sin ambigüedad).
+#
+# Fix: esta sección barre el BUSCADOR PÚBLICO (HTML, no la API/feed) de
+# esos dos incisos, filtrando solo los ids con prefijo "i" (los numéricos
+# de esos mismos incisos ya llegan por el feed OCDS/RSS — incluirlos acá
+# los duplicaría). Para el resto del pipeline estos llamados son
+# indistinguibles de cualquier otro: entran al mismo dict `lic` y al mismo
+# loop de main() (vistos, relevancia, lectura de pliego, scoring, catálogo,
+# email) sin ningún camino especial.
+
+INCISOS_CON_SISTEMA_PROPIO = {
+    98: "Intendencia de Montevideo",
+    81: "Intendencia de Canelones",
+}
+
+MAX_PAGINAS_BUSCADOR_MUNICIPAL = 30
+
+
+def _parsear_fecha_arce(fecha_dd_mm_aaaa: str) -> str:
+    """'27/11/2026' -> '2026-11-27'. Cadena vacía si no matchea el formato
+    esperado (fail-open: el resto del pipeline ya trata lic["fecha"] vacío
+    como "no identificado" sin romperse — ver _fecha_lic_a_iso())."""
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", fecha_dd_mm_aaaa.strip())
+    if not m:
+        return ""
+    dia, mes, anio = m.groups()
+    return f"{anio}-{mes}-{dia}"
+
+
+def _ids_i_vigentes(inciso: int) -> list[str]:
+    """Todos los ids con prefijo 'i' (ej. 'i507206') listados como
+    "vigentes" (recepción de ofertas todavía abierta) para este inciso,
+    recorriendo todas las páginas del buscador público de ARCE.
+
+    tipo-doc/C/filtro-cat/CAT: filtro verificado manualmente en el
+    buscador (comprasestatales.gub.uy/consultas/buscar) que trae TODOS los
+    tipos de llamado (Licitación Pública/Abreviada, Compra Directa,
+    Concurso de Precios, etc.), no uno solo — así que esto no se limita a
+    "Compra Directa" pese a que el caso real que disparó el fix era uno.
+    """
+    ids: list[str] = []
+    for pagina in range(1, MAX_PAGINAS_BUSCADOR_MUNICIPAL + 1):
+        url = (
+            f"https://www.comprasestatales.gub.uy/consultas/buscar/tipo-pub/VIG/inciso/{inciso}/tipo-doc/C/filtro-cat/CAT"
+            if pagina == 1
+            else f"https://www.comprasestatales.gub.uy/consultas/index/page/{pagina}/tipo-pub/VIG/inciso/{inciso}/tipo-doc/C/filtro-cat/CAT"
+        )
+        try:
+            r = requests.get(url, headers=parser_mod.HEADERS, timeout=20)
+            r.raise_for_status()
+        except Exception as e:  # noqa: BLE001
+            print(f"  Buscador municipal (inciso {inciso}, página {pagina}): error al descargar: {e}")
+            break
+
+        encontrados = re.findall(r"/id/(i\d+)", r.text)
+        if not encontrados:
+            break
+
+        hubo_nuevos = False
+        for id_ in encontrados:
+            if id_ not in ids:
+                ids.append(id_)
+                hubo_nuevos = True
+        if pagina > 1 and not hubo_nuevos:
+            # Red de seguridad: si el sitio repite la última página en vez
+            # de devolver una vacía al pasarse del total, esto corta el
+            # loop en vez de seguir pidiendo páginas idénticas hasta
+            # MAX_PAGINAS_BUSCADOR_MUNICIPAL.
+            break
+    return ids
+
+
+def _detalle_llamado_sistema_propio(id_: str, organismo: str) -> dict:
+    """Descarga la ficha humana de ARCE para un id con prefijo 'i' y
+    extrae lo poco que esta página SÍ expone de forma estructurada (tipo +
+    número de llamado, objeto, fecha de publicación). Nunca inventa: lo
+    que no se encuentra queda vacío ("" / listas vacías) y el llamado se
+    procesa igual — organismo/fechas/relevancia pueden terminar de
+    resolverse más abajo leyendo el pliego real (ver es_relevante() y
+    _leer_pliego(), que ya sabe caer a parser_mod.extraer_pliego(lic["url"])
+    cuando lic["documentos"] viene vacío, igual que el fallback RSS plano).
+
+    Trabaja sobre texto aplanado (BeautifulSoup.get_text(), como ya hace
+    resultados.py para esta misma familia de páginas de ARCE) en vez de
+    sobre la estructura HTML exacta — más tolerante a cambios de
+    maquetación que no toquen el contenido en sí.
+    """
+    url = f"https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/{id_}"
+    resultado = {"url": url, "tipo_y_numero": id_, "objeto": "", "fecha_publicacion": ""}
+
+    try:
+        r = requests.get(url, headers=parser_mod.HEADERS, timeout=20)
+        r.raise_for_status()
+    except Exception as e:  # noqa: BLE001
+        print(f"  Ficha de {id_} ({organismo}): error al descargar: {e}")
+        return resultado
+
+    soup = BeautifulSoup(r.text, "html.parser")
+    texto_plano = soup.get_text(" ", strip=True)
+
+    h2 = soup.find("h2")
+    h2_texto = h2.get_text(strip=True) if h2 else ""
+    # "Compra Directa D201226/2026 Intendencia de Montevideo | Intendencia
+    # de Montevideo" -> primera mitad antes del "|", organismo sacado del
+    # final (ya lo conocemos por INCISOS_CON_SISTEMA_PROPIO, no hace falta
+    # adivinar qué tipos de llamado existen para separarlo del número).
+    primera_parte = h2_texto.split("|")[0].strip()
+    tipo_y_numero = re.sub(rf"\s*{re.escape(organismo)}\s*$", "", primera_parte).strip()
+    resultado["tipo_y_numero"] = tipo_y_numero or id_
+
+    lineas = [l.strip() for l in soup.get_text("\n", strip=True).split("\n") if l.strip()]
+    idx_apertura = next(
+        (i for i, linea in enumerate(lineas) if linea.lower().startswith("recepción de ofertas hasta")),
+        None,
+    )
+    if idx_apertura is not None:
+        for j in range(idx_apertura - 1, -1, -1):
+            # Se saltea la(s) línea(s) de encabezado repetidas (el h2
+            # suele aparecer duplicado en el HTML real, una visible y otra
+            # para lectores de pantalla) hasta encontrar la primera línea
+            # distinta: el objeto del llamado.
+            if lineas[j] not in (h2_texto, primera_parte) and lineas[j] != resultado["tipo_y_numero"]:
+                resultado["objeto"] = lineas[j]
+                break
+
+    m_pub = re.search(r"Fecha Publicaci[óo]n:\s*(\d{2}/\d{2}/\d{4})", texto_plano)
+    if m_pub:
+        resultado["fecha_publicacion"] = _parsear_fecha_arce(m_pub.group(1))
+
+    return resultado
+
+
+def obtener_llamados_sistema_propio(vistos: dict | None = None) -> list[dict]:
+    """Llamados de Montevideo/Canelones publicados por su sistema propio
+    (ids con prefijo 'i'), ausentes del feed OCDS/RSS — ver nota arriba.
+
+    vistos: igual que en obtener_licitaciones(), si se pasa se omiten los
+    ids ya vistos ANTES de pedir el detalle (evita refetch innecesario en
+    cada corrida de los ~150 llamados típicamente vigentes entre ambas
+    intendencias).
+    """
+    licitaciones: list[dict] = []
+    for inciso, organismo in INCISOS_CON_SISTEMA_PROPIO.items():
+        try:
+            ids = _ids_i_vigentes(inciso)
+        except Exception as e:  # noqa: BLE001
+            print(f"  Buscador municipal ({organismo}): error inesperado listando vigentes: {e}")
+            continue
+        print(f"  Buscador municipal ({organismo}): {len(ids)} llamado(s) con id 'i' vigente(s)")
+
+        for id_ in ids:
+            uid = f"arce-municipal:{id_}"
+            if vistos is not None and uid in vistos:
+                continue
+            detalle = _detalle_llamado_sistema_propio(id_, organismo)
+            licitaciones.append({
+                "id": uid,
+                "titulo": detalle["tipo_y_numero"],
+                "descripcion": f"{organismo} — {detalle['objeto']}" if detalle["objeto"] else organismo,
+                "fecha": detalle["fecha_publicacion"],
+                "url": detalle["url"],
+                "url_ficha": detalle["url"],
+                "codigos_articulo": [],
+                "items_pliego": [],
+                "documentos": [],
+            })
+    return licitaciones
+
+
+def _obtener_llamados_sistema_propio_seguro(vistos: dict | None = None) -> list[dict]:
+    """Wrapper fail-safe: un cambio futuro en la maquetación del buscador
+    público de ARCE (o cualquier otro error inesperado) nunca debe tirar
+    abajo la corrida principal (feed OCDS/RSS) — en el peor caso, esta
+    fuente adicional simplemente no aporta nada en esa corrida."""
+    try:
+        return obtener_llamados_sistema_propio(vistos)
+    except Exception as e:  # noqa: BLE001
+        print(f"  Buscador municipal (Montevideo/Canelones): error inesperado, se omite esta corrida: {e}")
+        return []
 
 
 # ─── Filtro por palabras clave ─────────────────────────────────────────────
@@ -1288,6 +1498,9 @@ def main(enviar_email_flag: bool = True) -> None:
         )
 
     licitaciones = obtener_licitaciones(vistos)
+    # Ver "Fetch adicional" arriba (2026-11-30) — llamados de Montevideo/
+    # Canelones publicados por su sistema propio, fuera del feed OCDS/RSS.
+    licitaciones += _obtener_llamados_sistema_propio_seguro(vistos)
     print(f"  Total obtenidas: {len(licitaciones)}")
 
     if _ITEMS_SIN_ENRIQUECER:

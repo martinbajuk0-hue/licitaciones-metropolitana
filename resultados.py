@@ -71,14 +71,30 @@ _RE_ITEM_ADJUDICADO = re.compile(
 # JSON en vez de a la ficha humana.
 _RE_ID_COMPRA = re.compile(r"(\d+)/?$")
 
+# 2026-11-30: llamados de Montevideo/Canelones ingeridos por
+# monitor.obtener_llamados_sistema_propio() (ver ahí la nota completa)
+# usan un id con prefijo "i" (ej. "i507206") y una ruta de ficha distinta
+# (".../consultas/detalle/mostrar-llamado/1/id/i507206") — _RE_ID_COMPRA
+# de arriba igual matchea los dígitos finales ("507206"), pero reconstruir
+# la URL como si fuera un id plano ("consultas/detalle/id/507206") apunta
+# a una ficha DISTINTA (o inexistente) en ARCE, no a la de este llamado.
+# Se detecta este caso ANTES que el genérico de abajo.
+_RE_ID_MOSTRAR_LLAMADO = re.compile(r"/id/(i\d+)/?$")
+
 
 def url_ficha_humana(url_ficha: str) -> str | None:
     """Normaliza cualquier URL de ARCE (JSON OCDS o ficha humana) a la
-    ficha humana (consultas/detalle/id/<N>) — la única que trae la tabla
-    de proveedores participantes y la resolución de adjudicación."""
+    ficha humana (consultas/detalle/id/<N>, o consultas/detalle/
+    mostrar-llamado/1/id/i<N> para Montevideo/Canelones) — la única que
+    trae la tabla de proveedores participantes y la resolución de
+    adjudicación."""
     if not url_ficha:
         return None
-    m = _RE_ID_COMPRA.search(url_ficha.strip().rstrip("/"))
+    url_limpia = url_ficha.strip().rstrip("/")
+    m_i = _RE_ID_MOSTRAR_LLAMADO.search(url_limpia)
+    if m_i:
+        return f"https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/{m_i.group(1)}"
+    m = _RE_ID_COMPRA.search(url_limpia)
     if not m:
         return None
     return f"https://www.comprasestatales.gub.uy/consultas/detalle/id/{m.group(1)}"
