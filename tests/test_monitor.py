@@ -1742,5 +1742,305 @@ class TestEmailMuestraQueTenemosYCotizacionParcial(unittest.TestCase):
         self.assertNotIn("Artículos que no son del rubro", html)
 
 
+class _FakeResponse:
+    def __init__(self, text="", status_code=200):
+        self.text = text
+        self.status_code = status_code
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise Exception(f"HTTP {self.status_code}")
+
+
+class TestParsearFechaArce(unittest.TestCase):
+    """monitor._parsear_fecha_arce(): 'DD/MM/AAAA' -> 'AAAA-MM-DD', usado
+    para convertir las fechas tal como las muestra la ficha de ARCE
+    (Montevideo/Canelones) al mismo formato ISO que ya usa lic['fecha']
+    para el resto de las fuentes (OCDS/RSS)."""
+
+    def test_fecha_valida_se_convierte_a_iso(self):
+        self.assertEqual(monitor._parsear_fecha_arce("27/11/2026"), "2026-11-27")
+
+    def test_fecha_vacia_devuelve_cadena_vacia(self):
+        self.assertEqual(monitor._parsear_fecha_arce(""), "")
+
+    def test_fecha_con_formato_irreconocible_devuelve_cadena_vacia(self):
+        self.assertEqual(monitor._parsear_fecha_arce("no identificada"), "")
+
+
+class TestDetalleLlamadoSistemaPropio(unittest.TestCase):
+    """monitor._detalle_llamado_sistema_propio(): descarga y parsea la
+    ficha humana de ARCE de un llamado de Montevideo/Canelones (id con
+    prefijo 'i') — ver nota 2026-11-30 en monitor.py para el contexto
+    completo (Compra Directa D201226/2026 de IM, nunca detectada porque
+    nunca llegó al feed OCDS/RSS)."""
+
+    _HTML_REAL = """
+    <html><body>
+    <ol class="breadcrumb">
+      <li><a href="#">Inicio</a></li>
+      <li><small>Compra Directa D201226/2026</small></li>
+    </ol>
+    <div class="row content"><div class="col-md-12">
+      <div class="row"><div class="col-md-12">
+        <h2>Compra Directa D201226/2026 Intendencia de Montevideo | Intendencia de Montevideo</h2>
+        <hr/>
+      </div></div>
+      <div class="row"><div class="col-md-12">
+        <p>Retiro de fieltro actual, suministro y colocación de nueva moquette</p>
+      </div></div>
+      <hr/>
+      <div class="row"><div class="col-md-12">
+        <div><strong>Recepción de ofertas hasta:</strong> 02/12/2026 12:00hs</div>
+        <div><strong>Fecha Publicación:</strong> 27/11/2026 19:30hs</div>
+      </div></div>
+    </div></div>
+    </body></html>
+    """
+
+    @patch("monitor.requests.get")
+    def test_extrae_tipo_numero_objeto_y_fecha_publicacion(self, mock_get):
+        mock_get.return_value = _FakeResponse(self._HTML_REAL)
+
+        detalle = monitor._detalle_llamado_sistema_propio("i507206", "Intendencia de Montevideo")
+
+        self.assertEqual(detalle["tipo_y_numero"], "Compra Directa D201226/2026")
+        self.assertEqual(detalle["objeto"], "Retiro de fieltro actual, suministro y colocación de nueva moquette")
+        self.assertEqual(detalle["fecha_publicacion"], "2026-11-27")
+        self.assertEqual(
+            detalle["url"],
+            "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206",
+        )
+
+    @patch("monitor.requests.get")
+    def test_error_de_red_devuelve_resultado_vacio_sin_romper(self, mock_get):
+        mock_get.side_effect = Exception("timeout")
+
+        detalle = monitor._detalle_llamado_sistema_propio("i999999", "Intendencia de Canelones")
+
+        self.assertEqual(detalle["tipo_y_numero"], "i999999")
+        self.assertEqual(detalle["objeto"], "")
+        self.assertEqual(detalle["fecha_publicacion"], "")
+
+    @patch("monitor.requests.get")
+    def test_sin_h2_devuelve_id_como_tipo_y_numero(self, mock_get):
+        mock_get.return_value = _FakeResponse("<html><body>Página sin la estructura esperada</body></html>")
+
+        detalle = monitor._detalle_llamado_sistema_propio("i123456", "Intendencia de Montevideo")
+
+        self.assertEqual(detalle["tipo_y_numero"], "i123456")
+        self.assertEqual(detalle["objeto"], "")
+
+
+class TestIdsIVigentes(unittest.TestCase):
+    """monitor._ids_i_vigentes(): recorre el buscador público de ARCE
+    (HTML, no el feed) para un inciso y devuelve todos los ids con
+    prefijo 'i' encontrados, paginando hasta que una página no aporte
+    nada nuevo."""
+
+    def _pagina_con_ids(self, *ids):
+        links = "".join(f'<a href="/consultas/detalle/mostrar-llamado/1/id/{i}">ver</a>' for i in ids)
+        return _FakeResponse(f"<html><body>{links}</body></html>")
+
+    @patch("monitor.requests.get")
+    def test_una_sola_pagina_sin_duplicados(self, mock_get):
+        mock_get.side_effect = [
+            self._pagina_con_ids("i111", "i222", "i111"),
+            _FakeResponse("<html><body>sin resultados</body></html>"),
+        ]
+
+        ids = monitor._ids_i_vigentes(98)
+
+        self.assertEqual(ids, ["i111", "i222"])
+        self.assertEqual(mock_get.call_count, 2)
+
+    @patch("monitor.requests.get")
+    def test_sigue_paginando_mientras_haya_ids_nuevos(self, mock_get):
+        mock_get.side_effect = [
+            self._pagina_con_ids("i111", "i222"),
+            self._pagina_con_ids("i333"),
+            _FakeResponse("<html><body>sin resultados</body></html>"),
+        ]
+
+        ids = monitor._ids_i_vigentes(98)
+
+        self.assertEqual(ids, ["i111", "i222", "i333"])
+        self.assertEqual(mock_get.call_count, 3)
+
+    @patch("monitor.requests.get")
+    def test_pagina_repetida_corta_el_loop_sin_llegar_al_tope(self, mock_get):
+        # Red de seguridad: si el sitio devuelve la misma última página en
+        # vez de una vacía al pasarse del total de páginas, no debe seguir
+        # pidiendo páginas hasta MAX_PAGINAS_BUSCADOR_MUNICIPAL.
+        mock_get.side_effect = [
+            self._pagina_con_ids("i111"),
+            self._pagina_con_ids("i111"),
+        ]
+
+        ids = monitor._ids_i_vigentes(98)
+
+        self.assertEqual(ids, ["i111"])
+        self.assertEqual(mock_get.call_count, 2)
+
+    @patch("monitor.requests.get")
+    def test_error_de_red_en_la_primera_pagina_devuelve_lista_vacia(self, mock_get):
+        mock_get.side_effect = Exception("timeout")
+
+        self.assertEqual(monitor._ids_i_vigentes(98), [])
+
+
+class TestObtenerLlamadosSistemaPropio(unittest.TestCase):
+    """monitor.obtener_llamados_sistema_propio(): arma el dict `lic` de
+    cada llamado nuevo de Montevideo/Canelones, en el mismo formato que
+    usa el resto del pipeline (ver obtener_licitaciones())."""
+
+    @patch("monitor._detalle_llamado_sistema_propio")
+    @patch("monitor._ids_i_vigentes")
+    def test_arma_lic_con_los_campos_esperados(self, mock_ids, mock_detalle):
+        mock_ids.side_effect = lambda inciso: ["i507206"] if inciso == 98 else []
+        mock_detalle.return_value = {
+            "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206",
+            "tipo_y_numero": "Compra Directa D201226/2026",
+            "objeto": "Retiro de fieltro actual, suministro y colocación de nueva moquette",
+            "fecha_publicacion": "2026-11-27",
+        }
+
+        licitaciones = monitor.obtener_llamados_sistema_propio(vistos={})
+
+        self.assertEqual(len(licitaciones), 1)
+        lic = licitaciones[0]
+        self.assertEqual(lic["id"], "arce-municipal:i507206")
+        self.assertEqual(lic["titulo"], "Compra Directa D201226/2026")
+        self.assertEqual(
+            lic["descripcion"],
+            "Intendencia de Montevideo — Retiro de fieltro actual, suministro y colocación de nueva moquette",
+        )
+        self.assertEqual(lic["fecha"], "2026-11-27")
+        self.assertEqual(lic["documentos"], [])
+        self.assertEqual(lic["items_pliego"], [])
+        self.assertEqual(lic["codigos_articulo"], [])
+
+    @patch("monitor._detalle_llamado_sistema_propio")
+    @patch("monitor._ids_i_vigentes")
+    def test_ids_ya_vistos_se_omiten_sin_pedir_el_detalle(self, mock_ids, mock_detalle):
+        mock_ids.side_effect = lambda inciso: ["i111"] if inciso == 98 else []
+
+        licitaciones = monitor.obtener_llamados_sistema_propio(vistos={"arce-municipal:i111": {}})
+
+        self.assertEqual(licitaciones, [])
+        mock_detalle.assert_not_called()
+
+    @patch("monitor._detalle_llamado_sistema_propio")
+    @patch("monitor._ids_i_vigentes")
+    def test_procesa_ambos_incisos_montevideo_y_canelones(self, mock_ids, mock_detalle):
+        mock_ids.side_effect = lambda inciso: {98: ["i111"], 81: ["i222"]}[inciso]
+        mock_detalle.side_effect = lambda id_, organismo: {
+            "url": f"https://example.com/{id_}", "tipo_y_numero": id_, "objeto": "", "fecha_publicacion": "",
+        }
+
+        licitaciones = monitor.obtener_llamados_sistema_propio(vistos={})
+
+        self.assertEqual({lic["id"] for lic in licitaciones}, {"arce-municipal:i111", "arce-municipal:i222"})
+
+    @patch("monitor._detalle_llamado_sistema_propio")
+    @patch("monitor._ids_i_vigentes")
+    def test_sin_objeto_la_descripcion_es_solo_el_organismo(self, mock_ids, mock_detalle):
+        mock_ids.side_effect = lambda inciso: ["i111"] if inciso == 98 else []
+        mock_detalle.return_value = {
+            "url": "https://example.com/i111", "tipo_y_numero": "i111", "objeto": "", "fecha_publicacion": "",
+        }
+
+        licitaciones = monitor.obtener_llamados_sistema_propio(vistos={})
+
+        self.assertEqual(licitaciones[0]["descripcion"], "Intendencia de Montevideo")
+
+
+class TestObtenerLlamadosSistemaPropioSeguro(unittest.TestCase):
+    """monitor._obtener_llamados_sistema_propio_seguro(): nunca debe
+    propagar una excepción — un cambio de maquetación en el buscador de
+    ARCE no debe tirar abajo la corrida principal del feed OCDS/RSS."""
+
+    @patch("monitor.obtener_llamados_sistema_propio")
+    def test_excepcion_inesperada_devuelve_lista_vacia(self, mock_obtener):
+        mock_obtener.side_effect = RuntimeError("cambio de maquetación inesperado")
+
+        self.assertEqual(monitor._obtener_llamados_sistema_propio_seguro({}), [])
+
+    @patch("monitor.obtener_llamados_sistema_propio")
+    def test_sin_error_devuelve_lo_mismo_que_obtener_llamados_sistema_propio(self, mock_obtener):
+        mock_obtener.return_value = [{"id": "arce-municipal:i111"}]
+
+        self.assertEqual(monitor._obtener_llamados_sistema_propio_seguro({}), [{"id": "arce-municipal:i111"}])
+
+
+class TestMainCombinaFeedOcdsConSistemaPropio(unittest.TestCase):
+    """main() debe sumar lo que encuentra obtener_llamados_sistema_propio()
+    (Montevideo/Canelones) a lo que ya traía obtener_licitaciones() (feed
+    OCDS/RSS) y procesar todo con el mismo loop — ver nota 2026-11-30."""
+
+    def _lic(self, id_, titulo, fecha="2026-11-29"):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": [],
+            "items_pliego": [],
+            "codigos_articulo": [],
+        }
+
+    def _informe_falso(self):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=60, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor._obtener_llamados_sistema_propio_seguro")
+    @patch("monitor.obtener_licitaciones")
+    def test_llamados_de_ambas_fuentes_llegan_al_catalogo(
+        self, mock_obtener_ocds, mock_obtener_municipal, mock_cargar_vistos, mock_guardar_vistos,
+        mock_es_relevante, mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email,
+        mock_datetime, mock_seguimiento_mod,
+    ):
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 11, 30, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_cargar_vistos.return_value = {}
+        mock_es_relevante.return_value = (True, "moquette", "rubro", "")
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        mock_obtener_ocds.return_value = [self._lic("llamado-1390410", "Licitación Abreviada 50/2026")]
+        mock_obtener_municipal.return_value = [
+            self._lic("arce-municipal:i507206", "Compra Directa D201226/2026")
+        ]
+
+        monitor.main()
+
+        # No se compara el dict `vistos` recibido tal cual contra {} porque
+        # es el MISMO objeto mutable que main() sigue completando después
+        # de esta llamada — para cuando se inspecciona call_args ya no
+        # refleja el estado en el momento de la llamada real. Lo que
+        # importa acá es que se llamó una sola vez, al principio.
+        mock_obtener_municipal.assert_called_once()
+        self.assertEqual(mock_catalogo.registrar_llamado.call_count, 2)
+        ids_registrados = {args[0]["id"] for args, _ in mock_catalogo.registrar_llamado.call_args_list}
+        self.assertEqual(ids_registrados, {"llamado-1390410", "arce-municipal:i507206"})
+
+
 if __name__ == "__main__":
     unittest.main()

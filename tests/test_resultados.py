@@ -37,6 +37,31 @@ class TestUrlFichaHumana(unittest.TestCase):
         self.assertIsNone(resultados.url_ficha_humana(""))
         self.assertIsNone(resultados.url_ficha_humana(None))
 
+    def test_deja_una_ficha_con_id_i_de_montevideo_canelones_como_esta(self):
+        # 2026-11-30: llamados ingeridos por
+        # monitor.obtener_llamados_sistema_propio() (Montevideo/Canelones,
+        # ids con prefijo "i") usan esta ruta distinta de ficha — antes de
+        # este fix, _RE_ID_COMPRA de arriba matcheaba solo los dígitos
+        # finales y reconstruía una URL rota (id plano sin el prefijo "i"
+        # ni "mostrar-llamado/1/"), que apunta a una ficha distinta o
+        # inexistente en ARCE.
+        url = resultados.url_ficha_humana(
+            "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206"
+        )
+        self.assertEqual(
+            url,
+            "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206",
+        )
+
+    def test_normaliza_id_i_con_barra_final(self):
+        url = resultados.url_ficha_humana(
+            "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206/"
+        )
+        self.assertEqual(
+            url,
+            "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507206",
+        )
+
 
 class TestParsearFichaAdjudicadaTotal(unittest.TestCase):
     """Ficha real (LA 5/2026, Hospital de San Carlos) con 1 oferente y 1
