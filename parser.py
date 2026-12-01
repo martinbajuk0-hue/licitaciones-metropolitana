@@ -75,6 +75,74 @@ class PliegoExtraido:
 
 # ─── Extractores por tipo de archivo ──────────────────────────────────────
 
+# Tope de páginas a mandar a OCR por documento — mucho más lento que la
+# extracción de texto nativa (pypdf), que ya usa max_paginas=40. Se eligió
+# chico porque es un fallback best-effort y porque el timeout duro general
+# por documento (TIMEOUT_EXTRACCION_SEGUNDOS, ver más abajo) ya corta en
+# seco si de verdad se cuelga — este tope es solo para no quemar tiempo de
+# sobra en un escaneo de docenas de páginas cuando con las primeras alcanza
+# para decidir relevancia.
+MAX_PAGINAS_OCR = 5
+
+
+def _tiene_imagenes_incrustadas(reader, n: int) -> bool:
+    """True si alguna de las primeras n páginas tiene al menos una imagen
+    incrustada — la señal barata (sin renderizar/OCR) de que un PDF sin
+    texto extraíble es un escaneo real y no una página genuinamente en
+    blanco (ej. los PDFs que arma tests/test_parser.py con
+    PdfWriter.add_blank_page(), que no tienen texto NI imágenes)."""
+    for i in range(n):
+        try:
+            if list(reader.pages[i].images):
+                return True
+        except Exception:  # noqa: BLE001 - un error leyendo imágenes no debe tirar abajo la extracción
+            continue
+    return False
+
+
+def _ocr_pdf_escaneado(path: Path, max_paginas: int = MAX_PAGINAS_OCR) -> tuple[str, int]:
+    """OCR best-effort sobre un PDF escaneado (sin capa de texto) — mismo
+    mecanismo que ya usa _extraer_imagen() para archivos de imagen sueltos
+    (pytesseract, lang="spa+eng"), pero renderizando cada página del PDF a
+    imagen primero. Se usa PyMuPDF para el renderizado porque no depende de
+    ningún binario de sistema adicional (a diferencia de poppler/pdf2image)
+    — solo hace falta agregar tesseract-ocr/tesseract-ocr-spa al workflow,
+    que pytesseract ya necesitaba igual.
+
+    Caso real que motivó esto (2026-12-01): Compra Directa 2301/2026
+    (Intendencia de Canelones, "COLOCACION DE PISO") — sus 3 PDFs
+    adjuntos (plano, memoria, invitación) son escaneos puros sin ninguna
+    palabra extraíble por pypdf, así que la licitación nunca llegaba a
+    evaluarse por palabra clave contra el contenido real del pliego pese a
+    que el buscador municipal la había encontrado y leído correctamente —
+    ver claude/monitor_pipeline_estado.md.
+    """
+    try:
+        import pymupdf
+    except ImportError as e:
+        raise RuntimeError("Falta la librería 'pymupdf' (pip install pymupdf) para renderizar páginas escaneadas") from e
+    try:
+        import io
+
+        import pytesseract
+        from PIL import Image
+    except ImportError as e:
+        raise RuntimeError(
+            "Falta 'pytesseract'/'Pillow' o el binario de Tesseract OCR no está "
+            "instalado (pip install pytesseract pillow, y el paquete de sistema "
+            "tesseract-ocr + tesseract-ocr-spa)"
+        ) from e
+
+    doc = pymupdf.open(str(path))
+    n = min(doc.page_count, max_paginas)
+    partes = []
+    for i in range(n):
+        pix = doc[i].get_pixmap(dpi=200)
+        imagen = Image.open(io.BytesIO(pix.tobytes("png")))
+        partes.append(pytesseract.image_to_string(imagen, lang="spa+eng"))
+    return "\n".join(partes), n
+
+
 def _extraer_pdf(path: Path, max_paginas: int = 40) -> tuple[str, int]:
     try:
         from pypdf import PdfReader
@@ -86,7 +154,25 @@ def _extraer_pdf(path: Path, max_paginas: int = 40) -> tuple[str, int]:
     n = min(len(reader.pages), max_paginas)
     for i in range(n):
         texto.append(reader.pages[i].extract_text() or "")
-    return "\n".join(texto), n
+    texto_completo = "\n".join(texto)
+
+    if texto_completo.strip():
+        return texto_completo, n
+
+    # Sin texto extraíble: si además ninguna página tiene una imagen
+    # incrustada, es un PDF genuinamente en blanco/vacío — no hay nada que
+    # un OCR pudiera leer, así que no vale la pena intentarlo (y evita que
+    # un PDF de prueba en blanco dispare un OCR real innecesario).
+    if not _tiene_imagenes_incrustadas(reader, n):
+        return texto_completo, n
+
+    try:
+        texto_ocr, n_ocr = _ocr_pdf_escaneado(path, max_paginas=min(n, MAX_PAGINAS_OCR) or MAX_PAGINAS_OCR)
+    except Exception:  # noqa: BLE001 - OCR es best-effort: si falla, degradamos al resultado vacío de pypdf, nunca peor que antes de este fallback
+        return texto_completo, n
+    if texto_ocr.strip():
+        return texto_ocr, n_ocr
+    return texto_completo, n
 
 
 def _extraer_docx(path: Path) -> tuple[str, int]:

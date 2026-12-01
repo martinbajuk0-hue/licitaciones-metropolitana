@@ -27,9 +27,15 @@ odfpy>=1.4
 py7zr>=0.21
 rarfile>=4.1
 
-# OCR de imágenes — opcional (requiere además el binario de Tesseract instalado en el sistema)
+# OCR de imágenes y de PDFs escaneados (sin capa de texto) — opcional
+# (parser.py degrada si faltan). Requiere además el binario de Tesseract
+# instalado en el sistema (tesseract-ocr + tesseract-ocr-spa, ver
+# .github/workflows/monitor.yml). pymupdf renderiza cada página de un PDF
+# escaneado a imagen antes de pasarla por pytesseract — no depende de
+# ningún binario de sistema adicional (a diferencia de poppler/pdf2image).
 pytesseract>=0.3
 Pillow>=10.0
+pymupdf>=1.24
 
 # Resumen ejecutivo vía Claude — opcional (solo si se configura ANTHROPIC_API_KEY)
 anthropic>=0.40
