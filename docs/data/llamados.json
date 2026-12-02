@@ -15886,6 +15886,75 @@
       "colocación moquette"
     ]
   },
+  "478a66befd8fbca050e3fa773218a15b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes",
+      "materiales",
+      "pisos_madera",
+      "pisos_vinilicos",
+      "servicios"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Material mencionado (revisar contexto)",
+      "Pisos de madera",
+      "Pisos vinílicos",
+      "Servicios",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391207.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 01 Dec 2026 16:05:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "478a66befd8fbca050e3fa773218a15b",
+    "informe": "informes/478a66befd8fbca050e3fa773218a15b.md",
+    "keyword": "pisos de madera",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Trabajo y Seguridad Social (MTSS)",
+    "primera_deteccion": "2026-12-02T07:42:14",
+    "que_es": "Licitación de Ministerio de Trabajo y Seguridad Social (MTSS) — busca Alfombras, Material mencionado (revisar contexto), Pisos de madera, Pisos vinílicos, Servicios, Variante/error ortográfico de un término del rubro. Menciona \"vinílico\": «emento de vista en bronce. Encerado de pisos de madera y vinílicos, con una mano de cera de muy buena calidad, con terminaci»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 12478/2026",
+    "ultima_actualizacion": "2026-12-02T07:42:14",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391207",
+    "ya_adjudicados": [
+      "MOQUETTE",
+      "VINILICO PARA PISO",
+      "CEMENTO PARA PISO VINILICO (ADHESIVO)",
+      "ALFOMBRA DE PVC",
+      "COLOCACION DE VINILICOS",
+      "RETIRO DE MOQUETTE",
+      "COLOCACION DE ALFOMBRA",
+      "ALFOMBRA DE GOMA",
+      "COLOCACION DE MOQUETTE",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "ALFOMBRA DE FIELTRO",
+      "ALFOMBRA DE LANA",
+      "ALFOMBRA BOUCLE",
+      "REPARACION DE ALFOMBRA",
+      "LIMPIEZA DE ALFOMBRA",
+      "ALFOMBRA ATRAPA POLVO",
+      "VARILLA DE BRONCE PARA ALFOMBRA",
+      "REPARACION DE MOQUETTE",
+      "ALFOMBRA DE YUTE",
+      "LIMPIEZA DE MOQUETTE",
+      "REPARACION DE PISO DE MADERA",
+      "MOQUETTE / VERDE",
+      "colocación moquette"
+    ]
+  },
   "4801bf9e1df748e90e91b40d6ca95c6f": {
     "cambio_detectado": false,
     "categorias": [
@@ -16722,6 +16791,48 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371628",
     "ya_adjudicados": [
       "GOMA DE LATEX 1.5 ESPESOR 3 MM"
+    ]
+  },
+  "4c563941554409b34a1e6caf8b0b51d3": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390954.doc"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 01 Dec 2026 10:05:11",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "4c563941554409b34a1e6caf8b0b51d3",
+    "informe": "informes/4c563941554409b34a1e6caf8b0b51d3.md",
+    "keyword": "polipropileno + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas",
+    "primera_deteccion": "2026-12-02T08:07:35",
+    "que_es": "Licitación de UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «os materiales a descargar o cargar podrán ser: tuberías de PVC (6 mts de largo) rollos y/o barras de PEAD,»",
+    "score": 18,
+    "simbolo": "★",
+    "titulo": "Compra Directa 90051/2026",
+    "ultima_actualizacion": "2026-12-02T08:07:35",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390954",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC"
     ]
   },
   "4c8437cc9a800c3aee9f4fb22d1ebbb0": {
@@ -20261,6 +20372,41 @@
       "REPARACION DE PISO DE MADERA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
+  },
+  "5ca04190c1078ca7b196b138c600759e": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391106.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 01 Dec 2026 13:25:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "5ca04190c1078ca7b196b138c600759e",
+    "informe": "informes/5ca04190c1078ca7b196b138c600759e.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "47/2026",
+    "organismo": "Ministerio de Economía y Finanzas (MEF)",
+    "primera_deteccion": "2026-12-02T07:50:50",
+    "que_es": "Licitación de Ministerio de Economía y Finanzas (MEF) — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «técnica y gráfica de trabajos realizados por la empresa. (Carpeta de trabajos). 4.2 Se deberán agregar link de páginas web,»",
+    "score": 33,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 47/2026",
+    "ultima_actualizacion": "2026-12-02T07:50:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391106",
+    "ya_adjudicados": []
   },
   "5d5cb8049d3c1bfb1d1807639f511453": {
     "cambio_detectado": false,
@@ -26237,6 +26383,48 @@
       "ALFOMBRA ATRAPA POLVO",
       "VARILLA DE BRONCE PARA ALFOMBRA",
       "ALFOMBRA DE YUTE"
+    ]
+  },
+  "752e339fedaa54490abcd148e28978a2": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_flotantes"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1391261.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 01 Dec 2026 19:25:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "752e339fedaa54490abcd148e28978a2",
+    "informe": "informes/752e339fedaa54490abcd148e28978a2.md",
+    "keyword": "aglomerado + epoxi + madera",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Industria, Energía y Minería (MIEM)",
+    "primera_deteccion": "2026-12-02T07:36:01",
+    "que_es": "Licitación de Ministerio de Industria, Energía y Minería (MIEM) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos flotantes/laminados. Menciona \"mdf\": «e largo. Tablero o superficie de trabajo: aglomerado MDP o MDF de 25 mm como mínimo, revestido en melamina, con cantos de»",
+    "score": 41,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 590/2026",
+    "ultima_actualizacion": "2026-12-02T07:36:01",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391261",
+    "ya_adjudicados": [
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO EN MDF",
+      "REPARACION DE PISO DE MADERA"
     ]
   },
   "754b74d2233da72c46207c075bed6548": {
@@ -51058,6 +51246,49 @@
       "PISO MODULAR DE PVC",
       "PROTECTOR EN PVC PARA PISO FLOTANTE",
       "CAMINERO DE PVC"
+    ]
+  },
+  "e0d32ee08fe3c77076ed8a8fa2b7801c": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 01 Dec 2026 07:55:08",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "e0d32ee08fe3c77076ed8a8fa2b7801c",
+    "informe": "informes/e0d32ee08fe3c77076ed8a8fa2b7801c.md",
+    "keyword": "alfombra + alfombras + goma",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-02T08:07:50",
+    "que_es": "Licitación de organismo no identificado — busca Alfombras. Menciona \"alfombra\": «Compra Directa 20040/2026 ACLARACIÓN 2 ALFOMBRAS DELANTERAS PARA HIUNDAY H1 2 ALFO»",
+    "score": 2,
+    "simbolo": "★",
+    "titulo": "Compra Directa 20040/2026",
+    "ultima_actualizacion": "2026-12-02T08:07:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390897",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "COLOCACION DE ALFOMBRA",
+      "ALFOMBRA DE GOMA",
+      "ALFOMBRA DE FIELTRO",
+      "ALFOMBRA DE LANA",
+      "ALFOMBRA BOUCLE",
+      "REPARACION DE ALFOMBRA",
+      "LIMPIEZA DE ALFOMBRA",
+      "ALFOMBRA ATRAPA POLVO",
+      "VARILLA DE BRONCE PARA ALFOMBRA",
+      "ALFOMBRA DE YUTE"
     ]
   },
   "e0d5f50e69b272cc28979761df5d6a9c": {
