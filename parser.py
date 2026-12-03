@@ -159,20 +159,62 @@ def _extraer_pdf(path: Path, max_paginas: int = 40) -> tuple[str, int]:
     if texto_completo.strip():
         return texto_completo, n
 
-    # Sin texto extraíble: si además ninguna página tiene una imagen
-    # incrustada, es un PDF genuinamente en blanco/vacío — no hay nada que
-    # un OCR pudiera leer, así que no vale la pena intentarlo (y evita que
-    # un PDF de prueba en blanco dispare un OCR real innecesario).
+    # Sin texto extraíble y, según _tiene_imagenes_incrustadas(), ninguna
+    # imagen incrustada detectada en las páginas leídas: no se intenta OCR
+    # (evita que un PDF de prueba en blanco, como los que arma
+    # tests/test_parser.py con PdfWriter.add_blank_page(), dispare un OCR
+    # real innecesario).
+    #
+    # Corrección del usuario (quinta ronda): esto NO es una conclusión
+    # confirmada de que el PDF está genuinamente en blanco/vacío —
+    # _tiene_imagenes_incrustadas() es una señal barata basada en
+    # reader.pages[i].images de pypdf, que puede dar un falso negativo
+    # (no detectar una imagen realmente presente): encodings de imagen
+    # poco comunes, imágenes inline (operadores BI/ID/EI), imágenes
+    # anidadas dentro de un Form XObject, o contenido escaneado guardado
+    # como gráficos vectoriales en vez de una imagen rasterizada, por
+    # ejemplo. Un PDF así quedaría clasificado acá como "leído
+    # correctamente, sin contenido relevante" cuando en realidad es un
+    # caso de "no se pudo determinar con certeza" indistinguible, en esta
+    # implementación, de un blanco genuino.
+    #
+    # Se documenta como limitación conocida, pendiente de resolución en la
+    # Etapa 3 (Hallazgo 1 de ESPECIFICACION_IMPLEMENTACION.md): el diseño
+    # de esa etapa ya contempla un estado por página distinto para
+    # exactamente este caso ("sin_texto_sin_imagen_detectada", separado de
+    # "ocr_ok"/"ocr_fallido"/"ocr_pendiente"), que permitirá tratarlo con
+    # su propio nivel de confianza en vez de asumirlo como lectura
+    # completa. No se amplía el alcance de la Etapa 1 para resolverlo
+    # ahora — el comportamiento (no intentar OCR, devolver texto vacío
+    # como lectura "ok") queda sin cambios.
     if not _tiene_imagenes_incrustadas(reader, n):
         return texto_completo, n
 
-    try:
-        texto_ocr, n_ocr = _ocr_pdf_escaneado(path, max_paginas=min(n, MAX_PAGINAS_OCR) or MAX_PAGINAS_OCR)
-    except Exception:  # noqa: BLE001 - OCR es best-effort: si falla, degradamos al resultado vacío de pypdf, nunca peor que antes de este fallback
-        return texto_completo, n
+    # A partir de acá SE INTENTA OCR (hay imagen incrustada y pypdf no
+    # extrajo texto). 2026-12-01 (Hallazgo 3 de la especificación de
+    # implementación, Etapa 1): a diferencia del resto de este archivo
+    # (que degrada en silencio ante cualquier error, por diseño), un
+    # fallo de OCR acá se propaga como excepción real en vez de
+    # degradarse a texto vacío sin dejar rastro. extraer_archivo_local()
+    # ya tiene su propio try/except genérico que la convierte en un
+    # DocumentoExtraido.error normal (PliegoExtraido.documentos_con_error
+    # la recoge) — el pliego y la corrida siguen sin romperse, solo que
+    # ahora monitor.py puede distinguir "no se pudo confirmar" de "se leyó
+    # y no es relevante". Antes, los dos casos eran indistinguibles (texto
+    # vacío sin ningún rastro de error) y la licitación quedaba descartada
+    # para siempre en vistos sin reintentar — ver
+    # claude/monitor_pipeline_estado.md, 2026-12-01 (2).
+    texto_ocr, n_ocr = _ocr_pdf_escaneado(path, max_paginas=min(n, MAX_PAGINAS_OCR) or MAX_PAGINAS_OCR)
     if texto_ocr.strip():
         return texto_ocr, n_ocr
-    return texto_completo, n
+
+    raise RuntimeError(
+        "OCR intentado sobre un PDF con imagen incrustada y sin texto "
+        "extraíble, pero no devolvió ningún texto reconocible — no se "
+        "puede confirmar si la página está genuinamente en blanco o si el "
+        "OCR no pudo leerla (mala calidad de escaneo, rotación, etc.) sin "
+        "revisión manual."
+    )
 
 
 def _extraer_docx(path: Path) -> tuple[str, int]:
