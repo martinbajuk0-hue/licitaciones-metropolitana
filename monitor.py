@@ -162,6 +162,13 @@ def guardar_vistos(vistos: dict) -> None:
 # por qué hace falta versionarlo en vez de solo cambiar la fórmula.
 HASH_CONTENIDO_VERSION = 2
 
+# Etapa 1 (ESPECIFICACION_IMPLEMENTACION.md, Hallazgo 3): tope de corridas
+# consecutivas en las que se reintenta una lectura de pliego marcada
+# "incompleta" (ver _estado_lectura()) antes de dejar de insistir — evita
+# reintentar indefinidamente un pliego permanentemente roto (ej. un PDF
+# escaneado de tan mala calidad que el OCR nunca va a poder leerlo).
+MAX_REINTENTOS_LECTURA_INCOMPLETA = 3
+
 
 def _hash_contenido(lic: dict) -> str:
     """Hash usado para detectar "hubo un cambio" en un llamado ya visto
@@ -737,6 +744,27 @@ def _obtener_llamados_sistema_propio_seguro(vistos: dict | None = None) -> list[
         return []
 
 
+def obtener_todas_las_fuentes(vistos: dict | None = None) -> list[dict]:
+    """Unión de las dos fuentes de licitaciones (feed OCDS/RSS principal de
+    ARCE + buscador municipal propio de Montevideo/Canelones), SIN aplicar
+    ningún filtro de modo — cada caller (main(), auditar(),
+    enviar_email_de_prueba_rango_fechas()) sigue aplicando el suyo después
+    (vistos para incrementalidad en main(), rango de fechas en
+    enviar_email_de_prueba_rango_fechas(), ninguno en auditar()).
+
+    Etapa 1 (ESPECIFICACION_IMPLEMENTACION.md, Hallazgo 8): antes, main()
+    era el único de los 3 modos que combinaba ambas fuentes (línea propia,
+    `_obtener_llamados_sistema_propio_seguro()` agregado 2026-11-30) —
+    auditar() y enviar_email_de_prueba_rango_fechas() solo veían el feed
+    principal, así que un llamado municipal nunca se podía auditar ni
+    probar con --test-rango-fechas. Reemplaza las 3 llamadas sueltas que
+    había antes (una por modo) por un único punto de verdad.
+    """
+    licitaciones = obtener_licitaciones(vistos)
+    licitaciones += _obtener_llamados_sistema_propio_seguro(vistos)
+    return licitaciones
+
+
 # ─── Filtro por palabras clave ─────────────────────────────────────────────
 
 def _leer_pliego(lic: dict) -> "parser_mod.PliegoExtraido":
@@ -868,8 +896,45 @@ FUENTE_CODIGO_ARTICULO = "código de artículo ARCE (ya adjudicado)"
 FUENTE_ALERTA_TOTAL = "alerta total (mención directa, sin filtro de score)"
 
 
-def es_relevante(lic: dict) -> tuple[bool, str | None, str | None, str]:
-    """Devuelve (relevante, keyword, fuente, texto_pliego_si_se_leyo).
+def _estado_lectura(pliego) -> tuple[str, list[str]]:
+    """Devuelve (estado_lectura, detalle) a partir de un PliegoExtraido ya
+    leído (o None si no se llegó a leer ningún documento — p.ej. el veto
+    de alquiler de inmueble por texto_base corta antes de leer nada).
+
+    Etapa 1 (ESPECIFICACION_IMPLEMENTACION.md, Hallazgo 1 + corrección del
+    usuario 2026-12-01): antes, un OCR que fallaba en silencio devolvía
+    texto vacío sin dejar rastro en documentos_con_error, así que una
+    licitación con un pliego genuinamente ilegible se evaluaba con texto
+    incompleto sin que main() tuviera forma de saberlo ni de reintentarlo
+    en la próxima corrida. Desde el fix en parser.py (_extraer_pdf ahora
+    relanza en vez de degradar en silencio cuando el OCR no devuelve texto
+    reconocible), cualquier documento que no se pudo leer queda registrado
+    en pliego.documentos_con_error — esta función solo traduce eso a un
+    estado que main() usa para decidir si conviene reintentar la lectura
+    en la próxima corrida en vez de confiar en el resultado actual (ver el
+    chequeo de prioridad de reintento al principio del loop de main()).
+
+    estado_lectura="ok" NO garantiza que no haya habido ningún problema:
+    solo que no hay evidencia (hoy) de que algo haya quedado sin leer.
+    """
+    if pliego is None:
+        return "ok", []
+    detalle = [f"{d.nombre}: {d.error}" for d in pliego.documentos_con_error]
+    return ("incompleta", detalle) if detalle else ("ok", [])
+
+
+def es_relevante(lic: dict) -> tuple[bool, str | None, str | None, str, str, list[str]]:
+    """Devuelve (relevante, keyword, fuente, texto_pliego_si_se_leyo,
+    estado_lectura, detalle_lectura_incompleta).
+
+    estado_lectura es "ok" o "incompleta" (ver _estado_lectura()) y
+    detalle_lectura_incompleta es la lista de documentos que fallaron
+    (nombre + error), vacía cuando estado_lectura=="ok". Agregado en
+    Etapa 1 — ver _estado_lectura() para el motivo. Los 3 call sites de
+    producción (main(), auditar(), enviar_email_de_prueba_rango_fechas())
+    se actualizaron junto con este cambio para desempaquetar la tupla de
+    6 elementos; los tests ya desempaquetaban con *_resto, así que no se
+    rompen por el tamaño de la tupla.
 
     texto_base incluye título + descripción del llamado Y las descripciones
     de tender.items[] (lic["items_pliego"], ver _items_articulos()) — no
@@ -923,7 +988,7 @@ def es_relevante(lic: dict) -> tuple[bool, str | None, str | None, str]:
     texto_items = " ".join(it["descripcion"] for it in (lic.get("items_pliego") or []))
     texto_base = (lic["titulo"] + " " + lic["descripcion"] + " " + texto_items).lower()
     if _es_alquiler_de_inmueble(texto_base):
-        return False, None, None, ""
+        return False, None, None, "", "ok", []
 
     def _texto_pliego_enriquecido() -> str:
         print(f"  Leyendo pliego de: {lic['titulo'][:60]}... ({len(lic.get('documentos') or [])} documento(s))")
@@ -939,37 +1004,46 @@ def es_relevante(lic: dict) -> tuple[bool, str | None, str | None, str]:
 
     termino_alerta = settings.coincide_alerta_total(texto_base)
     if termino_alerta:
-        return True, termino_alerta, FUENTE_ALERTA_TOTAL, _texto_pliego_enriquecido()
+        texto = _texto_pliego_enriquecido()
+        estado, detalle = _estado_lectura(lic.get("_pliego_leido"))
+        return True, termino_alerta, FUENTE_ALERTA_TOTAL, texto, estado, detalle
 
     codigos = lic.get("codigos_articulo") or []
     if codigos:
         productos_por_codigo = historial_mod.productos_por_codigo_ya_adjudicado(codigos)
         if productos_por_codigo:
+            texto = _texto_pliego_enriquecido()
+            estado, detalle = _estado_lectura(lic.get("_pliego_leido"))
             return (
                 True,
                 f"código ya adjudicado: {', '.join(productos_por_codigo)}",
                 FUENTE_CODIGO_ARTICULO,
-                _texto_pliego_enriquecido(),
+                texto,
+                estado,
+                detalle,
             )
 
     relevante, kw = _decidir_relevancia(_matches_en_texto(texto_base))
     if relevante:
-        return True, kw, "título/descripción/ítems", _texto_pliego_enriquecido()
+        texto = _texto_pliego_enriquecido()
+        estado, detalle = _estado_lectura(lic.get("_pliego_leido"))
+        return True, kw, "título/descripción/ítems", texto, estado, detalle
 
     texto_pliego = _texto_pliego_enriquecido()
+    estado, detalle = _estado_lectura(lic.get("_pliego_leido"))
     texto_lower = texto_pliego.lower()
     if _es_alquiler_de_inmueble(texto_lower):
-        return False, None, None, texto_pliego
+        return False, None, None, texto_pliego, estado, detalle
 
     termino_alerta = settings.coincide_alerta_total(texto_lower)
     if termino_alerta:
-        return True, termino_alerta, FUENTE_ALERTA_TOTAL, texto_pliego
+        return True, termino_alerta, FUENTE_ALERTA_TOTAL, texto_pliego, estado, detalle
 
     relevante, kw = _decidir_relevancia(_matches_en_texto(texto_lower))
     if relevante:
-        return True, kw, "pliego (PDF/Word/Excel)", texto_pliego
+        return True, kw, "pliego (PDF/Word/Excel)", texto_pliego, estado, detalle
 
-    return False, None, None, texto_pliego
+    return False, None, None, texto_pliego, estado, detalle
 
 
 # ─── Email ──────────────────────────────────────────────────────────────────
@@ -1017,8 +1091,19 @@ def enviar_email(
     modificadas: list[dict],
     omitidas_del_visor: int = 0,
     novedades_seguimiento: list[dict] | None = None,
-) -> None:
-    """omitidas_del_visor: cuántos llamados relevantes adicionales quedaron
+) -> bool:
+    """Devuelve True si el correo se mandó con éxito (Gmail lo aceptó para
+    entrega), False en cualquier otro caso — credenciales no configuradas,
+    o cualquier falla de SMTP. Agregado en Etapa 1 (Hallazgo 9,
+    ESPECIFICACION_IMPLEMENTACION.md): antes esta función no tenía ningún
+    `return` explícito (siempre None, incluso si el envío fallaba), así
+    que main() no tenía forma de saber si una notificación realmente
+    salió o no antes de marcarla como enviada en vistos — el valor de
+    retorno es lo que permite a main() diferir el incremento de
+    "notificaciones"/guardar_vistos() hasta confirmar el envío real, en
+    vez de perderlo en silencio si Gmail está caído.
+
+    omitidas_del_visor: cuántos llamados relevantes adicionales quedaron
     afuera de este email (por antigüedad o por el techo de
     MAX_ALERTAS_POR_EMAIL — ver main()) pero siguen visibles en el
     catálogo del visor. Es solo informativo: no cambia qué se manda, solo
@@ -1049,7 +1134,7 @@ def enviar_email(
 
     if not gmail_user or not gmail_pass:
         print("  GMAIL_USER/GMAIL_APP_PASSWORD no configurados: se omite el envío de email.")
-        return
+        return False
 
     # Diagnóstico sin exponer los secrets: GitHub enmascara cualquier
     # coincidencia exacta de un secret en el log, pero el dominio del
@@ -1401,13 +1486,59 @@ def enviar_email(
     try:
         with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
             server.login(gmail_user, gmail_pass)
-            server.sendmail(gmail_user, dest, msg.as_string())
+            rechazados = server.sendmail(gmail_user, dest, msg.as_string())
     except smtplib.SMTPRecipientsRefused as e:
         print(f"❌ El servidor de Gmail rechazó al destinatario (dirección inválida/inexistente): {e}")
-        return
+        return False
     except smtplib.SMTPResponseException as e:
         print(f"❌ Error SMTP al enviar: código {e.smtp_code} — {e.smtp_error}")
-        return
+        return False
+    except Exception as e:  # noqa: BLE001
+        # Hallazgo 9: cualquier falla de SMTP no prevista por los dos
+        # except específicos de arriba (ej. error de conexión/timeout de
+        # red contra smtp.gmail.com) antes se propagaba sin capturar y
+        # tiraba abajo el resto de main() DESPUÉS de que vistos ya había
+        # quedado persistido como "notificado" — se perdía la
+        # notificación para siempre. Ahora se loguea y se devuelve False,
+        # consistente con el resto de esta función: main() la reintenta
+        # en la próxima corrida (ver notificacion_pendiente).
+        print(f"❌ Error inesperado al enviar el email (no es un error de SMTP ya cubierto arriba): {e}")
+        return False
+
+    # Corrección del usuario (tercera ronda): server.sendmail() NO expresa
+    # un rechazo PARCIAL como excepción — SMTPRecipientsRefused solo se
+    # dispara si TODOS los destinatarios pasados en to_addrs fueron
+    # rechazados (ver smtplib.SMTP.sendmail: "if len(senderrs) ==
+    # len(to_addrs): raise SMTPRecipientsRefused"; la línea "return
+    # senderrs" solo se alcanza cuando "somebody got our mail", es decir
+    # cuando AL MENOS UN destinatario sí recibió el correo). Si hubo
+    # varios destinatarios reales y Gmail aceptó al menos uno pero
+    # rechazó otro(s), sendmail() devuelve ese dict en vez de lanzar.
+    #
+    # Importante: esto NUNCA debe tratarse como fallo total. Si lo
+    # tratáramos como `False`, la próxima corrida reintentaría el envío
+    # completo y duplicaría el correo a los destinatarios que SÍ lo
+    # recibieron — exactamente el riesgo que señaló el usuario. Por eso
+    # acá solo se loguea (para que quede visible en los logs de la
+    # corrida) y se sigue considerando el envío exitoso.
+    #
+    # Dicho esto: verificado que, con la configuración ACTUAL, este caso
+    # es estructuralmente inalcanzable. `settings.email_destino()`
+    # devuelve un único string (nunca se parsea/divide en una lista de
+    # direcciones independientes — ver config/settings.py), y
+    # `server.sendmail(gmail_user, dest, ...)` envuelve ese string en una
+    # lista de UN solo elemento (`to_addrs = [dest]` dentro de smtplib).
+    # Con un solo destinatario, "ese uno fue rechazado" y "todos fueron
+    # rechazados" son la misma condición — por lo tanto siempre dispara
+    # `SMTPRecipientsRefused` (ya capturado arriba) y nunca llega a
+    # devolver un dict no vacío. Este bloque queda como red de seguridad
+    # documentada para si en el futuro `EMAIL_DESTINO` pasa a soportar
+    # una lista real de múltiples destinatarios.
+    if isinstance(rechazados, dict) and rechazados:
+        print(
+            f"⚠️ Gmail rechazó parcialmente el envío — destinatario(s) no entregado(s): {rechazados}. "
+            "El resto de los destinatarios sí recibió el correo; no se reintenta para no duplicarles el envío."
+        )
 
     # smtp 250 OK acá solo confirma que Gmail ACEPTÓ el mensaje para
     # entregarlo — no garantiza que llegue a la bandeja de entrada (puede
@@ -1416,6 +1547,7 @@ def enviar_email(
         f"✅ Email aceptado por Gmail para entrega ({len(nuevas)} nuevas, {len(modificadas)} modificadas, "
         f"{len(novedades_seguimiento)} de seguimiento) — revisar spam si no aparece en la bandeja principal."
     )
+    return True
 
 
 def _enviar_alerta_operativa(asunto: str, cuerpo_texto: str) -> None:
@@ -1497,10 +1629,11 @@ def main(enviar_email_flag: bool = True) -> None:
             "visor (el backlog muy viejo sigue sin entrar al email del día, eso no cambia)."
         )
 
-    licitaciones = obtener_licitaciones(vistos)
-    # Ver "Fetch adicional" arriba (2026-11-30) — llamados de Montevideo/
-    # Canelones publicados por su sistema propio, fuera del feed OCDS/RSS.
-    licitaciones += _obtener_llamados_sistema_propio_seguro(vistos)
+    # Ver obtener_todas_las_fuentes() (Etapa 1, Hallazgo 8) — combina el feed
+    # OCDS/RSS principal con el buscador municipal propio de Montevideo/
+    # Canelones (ver "Fetch adicional", 2026-11-30), mismo punto de verdad
+    # que usan auditar()/enviar_email_de_prueba_rango_fechas().
+    licitaciones = obtener_todas_las_fuentes(vistos)
     print(f"  Total obtenidas: {len(licitaciones)}")
 
     if _ITEMS_SIN_ENRIQUECER:
@@ -1520,6 +1653,13 @@ def main(enviar_email_flag: bool = True) -> None:
 
     nuevas: list[dict] = []
     modificadas: list[dict] = []
+    # Hallazgo 9 (corrección del usuario, segunda ronda): para distinguir,
+    # en la reconciliación post-envío, una notificación que YA venía
+    # pendiente de una corrida anterior (por una falla real de SMTP) de una
+    # que recién se decide en ESTA corrida — una corrida con
+    # enviar_email_flag=False (--sin-email) no debe cancelar la primera,
+    # solo la segunda (ver resultado_envio == "no_intentado" más abajo).
+    pendiente_heredado: dict[str, bool] = {}
 
     for idx, lic in enumerate(licitaciones, start=1):
         if idx > MAX_ITEMS_POR_CORRIDA:
@@ -1552,15 +1692,94 @@ def main(enviar_email_flag: bool = True) -> None:
                 vistos[lic["id"]]["hash_version"] = HASH_CONTENIDO_VERSION
                 continue
 
-            if previo.get("hash") and previo["hash"] != hash_actual:
-                era_relevante = previo.get("notificaciones", 0) > 0
+            # Corrección del usuario (séptima ronda, punto 2, segunda
+            # parte): si esta entrada YA llegó con los reintentos de
+            # lectura agotados (estado persistido de una corrida
+            # anterior) y notificacion_pendiente sigue activo, no hace
+            # falta pagar otra extracción completa (otra lectura real del
+            # pliego, otro análisis) solo porque el pendiente siga en
+            # True — ya se sabe, desde la corrida anterior, que no se
+            # puede reconfirmar. Se resuelve y alerta acá mismo, sin
+            # volver a leer ni llamar a es_relevante().
+            if previo.get("notificacion_pendiente", False) and (
+                previo.get("estado_lectura") == "incompleta"
+                and previo.get("intentos_relectura", 0) >= MAX_REINTENTOS_LECTURA_INCOMPLETA
+            ):
+                print(
+                    f"  ⚠️ '{lic['titulo']}': notificación pendiente con los reintentos de "
+                    "lectura ya agotados desde una corrida anterior — se resuelve sin otra "
+                    "extracción, y se alerta para revisión manual."
+                )
+                vistos[lic["id"]]["notificacion_pendiente"] = False
+                _enviar_alerta_operativa(
+                    f"⚠️ Monitor de licitaciones: notificación pendiente sin confirmar — {lic['titulo']!r}",
+                    f"'{lic['titulo']}' ({lic.get('url_ficha') or lic.get('url', '')}) tenía una "
+                    "notificación pendiente de un envío anterior que falló, y los "
+                    f"{MAX_REINTENTOS_LECTURA_INCOMPLETA} reintentos de lectura incompleta ya "
+                    "estaban agotados desde una corrida anterior "
+                    f"({', '.join(previo.get('detalle_lectura_incompleta') or []) or 'sin detalle'}).\n\n"
+                    "Se cancela el pendiente para no reprocesarlo. Si sigue siendo relevante, "
+                    "revisar el pliego manualmente — para forzar un nuevo intento automático hay "
+                    "que borrar su entrada en data/licitaciones_vistas.json."
+                )
+                continue
+
+            # Etapa 1 (ESPECIFICACION_IMPLEMENTACION.md, Hallazgo 3 + 9):
+            # dos motivos para reevaluar un id ya visto AUNQUE el hash no
+            # haya cambiado — ambos tienen prioridad sobre la comparación
+            # de hash de más abajo (pedido explícito del usuario): una
+            # lectura de pliego que quedó incompleta en una corrida
+            # anterior (ver _estado_lectura()/parser._extraer_pdf), o una
+            # notificación que se decidió mandar pero cuyo envío real
+            # (enviar_email()) todavía no se confirmó exitoso (ver el
+            # bloque de reconciliación al final de main() — reusa este
+            # mismo camino de reevaluación en vez de un mecanismo aparte de
+            # "reconstruir el lic desde vistos", evitando tener que
+            # persistir descripción/documentos en vistos antes de la
+            # Etapa 2). Antes, un hash idéntico cortaba el procesamiento
+            # (rama "else: continue") sin mirar ninguna de las dos cosas.
+            necesita_reevaluacion = (
+                previo.get("estado_lectura") == "incompleta"
+                and previo.get("intentos_relectura", 0) < MAX_REINTENTOS_LECTURA_INCOMPLETA
+            ) or previo.get("notificacion_pendiente", False)
+            if necesita_reevaluacion:
+                es_posible_cambio_a_relevante = True
+                # NO se hace "continue" acá aunque el hash no haya cambiado
+                # — se re-evalúa más abajo exactamente como si fuera un
+                # cambio detectado por hash.
+            elif previo.get("hash") and previo["hash"] != hash_actual:
+                era_relevante = previo.get("relevante_la_ultima_vez", previo.get("notificaciones", 0) > 0)
                 if era_relevante:
                     lic["keyword"] = "(título/descripción cambió desde la última revisión)"
                     lic["fuente"] = "cambio detectado"
                     modificadas.append(lic)
                     catalogo.registrar_modificacion(lic)
                     vistos[lic["id"]]["hash"] = hash_actual
-                    vistos[lic["id"]]["notificaciones"] = previo.get("notificaciones", 1) + 1
+                    # Hallazgo 9: ya NO se incrementa "notificaciones" acá —
+                    # se marca pendiente y recién se confirma si
+                    # enviar_email() tiene éxito (ver el bloque de
+                    # reconciliación al final de main()), para no perder la
+                    # notificación si falla el envío real.
+                    #
+                    # Corrección del usuario (octava ronda): acá NO se activa
+                    # "notificacion_pendiente" de forma incondicional. Antes
+                    # se forzaba a True sin mirar enviar_email_flag ni si
+                    # realmente había intención de enviar — el mismo riesgo
+                    # que ya se había cerrado para "nuevas_para_mail" en la
+                    # séptima ronda (punto 1), pero sin cerrarlo acá: una
+                    # "modificada" recién detectada en una corrida --sin-
+                    # email podía quedar persistida como pendiente por el
+                    # checkpoint intra-loop (que sigue corriendo siempre,
+                    # ver CHECKPOINT_CADA_N_ITEMS) si el proceso se
+                    # interrumpía antes de la reconciliación de más abajo —
+                    # dejando un pendiente "falso" (nunca hubo intención real
+                    # de enviarlo) que una corrida normal futura reenviaría.
+                    # Ahora se preserva el valor heredado y la activación
+                    # real queda diferida al mismo bloque gateado por
+                    # enviar_email_flag de más abajo, que ahora también
+                    # recorre "modificadas" además de "nuevas_para_mail".
+                    pendiente_heredado[lic["id"]] = previo.get("notificacion_pendiente", False)
+                    vistos[lic["id"]]["notificacion_pendiente"] = pendiente_heredado[lic["id"]]
                     continue
                 # 2026-10-09: pedido explícito del usuario, caso real de
                 # auditoría — hasta ahora, un llamado marcado NO relevante
@@ -1586,13 +1805,158 @@ def main(enviar_email_flag: bool = True) -> None:
             }
             continue
 
-        relevante, kw, fuente, texto_pliego = es_relevante(lic)
+        relevante, kw, fuente, texto_pliego, estado_lectura, detalle_lectura_incompleta = es_relevante(lic)
+
+        # Etapa 1 (Hallazgo 3): estado explícito en vez de heurística de
+        # longitud de texto — ver _estado_lectura().
+        incompleta = estado_lectura == "incompleta"
+        intentos_previos = (previo or {}).get("intentos_relectura", 0)
+        # Corrección del usuario (segunda ronda): el intento ORIGINAL que
+        # recién queda incompleto no cuenta todavía como un "reintento" —
+        # antes, la primerísima lectura fallida ya dejaba intentos_relectura
+        # en 1, así que MAX_REINTENTOS_LECTURA_INCOMPLETA=3 solo permitía 2
+        # reintentos reales después de esa primera falla, no 3. Ahora
+        # intentos_relectura cuenta exclusivamente reintentos (corridas en
+        # las que YA se venía de estado_lectura=="incompleta"), así que el
+        # tope de 3 permite exactamente 3 reintentos tras el intento
+        # original (4 intentos en total) antes de dejar de insistir.
+        fue_reintento_de_lectura_incompleta = incompleta and (previo or {}).get("estado_lectura") == "incompleta"
+        # Corrección del usuario (séptima ronda, punto 2): "agota_reintentos"
+        # tiene que reflejar el contador RESULTANTE de este mismo intento, no
+        # el contador previo (de antes de esta corrida). Si intentos_previos
+        # vale 2 y este es el 3er reintento (también incompleto), el nuevo
+        # contador pasa a 3 — justo el tope — y YA debe tratarse como
+        # agotado en esta misma corrida (cancelar pendiente + alertar más
+        # abajo), no recién en la corrida siguiente. Usar intentos_previos
+        # acá dejaba una corrida de más: necesita_reevaluacion seguía
+        # disparándose por notificacion_pendiente una vez más, aunque la
+        # lectura ya hubiera agotado sus reintentos.
+        intentos_actual = (
+            0 if not fue_reintento_de_lectura_incompleta
+            else min(intentos_previos + 1, MAX_REINTENTOS_LECTURA_INCOMPLETA)
+        )
+        agota_reintentos = intentos_actual >= MAX_REINTENTOS_LECTURA_INCOMPLETA
+
+        # Corrección del usuario (segunda ronda): si la lectura de ESTA
+        # corrida quedó incompleta Y el resultado fue "no relevante", ese
+        # resultado no es confiable — podría ser que el texto que faltó
+        # leer fuera justo el que mencionaba el producto. Si el llamado ya
+        # era relevante antes (notificado), NO se pisa ese antecedente con
+        # un "no relevante" de una lectura a medias — se preserva el último
+        # estado conocido, para que una relectura posterior exitosa que
+        # vuelva a confirmar relevancia no dispare un email duplicado
+        # (es_cambio_notificable de más abajo usa justo este campo).
+        if incompleta and not relevante:
+            relevante_la_ultima_vez_a_guardar = (previo or {}).get("relevante_la_ultima_vez", False)
+        else:
+            relevante_la_ultima_vez_a_guardar = relevante
+
+        # Etapa 1 (Hallazgo 7): reemplaza la inferencia implícita
+        # "era_relevante = notificaciones > 0" por una decisión explícita de
+        # si ESTE resultado amerita mandar un mail nuevo — primera vez que
+        # se ve, pasó de no-relevante a relevante, el contenido cambió de
+        # verdad, o había una notificación pendiente de un envío que antes
+        # falló (ver Hallazgo 9) y se está reintentando el envío, no la
+        # evaluación de relevancia.
+        es_cambio_notificable = relevante and (
+            previo is None
+            or not previo.get("relevante_la_ultima_vez", False)
+            or hash_actual != previo.get("hash")
+            or previo.get("notificacion_pendiente", False)
+        )
+
+        # Corrección del usuario (segunda ronda, punto 1): "notificacion_
+        # pendiente" NO se marca True acá todavía — recién se confirma más
+        # abajo, DESPUÉS de aplicar los filtros de antigüedad/techo del
+        # email (nuevas_para_mail), para que solo represente una
+        # notificación que de verdad quedó seleccionada para el envío. Acá
+        # solo se conserva el valor previo (ni se activa ni se apaga), y se
+        # deja registrado en pendiente_heredado para la reconciliación.
+        _pendiente_previo = (previo or {}).get("notificacion_pendiente", False)
+        pendiente_heredado[lic["id"]] = _pendiente_previo
+
+        # Corrección del usuario (sexta ronda, puntos 2 y 3): hasta acá, si
+        # ya había una notificación pendiente de antes, se la volvía a
+        # guardar tal cual (línea de arriba) sin mirar el resultado de ESTA
+        # reevaluación. Dos agujeros reales:
+        #   - Si la reevaluación, con lectura CONFIABLE, confirma que el
+        #     llamado YA NO es relevante, el pendiente quedaba "True"
+        #     colgado para siempre: como relevante=False corta el flujo
+        #     más abajo ANTES de llegar a nuevas/modificadas, ese pendiente
+        #     nunca pasaba por la reconciliación de después de
+        #     enviar_email() — quedaba activo en silencio, disparando
+        #     necesita_reevaluacion en cada corrida futura sin ningún
+        #     propósito (nada que enviar).
+        #   - Si la lectura sigue incompleta corrida tras corrida (ej. un
+        #     pliego permanentemente roto), lo mismo pasaba sin límite: el
+        #     tope de reintentos de lectura (MAX_REINTENTOS_LECTURA_
+        #     INCOMPLETA) no alcanzaba a cortar necesita_reevaluacion
+        #     mientras notificacion_pendiente siguiera en True — un ciclo
+        #     de reprocesamiento sin fin, sin ninguna señal de que algo
+        #     está atascado.
+        notificacion_pendiente_a_guardar = _pendiente_previo
+        if _pendiente_previo and not relevante:
+            if not incompleta:
+                # Lectura confiable confirma que ya no es relevante: se
+                # resuelve el pendiente EXPLÍCITAMENTE acá — no hay nada
+                # que enviar, así que no tiene sentido seguir
+                # arrastrándolo. Se loguea para que quede visible, nunca
+                # se cancela en silencio.
+                print(
+                    f"  ℹ️ '{lic['titulo']}': tenía una notificación pendiente de un envío "
+                    "anterior, pero la relectura (con lectura completa) confirma que ya no es "
+                    "relevante — se cancela el pendiente, no hay nada que enviar."
+                )
+                notificacion_pendiente_a_guardar = False
+            elif agota_reintentos:
+                # Lectura sigue incompleta y ya se agotaron los
+                # MAX_REINTENTOS_LECTURA_INCOMPLETA reintentos — no se
+                # puede reconfirmar relevancia, pero tampoco se puede
+                # seguir reintentando para siempre (eso sería el ciclo
+                # infinito). Se resuelve el pendiente para que
+                # necesita_reevaluacion deje de dispararse por este motivo,
+                # y se alerta para revisión manual — mismo criterio ya
+                # usado para otros reintentos agotados (ver
+                # _ITEMS_SIN_ENRIQUECER más arriba): no se reintenta solo
+                # de nuevo, hay que borrar la entrada en
+                # data/licitaciones_vistas.json para forzar un reintento.
+                print(
+                    f"  ⚠️ '{lic['titulo']}': notificación pendiente sin poder reconfirmarse — "
+                    f"se agotaron los {MAX_REINTENTOS_LECTURA_INCOMPLETA} reintentos de lectura "
+                    "incompleta. Se cancela el pendiente y se alerta para revisión manual."
+                )
+                notificacion_pendiente_a_guardar = False
+                _enviar_alerta_operativa(
+                    f"⚠️ Monitor de licitaciones: notificación pendiente sin confirmar — {lic['titulo']!r}",
+                    f"'{lic['titulo']}' ({lic.get('url_ficha') or lic.get('url', '')}) tenía una "
+                    "notificación pendiente de un envío anterior que falló, pero no se pudo "
+                    "reconfirmar su relevancia: la lectura del pliego sigue incompleta después de "
+                    f"{MAX_REINTENTOS_LECTURA_INCOMPLETA} reintentos "
+                    f"({', '.join(detalle_lectura_incompleta) or 'sin detalle'}).\n\n"
+                    "Se cancela el pendiente para no reprocesarlo en cada corrida indefinidamente. "
+                    "Si sigue siendo relevante, revisar el pliego manualmente — para forzar un nuevo "
+                    "intento automático hay que borrar su entrada en data/licitaciones_vistas.json."
+                )
+            # else: sigue incompleta pero todavía quedan reintentos — se
+            # preserva el pendiente tal cual (notificacion_pendiente_a_
+            # guardar ya vale _pendiente_previo) y se reintenta en una
+            # corrida futura si/cuando la lectura se resuelva.
+
         vistos[lic["id"]] = {
             "titulo": lic["titulo"],
             "hash": hash_actual,
             "hash_version": HASH_CONTENIDO_VERSION,
             "primera_deteccion": (previo or {}).get("primera_deteccion") or datetime.now().isoformat(),
-            "notificaciones": ((previo or {}).get("notificaciones", 0)) + (1 if relevante else 0),
+            # Hallazgo 9: ya NO se incrementa acá — se confirma recién si
+            # enviar_email() tiene éxito (ver el bloque de reconciliación al
+            # final de main()), para no perder la notificación si el envío
+            # real falla.
+            "notificaciones": (previo or {}).get("notificaciones", 0),
+            "relevante_la_ultima_vez": relevante_la_ultima_vez_a_guardar,
+            "estado_lectura": estado_lectura,
+            "detalle_lectura_incompleta": detalle_lectura_incompleta,
+            "intentos_relectura": intentos_actual,
+            "notificacion_pendiente": notificacion_pendiente_a_guardar,
         }
 
         if not relevante:
@@ -1664,6 +2028,19 @@ def main(enviar_email_flag: bool = True) -> None:
         # todo. El score mínimo sigue existiendo como criterio de
         # ORDEN/clasificación (ver estrellas/simbolo), solo dejó de decidir
         # qué entra o no al email.
+
+        if not es_cambio_notificable:
+            # Etapa 1 (Hallazgo 7): reprocesado (ej. tras una lectura
+            # incompleta) pero el resultado confirma exactamente lo mismo
+            # que ya se había notificado antes — no se duplica el email.
+            # Ya quedó registrado en el catálogo del visor arriba
+            # (catalogo.registrar_llamado), eso no depende de esto.
+            print(
+                f"  '{lic['titulo']}': relevante, pero ya se había notificado antes sin cambios — "
+                "no se duplica el email."
+            )
+            continue
+
         nuevas.append(lic)
 
     # 2026-10-09: se stampea SOLO acá, al llegar al final de la corrida sin
@@ -1672,8 +2049,6 @@ def main(enviar_email_flag: bool = True) -> None:
     # más arriba o por una excepción no capturada) NO actualiza este valor,
     # así que la próxima corrida exitosa va a ver el gap real y va a tratar
     # ese período como una recuperación de caída.
-    vistos["_meta"] = {"ultima_corrida_exitosa": datetime.now().isoformat()}
-    guardar_vistos(vistos)
     print(f"  Nuevas relevantes: {len(nuevas)} · Modificadas: {len(modificadas)}")
 
     # Licitaciones marcadas a mano para seguimiento (ver seguimiento.py y
@@ -1691,18 +2066,35 @@ def main(enviar_email_flag: bool = True) -> None:
             seguimiento_mod.guardar(seguimiento_datos)
             print(f"  Seguimiento: {len(novedades_seguimiento)} novedad(es) en licitaciones seguidas.")
 
+    # Corrección del usuario (sexta ronda, punto 1): una notificación que
+    # YA estaba "notificacion_pendiente" antes de esta corrida (reintento
+    # de un envío que falló por SMTP, o de un guardado intermedio
+    # interrumpido — ver pendiente_heredado más arriba) tiene PRIORIDAD
+    # sobre los dos filtros de abajo. Sin esto, un pendiente real podía
+    # quedar postergado para siempre: con el paso de los días se vuelve
+    # "viejo" para el filtro de antigüedad, o el techo de una corrida
+    # concreta se llena con detecciones más nuevas y lo deja afuera otra
+    # vez — en ambos casos seguiría nunca enviándose pese a que ya estaba
+    # confirmado y seleccionado. Se separa "nuevas" en dos grupos: lo que
+    # ya venía pendiente (bypassa ambos filtros, se reintenta siempre) y
+    # lo detectado recién en ESTA corrida (sigue los dos filtros de
+    # siempre, sin cambios).
+    nuevas_pendientes_de_antes = [lic for lic in nuevas if pendiente_heredado.get(lic["id"], False)]
+    nuevas_recien_detectadas = [lic for lic in nuevas if not pendiente_heredado.get(lic["id"], False)]
+
     # El email es para "acción rápida" (pedido explícito del usuario
     # 2026-08-19) — no un volcado de todo lo relevante que haya en
     # vistos. Dos filtros antes de armar el mail (el catálogo del visor
-    # NO pasa por ninguno de los dos, sigue mostrando todo):
+    # NO pasa por ninguno de los dos, sigue mostrando todo), aplicados
+    # solo a lo recién detectado (ver arriba):
     #   1. Solo lo publicado hace poco (DIAS_MAX_PARA_ALERTA_POR_MAIL) —
     #      backlog viejo que recién se termina de procesar ahora no es
     #      una "novedad del día".
     #   2. Techo defensivo (MAX_ALERTAS_POR_EMAIL) — si aun así quedan
     #      demasiadas, se manda solo las de mayor score y se avisa cuántas
     #      quedaron afuera (siguen en el catálogo del visor).
-    nuevas_para_mail = [lic for lic in nuevas if _es_publicacion_reciente(lic)]
-    omitidas_por_antiguedad = len(nuevas) - len(nuevas_para_mail)
+    nuevas_para_mail_filtradas = [lic for lic in nuevas_recien_detectadas if _es_publicacion_reciente(lic)]
+    omitidas_por_antiguedad = len(nuevas_recien_detectadas) - len(nuevas_para_mail_filtradas)
     if omitidas_por_antiguedad:
         print(
             f"  {omitidas_por_antiguedad} relevante(s) publicada(s) hace más de "
@@ -1711,25 +2103,173 @@ def main(enviar_email_flag: bool = True) -> None:
         )
 
     omitidas_por_techo = 0
-    if len(nuevas_para_mail) > MAX_ALERTAS_POR_EMAIL:
-        nuevas_para_mail.sort(key=lambda lic: lic["clasificacion"].puntaje, reverse=True)
-        omitidas_por_techo = len(nuevas_para_mail) - MAX_ALERTAS_POR_EMAIL
-        nuevas_para_mail = nuevas_para_mail[:MAX_ALERTAS_POR_EMAIL]
+    if len(nuevas_para_mail_filtradas) > MAX_ALERTAS_POR_EMAIL:
+        nuevas_para_mail_filtradas.sort(key=lambda lic: lic["clasificacion"].puntaje, reverse=True)
+        omitidas_por_techo = len(nuevas_para_mail_filtradas) - MAX_ALERTAS_POR_EMAIL
+        nuevas_para_mail_filtradas = nuevas_para_mail_filtradas[:MAX_ALERTAS_POR_EMAIL]
         print(
             f"  {omitidas_por_techo} relevante(s) más publicada(s) recientemente, pero por "
             f"encima del techo de {MAX_ALERTAS_POR_EMAIL}/email — se mandan las de mayor "
             "score, el resto queda en el catálogo del visor."
         )
 
-    if (nuevas_para_mail or modificadas or novedades_seguimiento) and enviar_email_flag:
-        enviar_email(
+    if nuevas_pendientes_de_antes:
+        print(
+            f"  {len(nuevas_pendientes_de_antes)} notificación(es) pendiente(s) de un envío "
+            "anterior que falló — se reintentan con prioridad, sin pasar por el filtro de "
+            "antigüedad ni por el techo del email."
+        )
+    nuevas_para_mail = nuevas_pendientes_de_antes + nuevas_para_mail_filtradas
+
+    hay_contenido_para_mail = bool(nuevas_para_mail or modificadas or novedades_seguimiento)
+
+    # Corrección del usuario (séptima ronda, punto 1; extendida en la
+    # octava ronda a "modificadas"): activar y persistir
+    # "notificacion_pendiente" para ítems NUEVOS o MODIFICADOS (recién
+    # seleccionados en ESTA corrida, no heredados de antes) solo tiene
+    # sentido si de verdad se va a intentar enviar el email. Antes, este
+    # bloque corría SIEMPRE que hubiera contenido, sin mirar
+    # enviar_email_flag — si la corrida era --sin-email y se interrumpía
+    # DESPUÉS de este guardado intermedio pero ANTES de la reconciliación
+    # de abajo (que recién ahí resolvía notificacion_pendiente=False para
+    # lo nuevo, ver resultado_envio == "no_intentado"), el disco quedaba
+    # con un pendiente "falso": nunca hubo intención real de mandarlo esta
+    # corrida, pero una corrida normal futura lo vería pendiente y lo
+    # mandaría igual. La rama "modificadas" (más arriba, donde se detecta
+    # el cambio de hash) ya NO fuerza notificacion_pendiente=True por su
+    # cuenta — solo preserva el valor heredado — así que la activación
+    # real para "modificadas" también depende de este bloque.
+    #
+    # Los pendientes HEREDADOS (de una corrida anterior que sí intentó
+    # enviar y falló) no dependen de este bloque — ya quedaron en True
+    # desde el bloque de escritura de vistos de más arriba (ver
+    # pendiente_heredado/notificacion_pendiente_a_guardar), sin importar
+    # enviar_email_flag, y se persisten igual con el guardado final de
+    # cierre — eso no cambia, se preservan en --sin-email como siempre.
+    if enviar_email_flag and hay_contenido_para_mail:
+        # Corrección del usuario (segunda ronda, punto 1; extendida en la
+        # octava ronda a "modificadas"): "notificacion_pendiente" recién
+        # se activa ACÁ — nunca antes. Para "nuevas_para_mail" esto es
+        # una vez aplicados los filtros de antigüedad/techo: un ítem que
+        # es_cambio_notificable decidió incluir en "nuevas" pero que
+        # quedó afuera de nuevas_para_mail (omitidas_por_antiguedad/
+        # omitidas_por_techo) NO debe quedar marcado pendiente: nunca se
+        # intentó mandarlo, así que no hay nada que reintentar — antes,
+        # estos quedaban "pendientes" para siempre y se reprocesaban en
+        # cada corrida sin necesidad. "modificadas" no tiene filtro de
+        # antigüedad/techo (se incluyen todas), así que acá se activan
+        # directamente.
+        for _lic_seleccionada in nuevas_para_mail + modificadas:
+            _entrada_sel = vistos.get(_lic_seleccionada["id"])
+            if _entrada_sel is not None:
+                _entrada_sel["notificacion_pendiente"] = True
+
+        # Corrección del usuario (quinta ronda): persistir ACÁ,
+        # inmediatamente después de activar notificacion_pendiente y
+        # ANTES de intentar enviar_email() — no alcanza con que quede en
+        # memoria hasta el guardado final de abajo. El checkpoint
+        # periódico intra-corrida (CHECKPOINT_CADA_N_ITEMS, ver más
+        # arriba) solo corre DENTRO del loop principal de procesamiento,
+        # que ya terminó en este punto — nada vuelve a persistir vistos
+        # entre acá y el guardado final de cierre. Si el proceso se
+        # interrumpe (timeout del workflow, SIGKILL, lo que sea) después
+        # de este punto pero antes de ese guardado final, sin este
+        # guardado intermedio el disco quedaría con hash_actual y
+        # relevante_la_ultima_vez=True ya actualizados (eso sí lo
+        # persistió el checkpoint del loop) pero notificacion_pendiente=
+        # False (el valor heredado, de antes de activarlo acá) — la
+        # próxima corrida vería el mismo hash, no detectaría ningún
+        # pendiente, y la notificación se perdería en silencio para
+        # siempre (nunca se llegó a enviar ni queda ninguna señal en
+        # disco de que falta enviarla). Se persiste ahora, ANTES del
+        # intento de envío, para que ese escenario deje notificacion_
+        # pendiente=True en disco de todas formas — la próxima corrida la
+        # reintenta por el mismo mecanismo que ya existe para un envío
+        # que falló (ver necesita_reevaluacion/pendiente_heredado).
+        #
+        # No se toca acá el stamp "_meta.ultima_corrida_exitosa" — ese
+        # sigue escribiéndose solo en el guardado final, después de
+        # confirmar el envío y la reconciliación, para que una corrida
+        # interrumpida en cualquier punto posterior a este guardado
+        # intermedio siga detectándose como una caída real en la próxima
+        # corrida.
+        guardar_vistos(vistos)
+
+    # Hallazgo 9 (ESPECIFICACION_IMPLEMENTACION.md): el envío real se
+    # intenta ACÁ, y recién después se confirma en vistos qué se notificó
+    # de verdad. resultado_envio distingue 3 casos, no solo éxito/fracaso:
+    #   "enviado"      — enviar_email() se llamó y devolvió True.
+    #   "fallo"        — enviar_email() se llamó y devolvió False (SMTP
+    #                     caído, credenciales rechazadas, etc.) — NO se
+    #                     pierde: notificacion_pendiente queda True y la
+    #                     próxima corrida reintenta el ENVÍO (ver
+    #                     necesita_reevaluacion más arriba).
+    #   "no_intentado" — no había nada para mandar, o enviar_email_flag es
+    #                     False (--sin-email, debug local): supresión
+    #                     deliberada, no una falla — se resuelve
+    #                     notificacion_pendiente=False pero SIN contar
+    #                     "notificaciones" (pedido explícito del usuario:
+    #                     el contador debe reflejar correos efectivamente
+    #                     enviados, no simplemente intentados/generados).
+    if hay_contenido_para_mail and enviar_email_flag:
+        resultado_envio = "enviado" if enviar_email(
             nuevas_para_mail,
             modificadas,
             omitidas_por_techo + omitidas_por_antiguedad,
             novedades_seguimiento,
-        )
-    elif not nuevas_para_mail and not modificadas and not novedades_seguimiento:
+        ) else "fallo"
+    elif hay_contenido_para_mail and not enviar_email_flag:
+        resultado_envio = "no_intentado"
+        print("  --sin-email: no se intenta enviar (debug local) — no se cuenta como notificación enviada.")
+    else:
+        resultado_envio = "no_intentado"
         print("  Sin novedades para el email del día.")
+
+    # Reconciliación: "notificaciones" y "notificacion_pendiente" solo se
+    # confirman acá, y solo para lo que de verdad pasó por esta decisión de
+    # envío (nuevas_para_mail + modificadas — lo que quedó afuera por
+    # antigüedad/techo nunca llegó a marcarse "notificacion_pendiente",
+    # ver más arriba, así que el loop de abajo no les hace nada).
+    for _lic_notificada in nuevas_para_mail + modificadas:
+        _entrada = vistos.get(_lic_notificada["id"])
+        if not _entrada or not _entrada.get("notificacion_pendiente"):
+            continue
+        if resultado_envio == "enviado":
+            _entrada["notificaciones"] = _entrada.get("notificaciones", 0) + 1
+            _entrada["notificacion_pendiente"] = False
+        elif resultado_envio == "no_intentado":
+            # Corrección del usuario (segunda ronda, punto 2): si este ítem
+            # YA venía pendiente de una corrida anterior por una falla real
+            # de SMTP (pendiente_heredado), una corrida de --sin-email NO
+            # debe cancelar esa notificación — sigue genuinamente pendiente
+            # de un envío real. Solo se resuelve sin contar cuando el
+            # pendiente es nuevo de ESTA corrida (nunca hubo un intento real
+            # de enviarlo, ni en esta corrida ni en ninguna anterior).
+            if not pendiente_heredado.get(_lic_notificada["id"], False):
+                _entrada["notificacion_pendiente"] = False
+        # resultado_envio == "fallo": se deja notificacion_pendiente=True
+        # sin tocar "notificaciones" — se reintenta la próxima corrida.
+    if resultado_envio == "fallo":
+        print(
+            "  ⚠️ El envío de email falló — las notificaciones de esta corrida quedan "
+            "pendientes (notificacion_pendiente=True en vistos) y se reintentan en la "
+            "próxima corrida, no se pierden."
+        )
+
+    # 2026-10-09: se stampea SOLO acá, al llegar al final de la corrida sin
+    # excepciones — ver recuperando_de_caida arriba. Una corrida que se cae
+    # o se cancela a mitad de camino (ya sea por el checkpoint periódico de
+    # más arriba o por una excepción no capturada) NO actualiza este valor,
+    # así que la próxima corrida exitosa va a ver el gap real y va a tratar
+    # ese período como una recuperación de caída.
+    #
+    # Hallazgo 9: este stamp y guardar_vistos() se relocalizaron acá,
+    # DESPUÉS de intentar el envío de email y de la reconciliación de
+    # arriba — antes estaban ANTES de enviar_email(), así que
+    # "notificaciones" y el resto del estado de "vistos" quedaban
+    # persistidos aunque el envío real fallara.
+    vistos["_meta"] = {"ultima_corrida_exitosa": datetime.now().isoformat()}
+    guardar_vistos(vistos)
 
 
 def auditar() -> None:
@@ -1748,12 +2288,12 @@ def auditar() -> None:
     """
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M')}] Auditoría de relevancia (solo lectura, no modifica estado ni envía email)...")
 
-    licitaciones = obtener_licitaciones()
+    licitaciones = obtener_todas_las_fuentes()
     print(f"  Total obtenidas: {len(licitaciones)}")
 
     relevantes = 0
     for lic in licitaciones:
-        relevante, kw, fuente, texto_pliego = es_relevante(lic)
+        relevante, kw, fuente, texto_pliego, _estado_lectura, _detalle_lectura_incompleta = es_relevante(lic)
         if not relevante:
             continue
         relevantes += 1
@@ -1888,7 +2428,7 @@ def enviar_email_de_prueba_rango_fechas(desde: str, hasta: str) -> None:
     """
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M')}] Test con licitaciones publicadas entre {desde} y {hasta} (solo lectura, no modifica estado ni el catálogo del visor)...")
 
-    licitaciones = obtener_licitaciones()
+    licitaciones = obtener_todas_las_fuentes()
     print(f"  Total obtenidas: {len(licitaciones)}")
 
     en_rango = [lic for lic in licitaciones if (_fecha_lic_a_iso(lic.get("fecha", "")) or "") and desde <= _fecha_lic_a_iso(lic["fecha"]) <= hasta]
@@ -1896,7 +2436,7 @@ def enviar_email_de_prueba_rango_fechas(desde: str, hasta: str) -> None:
 
     nuevas: list[dict] = []
     for lic in en_rango:
-        relevante, kw, fuente, texto_pliego = es_relevante(lic)
+        relevante, kw, fuente, texto_pliego, _estado_lectura, _detalle_lectura_incompleta = es_relevante(lic)
         if not relevante:
             continue
         lic["keyword"] = kw
