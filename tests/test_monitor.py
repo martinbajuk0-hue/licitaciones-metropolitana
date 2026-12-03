@@ -77,7 +77,7 @@ class TestAlquilerDeInmueble(unittest.TestCase):
             "documentos": [],
             "url": "https://www.comprasestatales.gub.uy/ocds/release/test-concurso-12-2026",
         }
-        relevante, kw, fuente, texto = monitor.es_relevante(lic)
+        relevante, kw, fuente, texto, *_resto = monitor.es_relevante(lic)
         self.assertFalse(relevante, f"No debería ser relevante (alquiler de local), pero marcó: {kw!r} (fuente: {fuente})")
 
     def test_alquiler_de_inmueble_no_se_detecta_solo_por_la_palabra_local(self):
@@ -166,7 +166,7 @@ class TestEsRelevantePorCodigoArticulo(unittest.TestCase):
                 "url": "https://www.comprasestatales.gub.uy/ocds/release/llamado-1364508",
                 "codigos_articulo": ["63663"],
             }
-            relevante, kw, fuente, texto_pliego = monitor.es_relevante(lic)
+            relevante, kw, fuente, texto_pliego, *_resto = monitor.es_relevante(lic)
             self.assertTrue(relevante)
             self.assertEqual(fuente, monitor.FUENTE_CODIGO_ARTICULO)
             self.assertIn("TATAMI", kw)
@@ -185,7 +185,7 @@ class TestEsRelevantePorCodigoArticulo(unittest.TestCase):
                 "url": "https://www.comprasestatales.gub.uy/ocds/release/llamado-9999999",
                 "codigos_articulo": ["11111"],  # no está en el historial
             }
-            relevante, kw, fuente, texto_pliego = monitor.es_relevante(lic)
+            relevante, kw, fuente, texto_pliego, *_resto = monitor.es_relevante(lic)
             self.assertFalse(relevante)
 
     def test_filtro_de_alquiler_de_inmueble_pisa_al_match_por_codigo(self):
@@ -206,7 +206,7 @@ class TestEsRelevantePorCodigoArticulo(unittest.TestCase):
                 "url": "https://www.comprasestatales.gub.uy/ocds/release/test-alquiler-con-codigo",
                 "codigos_articulo": ["63663"],
             }
-            relevante, kw, fuente, texto_pliego = monitor.es_relevante(lic)
+            relevante, kw, fuente, texto_pliego, *_resto = monitor.es_relevante(lic)
             self.assertFalse(relevante)
 
     def test_sin_codigos_articulo_no_rompe_el_flujo_normal(self):
@@ -219,7 +219,7 @@ class TestEsRelevantePorCodigoArticulo(unittest.TestCase):
             "documentos": [],
             "url": "https://www.comprasestatales.gub.uy/ocds/release/test-sin-codigos",
         }
-        relevante, kw, fuente, texto_pliego = monitor.es_relevante(lic)
+        relevante, kw, fuente, texto_pliego, *_resto = monitor.es_relevante(lic)
         self.assertFalse(relevante)
 
 
@@ -254,7 +254,7 @@ class TestEsRelevanteLeeElPliegoAunConMatchPorTitulo(unittest.TestCase):
             "documentos": ["http://www.comprasestatales.gub.uy/Pliegos/pedido_1378007.zip"],
             "url": "https://www.comprasestatales.gub.uy/ocds/release/llamado-1378007",
         }
-        relevante, kw, fuente, texto_pliego = monitor.es_relevante(lic)
+        relevante, kw, fuente, texto_pliego, *_resto = monitor.es_relevante(lic)
 
         self.assertTrue(relevante)
         self.assertEqual(fuente, "título/descripción/ítems")
@@ -605,7 +605,7 @@ class TestMainFiltraEmailPorFechaYTecho(unittest.TestCase):
         ]
         mock_cargar_vistos.return_value = {}
         mock_obtener.return_value = licitaciones
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.side_effect = (
             lambda titulo, url, texto, errores, codigos_articulo=None, items_pliego=None: self._informe_falso(
                 60 if titulo == "Publicada hoy" else 90
@@ -661,7 +661,7 @@ class TestMainFiltraEmailPorFechaYTecho(unittest.TestCase):
             "_meta": {"ultima_corrida_exitosa": "2026-08-17T10:00:00"}
         }
         mock_obtener.return_value = licitaciones
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.side_effect = (
             lambda titulo, url, texto, errores, codigos_articulo=None, items_pliego=None: self._informe_falso(
                 60 if titulo == "Publicada hoy" else 90
@@ -712,7 +712,7 @@ class TestMainFiltraEmailPorFechaYTecho(unittest.TestCase):
         mock_obtener.return_value = licitaciones
 
         def _es_relevante(lic):
-            return True, "piso vinílico", "rubro", ""
+            return True, "piso vinílico", "rubro", "", "ok", []
 
         mock_es_relevante.side_effect = _es_relevante
 
@@ -767,7 +767,7 @@ class TestMainFiltraEmailPorFechaYTecho(unittest.TestCase):
         mock_obtener.return_value = [lic]
         # Matcheó por título/descripción — no por código ni alerta total,
         # que ya tenían bypass del filtro de score desde antes.
-        mock_es_relevante.return_value = (True, "piso de goma", "título/descripción/ítems", "")
+        mock_es_relevante.return_value = (True, "piso de goma", "título/descripción/ítems", "", "ok", [])
         mock_report_mod.analizar_licitacion.side_effect = lambda *a, **k: self._informe_falso(26)
 
         monitor.main()
@@ -807,13 +807,17 @@ class TestMainFiltraEmailPorFechaYTecho(unittest.TestCase):
         licitaciones = [self._lic(f"id-{i}", f"Lic {i}", "2026-08-19", 50) for i in range(n)]
         mock_cargar_vistos.return_value = {}
         mock_obtener.return_value = licitaciones
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.side_effect = lambda *a, **k: self._informe_falso(50)
 
         monitor.main()
 
-        # 2 checkpoints intermedios + 1 guardado final = 3.
-        self.assertEqual(mock_guardar_vistos.call_count, 3)
+        # 2 checkpoints intermedios del loop de procesamiento + 1 guardado
+        # de "notificacion_pendiente" inmediatamente antes de intentar el
+        # envío (corrección del usuario, quinta ronda — ver
+        # TestEtapa1PersistenciaDePendientesAntesDelEnvio) + 1 guardado
+        # final tras la reconciliación = 4.
+        self.assertEqual(mock_guardar_vistos.call_count, 4)
 
 
 class TestHashContenidoIncluyeDocumentosEItems(unittest.TestCase):
@@ -923,7 +927,7 @@ class TestMainReevaluaAclaracionesYMigracionDeHash(unittest.TestCase):
             }
         }
         mock_obtener.return_value = [lic_con_aclaracion]
-        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
         mock_report_mod.analizar_licitacion.return_value = self._informe_falso(60)
 
         monitor.main()
@@ -973,7 +977,7 @@ class TestMainReevaluaAclaracionesYMigracionDeHash(unittest.TestCase):
             }
         }
         mock_obtener.return_value = [lic_con_ajuste]
-        mock_es_relevante.return_value = (False, None, None, "")
+        mock_es_relevante.return_value = (False, None, None, "", "ok", [])
 
         monitor.main()
 
@@ -1107,7 +1111,7 @@ class TestAlertasOperativas(unittest.TestCase):
             "_meta": {"ultima_corrida_exitosa": "2026-08-17T10:00:00"}
         }
         mock_obtener.return_value = [self._lic("nueva-hoy", "Publicada hoy", "2026-08-19", 60)]
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.return_value = self._informe_falso(60)
 
         monitor.main()
@@ -1142,7 +1146,7 @@ class TestAlertasOperativas(unittest.TestCase):
             "_meta": {"ultima_corrida_exitosa": "2026-08-19T06:00:00"}
         }
         mock_obtener.return_value = [self._lic("nueva-hoy", "Publicada hoy", "2026-08-19", 60)]
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.return_value = self._informe_falso(60)
 
         monitor.main()
@@ -1173,7 +1177,7 @@ class TestAlertasOperativas(unittest.TestCase):
 
         mock_cargar_vistos.return_value = {}
         mock_obtener.return_value = [self._lic("nueva-hoy", "Publicada hoy", "2026-08-19", 60)]
-        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "")
+        mock_es_relevante.return_value = (True, "piso vinílico", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.return_value = self._informe_falso(60)
 
         # obtener_licitaciones() está mockeada, así que su reset real del
@@ -2021,7 +2025,7 @@ class TestMainCombinaFeedOcdsConSistemaPropio(unittest.TestCase):
         mock_datetime.fromisoformat = datetime.fromisoformat
         mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
         mock_cargar_vistos.return_value = {}
-        mock_es_relevante.return_value = (True, "moquette", "rubro", "")
+        mock_es_relevante.return_value = (True, "moquette", "rubro", "", "ok", [])
         mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
 
         mock_obtener_ocds.return_value = [self._lic("llamado-1390410", "Licitación Abreviada 50/2026")]
@@ -2040,6 +2044,1701 @@ class TestMainCombinaFeedOcdsConSistemaPropio(unittest.TestCase):
         self.assertEqual(mock_catalogo.registrar_llamado.call_count, 2)
         ids_registrados = {args[0]["id"] for args, _ in mock_catalogo.registrar_llamado.call_args_list}
         self.assertEqual(ids_registrados, {"llamado-1390410", "arce-municipal:i507206"})
+
+
+class TestEtapa1ReintentoDeLecturaIncompletaYNotificaciones(unittest.TestCase):
+    """Etapa 1 (ESPECIFICACION_IMPLEMENTACION.md, Hallazgo 3 + 7 + 9):
+    - Un pliego marcado "incompleta" en una corrida anterior se reintenta
+      en la siguiente aunque el hash no haya cambiado (antes, un hash
+      idéntico cortaba el procesamiento antes de mirar esto).
+    - Una vez agotados MAX_REINTENTOS_LECTURA_INCOMPLETA, se deja de
+      insistir.
+    - Un reintento que confirma exactamente lo mismo que ya se había
+      notificado antes no duplica el email.
+    """
+
+    def _lic(self, id_="lic-1", titulo="Licitación con pliego", documentos=None, items_pliego=None):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": "2026-12-01",
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": documentos or [],
+            "items_pliego": items_pliego or [],
+        }
+
+    def _informe_falso(self, score=60):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=score, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_lectura_incompleta_se_reintenta_aunque_el_hash_no_cambie(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_enviar_email.return_value = True
+
+        lic = self._lic()
+        hash_actual = monitor._hash_contenido(lic)
+
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic["titulo"],
+                "hash": hash_actual,  # SIN cambios respecto a la corrida anterior
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-11-20T10:00:00",
+                "notificaciones": 0,
+                "relevante_la_ultima_vez": False,
+                "estado_lectura": "incompleta",
+                "detalle_lectura_incompleta": ["pliego.pdf: OCR no devolvió texto reconocible"],
+                "intentos_relectura": 1,
+            }
+        }
+        mock_obtener.return_value = [lic]
+        # Esta vez (reintento) la lectura se resuelve y resulta relevante.
+        mock_es_relevante.return_value = (
+            True, "piso vinílico", "título/descripción/ítems", "texto del pliego", "ok", [],
+        )
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        # Se reevaluó pese a que el hash no cambió — antes, esto se hubiera
+        # saltado por la rama "else: continue".
+        mock_es_relevante.assert_called_once()
+        mock_catalogo.registrar_llamado.assert_called_once()
+        args, _ = mock_enviar_email.call_args
+        nuevas_enviadas, _modificadas, _omitidas, _novedades = args
+        self.assertEqual([l["titulo"] for l in nuevas_enviadas], [lic["titulo"]])
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["estado_lectura"], "ok")
+        self.assertEqual(guardado["lic-1"]["intentos_relectura"], 0)
+        self.assertEqual(guardado["lic-1"]["notificaciones"], 1)
+        self.assertTrue(guardado["lic-1"]["relevante_la_ultima_vez"])
+        self.assertFalse(guardado["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_lectura_incompleta_deja_de_reintentarse_tras_agotar_el_tope(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+
+        lic = self._lic()
+        hash_actual = monitor._hash_contenido(lic)
+
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic["titulo"],
+                "hash": hash_actual,
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-11-01T10:00:00",
+                "notificaciones": 0,
+                "relevante_la_ultima_vez": False,
+                "estado_lectura": "incompleta",
+                "detalle_lectura_incompleta": ["pliego.pdf: error de red"],
+                "intentos_relectura": monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA,  # tope ya alcanzado
+            }
+        }
+        mock_obtener.return_value = [lic]
+
+        monitor.main()
+
+        # Ya se agotaron los reintentos: no se vuelve a llamar es_relevante
+        # para este id (se toma la rama "else: continue", igual que
+        # cualquier otro ítem con hash sin cambios).
+        mock_es_relevante.assert_not_called()
+        mock_catalogo.registrar_llamado.assert_not_called()
+        mock_enviar_email.assert_not_called()
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["intentos_relectura"], monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA)
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_relectura_que_confirma_lo_mismo_no_duplica_el_email(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        hash_actual = monitor._hash_contenido(lic)
+
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic["titulo"],
+                "hash": hash_actual,
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-11-01T10:00:00",
+                "notificaciones": 1,
+                "relevante_la_ultima_vez": True,  # YA se había notificado como relevante
+                "estado_lectura": "incompleta",   # pero un documento adicional había fallado
+                "detalle_lectura_incompleta": ["anexo2.pdf: error de red"],
+                "intentos_relectura": 1,
+                "notificacion_pendiente": False,
+            }
+        }
+        mock_obtener.return_value = [lic]
+        # El reintento esta vez lee todo bien y CONFIRMA que sigue siendo
+        # relevante (mismo resultado que ya se había notificado antes).
+        mock_es_relevante.return_value = (
+            True, "piso vinílico", "título/descripción/ítems", "texto del pliego", "ok", [],
+        )
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        mock_es_relevante.assert_called_once()
+        # Sigue entrando al catálogo (catalogo.registrar_llamado no depende
+        # de si se notifica o no)...
+        mock_catalogo.registrar_llamado.assert_called_once()
+        # ...pero NO se duplica el email: no hay nada "notificable" nuevo.
+        mock_enviar_email.assert_not_called()
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["estado_lectura"], "ok")
+        self.assertEqual(guardado["lic-1"]["notificaciones"], 1)  # sin incrementar
+        self.assertFalse(guardado["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_falla_de_envio_no_pierde_la_notificacion(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Hallazgo 9: si enviar_email() devuelve False (Gmail caído,
+        credenciales rechazadas, etc.), la notificación NO se pierde — no
+        se cuenta como enviada, pero queda pendiente para la próxima
+        corrida en vez de marcarse "notificada" igual."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_enviar_email.return_value = False  # Gmail caído / rechazó el envío
+
+        lic = self._lic()
+        mock_cargar_vistos.return_value = {}
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        mock_enviar_email.assert_called_once()
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["notificaciones"], 0)
+        self.assertTrue(guardado["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_notificacion_pendiente_se_reintenta_y_se_confirma_en_la_proxima_corrida(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Continuación del escenario anterior: una corrida posterior, con
+        notificacion_pendiente=True arrastrado de la corrida que falló,
+        reintenta el ENVÍO (no la evaluación de relevancia) aunque el hash
+        no haya cambiado — y esta vez, con Gmail funcionando, confirma la
+        notificación."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_enviar_email.return_value = True  # esta vez Gmail SÍ acepta el envío
+
+        lic = self._lic()
+        hash_actual = monitor._hash_contenido(lic)
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic["titulo"],
+                "hash": hash_actual,
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-12-01T09:00:00",
+                "notificaciones": 0,             # la corrida anterior falló al enviar
+                "relevante_la_ultima_vez": True,
+                "estado_lectura": "ok",
+                "detalle_lectura_incompleta": [],
+                "intentos_relectura": 0,
+                "notificacion_pendiente": True,  # quedó pendiente de la corrida anterior
+            }
+        }
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        # El hash no cambió, pero notificacion_pendiente=True forzó la
+        # reevaluación (ver "necesita_reevaluacion" en main()).
+        mock_es_relevante.assert_called_once()
+        mock_enviar_email.assert_called_once()
+        args, _ = mock_enviar_email.call_args
+        nuevas_enviadas, _modificadas, _omitidas, _novedades = args
+        self.assertEqual([l["titulo"] for l in nuevas_enviadas], [lic["titulo"]])
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["notificaciones"], 1)
+        self.assertFalse(guardado["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_sin_email_no_cuenta_como_notificado_pero_resuelve_el_pendiente(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """--sin-email (enviar_email_flag=False) es una supresión
+        deliberada, no una falla: no debe incrementar "notificaciones"
+        (pedido explícito del usuario: el contador debe reflejar correos
+        EFECTIVAMENTE enviados), pero tampoco debe dejar el id reintentando
+        para siempre — se resuelve notificacion_pendiente=False."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        mock_cargar_vistos.return_value = {}
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main(enviar_email_flag=False)
+
+        mock_enviar_email.assert_not_called()
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-1"]["notificaciones"], 0)
+        self.assertFalse(guardado["lic-1"]["notificacion_pendiente"])
+
+
+class TestEnviarEmailDevuelveSiRealmenteSeEnvio(unittest.TestCase):
+    """Etapa 1 (Hallazgo 9): enviar_email() pasa de no tener ningún
+    `return` explícito (siempre None, incluso si el envío fallaba) a
+    devolver bool — main() usa este valor para decidir si confirma o no
+    la notificación en vistos (ver TestEtapa1ReintentoDeLecturaIncompletaYNotificaciones)."""
+
+    def _lic(self):
+        return {
+            "titulo": "Compra de pisos vinílicos",
+            "descripcion": "desc",
+            "fecha": "2026-12-01",
+            "url": "https://example.com/llamado-1",
+            "url_ficha": "https://example.com/llamado-1",
+            "documentos": [],
+            "items_pliego": [],
+        }
+
+    @patch("monitor.smtplib.SMTP_SSL")
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_envio_exitoso_devuelve_true(self, mock_gmail_user, mock_gmail_pass, mock_dest, mock_smtp):
+        mock_gmail_user.return_value = "bot@example.com"
+        mock_gmail_pass.return_value = "x"
+        mock_dest.return_value = "martin@example.com"
+
+        self.assertTrue(monitor.enviar_email([self._lic()], []))
+
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_sin_credenciales_devuelve_false(self, mock_gmail_user, mock_gmail_pass, mock_dest):
+        mock_gmail_user.return_value = None
+        mock_gmail_pass.return_value = None
+        mock_dest.return_value = "martin@example.com"
+
+        self.assertFalse(monitor.enviar_email([self._lic()], []))
+
+    @patch("monitor.smtplib.SMTP_SSL")
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_falla_smtp_no_cubierta_por_los_except_especificos_devuelve_false_sin_propagar(
+        self, mock_gmail_user, mock_gmail_pass, mock_dest, mock_smtp,
+    ):
+        mock_gmail_user.return_value = "bot@example.com"
+        mock_gmail_pass.return_value = "x"
+        mock_dest.return_value = "martin@example.com"
+        # Un error de conexión (no es SMTPRecipientsRefused ni
+        # SMTPResponseException, los dos únicos except específicos) — antes
+        # esto se propagaba sin capturar y tiraba abajo el resto de main().
+        mock_smtp.return_value.__enter__.side_effect = OSError("Network is unreachable")
+
+        self.assertFalse(monitor.enviar_email([self._lic()], []))
+
+    @patch("monitor.smtplib.SMTP_SSL")
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_smtp_recipients_refused_devuelve_false(self, mock_gmail_user, mock_gmail_pass, mock_dest, mock_smtp):
+        mock_gmail_user.return_value = "bot@example.com"
+        mock_gmail_pass.return_value = "x"
+        mock_dest.return_value = "martin@example.com"
+        server = mock_smtp.return_value.__enter__.return_value
+        server.sendmail.side_effect = monitor.smtplib.SMTPRecipientsRefused(
+            {"martin@example.com": (550, b"rejected")}
+        )
+
+        self.assertFalse(monitor.enviar_email([self._lic()], []))
+
+    @patch("monitor.smtplib.SMTP_SSL")
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_rechazo_parcial_de_destinatarios_no_se_trata_como_fallo_total(
+        self, mock_gmail_user, mock_gmail_pass, mock_dest, mock_smtp,
+    ):
+        """Corrección del usuario (tercera ronda): server.sendmail() solo
+        devuelve un dict de rechazados (en vez de lanzar SMTPRecipientsRefused)
+        cuando AL MENOS UN destinatario sí recibió el correo — por contrato de
+        smtplib, "return senderrs" solo se alcanza cuando "somebody got our
+        mail". Tratar esto como fallo total (devolver False) haría que la
+        próxima corrida reintente el envío completo y duplique el correo a
+        quienes ya lo recibieron. enviar_email() debe seguir devolviendo True
+        en este caso, solo logueando el rechazo parcial."""
+        mock_gmail_user.return_value = "bot@example.com"
+        mock_gmail_pass.return_value = "x"
+        mock_dest.return_value = "martin@example.com,colega@example.com"
+        server = mock_smtp.return_value.__enter__.return_value
+        server.sendmail.return_value = {"colega@example.com": (550, b"User unknown")}
+
+        self.assertTrue(monitor.enviar_email([self._lic()], []))
+
+    @patch("monitor.smtplib.SMTP_SSL")
+    @patch("monitor.settings.email_destino")
+    @patch("monitor.settings.gmail_app_password")
+    @patch("monitor.settings.gmail_user")
+    def test_dest_se_pasa_como_string_unico_no_como_lista(
+        self, mock_gmail_user, mock_gmail_pass, mock_dest, mock_smtp,
+    ):
+        """Documenta por qué el rechazo parcial es hoy inalcanzable en
+        producción: EMAIL_DESTINO (vía settings.email_destino()) se pasa tal
+        cual a server.sendmail(), sin separarlo en una lista de direcciones
+        — smtplib envuelve un string bare en una lista de UN elemento, así
+        que "ese uno rechazado" siempre coincide con "todos rechazados" y
+        dispara SMTPRecipientsRefused en vez de devolver un dict parcial."""
+        mock_gmail_user.return_value = "bot@example.com"
+        mock_gmail_pass.return_value = "x"
+        mock_dest.return_value = "martin@example.com"
+        server = mock_smtp.return_value.__enter__.return_value
+        server.sendmail.return_value = {}
+
+        monitor.enviar_email([self._lic()], [])
+
+        _from, to_addrs, _msg = server.sendmail.call_args[0]
+        self.assertEqual(to_addrs, "martin@example.com")
+        self.assertIsInstance(to_addrs, str)
+
+
+class TestObtenerTodasLasFuentesUsadaPorLosTresModos(unittest.TestCase):
+    """Etapa 1 (Hallazgo 8): antes, main() era el único de los 3 modos que
+    combinaba el feed OCDS/RSS principal con el buscador municipal propio
+    de Montevideo/Canelones — auditar() y
+    enviar_email_de_prueba_rango_fechas() solo veían el feed principal.
+    obtener_todas_las_fuentes() centraliza la unión para los 3 modos."""
+
+    def _lic(self, id_, titulo, fecha="2026-12-01"):
+        return {
+            "id": id_, "titulo": titulo, "descripcion": "desc", "fecha": fecha,
+            "url": f"https://example.com/{id_}", "url_ficha": f"https://example.com/{id_}",
+            "documentos": [], "items_pliego": [],
+        }
+
+    @patch("monitor.es_relevante")
+    @patch("monitor._obtener_llamados_sistema_propio_seguro")
+    @patch("monitor.obtener_licitaciones")
+    def test_auditar_combina_ambas_fuentes(self, mock_obtener_ocds, mock_obtener_municipal, mock_es_relevante):
+        mock_obtener_ocds.return_value = [self._lic("llamado-1", "Llamado OCDS")]
+        mock_obtener_municipal.return_value = [self._lic("arce-municipal:i1", "Llamado municipal")]
+        mock_es_relevante.return_value = (False, None, None, "", "ok", [])
+
+        monitor.auditar()
+
+        mock_obtener_municipal.assert_called_once()
+        ids_evaluados = {args[0]["id"] for args, _ in mock_es_relevante.call_args_list}
+        self.assertEqual(ids_evaluados, {"llamado-1", "arce-municipal:i1"})
+
+    @patch("monitor.es_relevante")
+    @patch("monitor._obtener_llamados_sistema_propio_seguro")
+    @patch("monitor.obtener_licitaciones")
+    def test_enviar_email_de_prueba_rango_fechas_combina_ambas_fuentes(
+        self, mock_obtener_ocds, mock_obtener_municipal, mock_es_relevante,
+    ):
+        mock_obtener_ocds.return_value = [self._lic("llamado-2", "Llamado OCDS", fecha="2026-12-01")]
+        mock_obtener_municipal.return_value = [
+            self._lic("arce-municipal:i2", "Llamado municipal", fecha="2026-12-01")
+        ]
+        mock_es_relevante.return_value = (False, None, None, "", "ok", [])
+
+        monitor.enviar_email_de_prueba_rango_fechas("2026-12-01", "2026-12-01")
+
+        mock_obtener_municipal.assert_called_once()
+        ids_evaluados = {args[0]["id"] for args, _ in mock_es_relevante.call_args_list}
+        self.assertEqual(ids_evaluados, {"llamado-2", "arce-municipal:i2"})
+
+
+class TestEsRelevanteDevuelveEstadoDeLecturaIncompleta(unittest.TestCase):
+    """Corrección del usuario (segunda ronda, punto 4): confirmar la
+    cadena completa fallo de OCR -> DocumentoExtraido.error ->
+    PliegoExtraido.documentos_con_error -> estado_lectura="incompleta",
+    y que _texto_pliego_enriquecido() (dentro de es_relevante()) de verdad
+    deja el PliegoExtraido cacheado en lic["_pliego_leido"] para que
+    _estado_lectura() lo pueda leer — no alcanza con confiar en que el
+    diff "se ve bien"."""
+
+    @patch("monitor._leer_pliego")
+    def test_documento_con_error_se_traduce_en_estado_lectura_incompleta(self, mock_leer_pliego):
+        mock_pliego = monitor.parser_mod.PliegoExtraido(
+            documentos=[
+                monitor.parser_mod.DocumentoExtraido(
+                    nombre="pliego_escaneado.pdf", url="http://x/pliego_escaneado.pdf", tipo="pdf",
+                    texto="",
+                    error=(
+                        "OCR intentado sobre un PDF con imagen incrustada y sin texto "
+                        "extraíble, pero no devolvió ningún texto reconocible"
+                    ),
+                )
+            ]
+        )
+        mock_leer_pliego.return_value = mock_pliego
+
+        lic = {
+            "titulo": "Compra Directa 161/2026",
+            "descripcion": "Adquisición de piso de goma (Tatami) encastrable.",
+            "documentos": ["http://x/pliego_escaneado.pdf"],
+            "url": "https://www.comprasestatales.gub.uy/ocds/release/llamado-1378007",
+        }
+        relevante, kw, fuente, texto_pliego, estado_lectura, detalle = monitor.es_relevante(lic)
+
+        self.assertTrue(relevante)
+        mock_leer_pliego.assert_called_once_with(lic)
+        # El PliegoExtraido queda cacheado en el propio lic (ver
+        # _texto_pliego_enriquecido(), dentro de es_relevante()) — es
+        # justo lo que _estado_lectura() necesita leer vía
+        # lic.get("_pliego_leido") para derivar el estado.
+        self.assertIs(lic["_pliego_leido"], mock_pliego)
+        self.assertEqual(mock_pliego.documentos_con_error, [mock_pliego.documentos[0]])
+        self.assertEqual(estado_lectura, "incompleta")
+        self.assertEqual(len(detalle), 1)
+        self.assertIn("pliego_escaneado.pdf", detalle[0])
+        self.assertIn("OCR intentado", detalle[0])
+
+    @patch("monitor._leer_pliego")
+    def test_documento_sin_error_se_traduce_en_estado_lectura_ok(self, mock_leer_pliego):
+        mock_pliego = monitor.parser_mod.PliegoExtraido(
+            documentos=[
+                monitor.parser_mod.DocumentoExtraido(
+                    nombre="pliego.pdf", url="http://x/pliego.pdf", tipo="pdf",
+                    texto="Secretaría Nacional del Deporte. Fecha de apertura: 15/10/2026.",
+                )
+            ]
+        )
+        mock_leer_pliego.return_value = mock_pliego
+
+        lic = {
+            "titulo": "Compra Directa 161/2026",
+            "descripcion": "Adquisición de piso de goma (Tatami) encastrable.",
+            "documentos": ["http://x/pliego.pdf"],
+            "url": "https://www.comprasestatales.gub.uy/ocds/release/llamado-1378007",
+        }
+        relevante, kw, fuente, texto_pliego, estado_lectura, detalle = monitor.es_relevante(lic)
+
+        self.assertTrue(relevante)
+        self.assertIs(lic["_pliego_leido"], mock_pliego)
+        self.assertEqual(estado_lectura, "ok")
+        self.assertEqual(detalle, [])
+
+
+class TestEtapa1CorreccionesSegundaRonda(unittest.TestCase):
+    """Segunda ronda de revisión del usuario sobre la Etapa 1 (2026-12-01):
+    cuatro problemas concretos sobre el diff ya entregado, más la pregunta
+    de si MAX_REINTENTOS_LECTURA_INCOMPLETA=3 debía permitir 3 reintentos
+    reales (y no 2, como hacía el conteo original). Ver la sección de
+    correcciones en ESPECIFICACION_IMPLEMENTACION.md."""
+
+    def _lic(self, id_="lic-1", titulo="Licitación con pliego", fecha="2026-12-01", documentos=None, items_pliego=None):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": documentos or [],
+            "items_pliego": items_pliego or [],
+        }
+
+    def _informe_falso(self, score=60):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=score, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_excluido_por_antiguedad_no_queda_pendiente_de_reintento(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Corrección del usuario, punto 1: un ítem relevante pero excluido
+        del email por antigüedad (DIAS_MAX_PARA_ALERTA_POR_MAIL) nunca se
+        intentó notificar — no debe quedar "notificacion_pendiente",
+        porque si no se reprocesaría para siempre sin necesidad."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 8, 19, 12, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        # Publicado hace 18 días: para que igual se analice (sin saltearse
+        # por backlog viejo) se simula una recuperación de caída, igual
+        # que test_backlog_viejo_si_entra_al_catalogo_recuperando_de_una_
+        # caida ya existente — lo que se está probando acá es la etapa
+        # SIGUIENTE (el filtro de antigüedad del email), no el chequeo de
+        # backlog en sí.
+        lic = self._lic(id_="lic-viejo", titulo="Backlog de hace semanas", fecha="2026-08-01")
+        mock_cargar_vistos.return_value = {"_meta": {"ultima_corrida_exitosa": "2026-08-17T10:00:00"}}
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        mock_catalogo.registrar_llamado.assert_called_once()
+        mock_enviar_email.assert_not_called()
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertFalse(guardado["lic-viejo"]["notificacion_pendiente"])
+        self.assertEqual(guardado["lic-viejo"]["notificaciones"], 0)
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_excluido_por_techo_no_queda_pendiente_de_reintento(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Corrección del usuario, punto 1 (continuación): lo mismo que la
+        antigüedad, pero para el techo MAX_ALERTAS_POR_EMAIL."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 12, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_enviar_email.return_value = True
+
+        # Un item extra por encima del techo, con un score estrictamente
+        # más bajo que todos los demás (scores decrecientes y únicos por
+        # índice) para que quede SIN AMBIGÜEDAD como el único excluido por
+        # el techo tras el sort estable — así se puede afirmar con
+        # precisión cuál id quedó afuera, en vez de "alguno de estos".
+        n = monitor.MAX_ALERTAS_POR_EMAIL + 1
+        licitaciones = [self._lic(id_=f"id-{i}", titulo=f"Lic {i}") for i in range(n)]
+        scores = {f"id-{i}": 90 - i for i in range(n)}  # id-0 es el de mayor score, id-(n-1) el de menor
+
+        mock_cargar_vistos.return_value = {}
+        mock_obtener.return_value = licitaciones
+        mock_es_relevante.side_effect = lambda lic: (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+
+        def _analizar(titulo, url, texto, errores, codigos_articulo=None, items_pliego=None):
+            idx = int(titulo.split()[-1])
+            return self._informe_falso(score=scores[f"id-{idx}"])
+
+        mock_report_mod.analizar_licitacion.side_effect = _analizar
+
+        monitor.main()
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        id_excluida = f"id-{n - 1}"  # el de menor score — el único que no entra en el techo
+        args, _ = mock_enviar_email.call_args
+        nuevas_enviadas, _modificadas, _omitidas, _novedades = args
+        self.assertNotIn(id_excluida, [lic["id"] for lic in nuevas_enviadas])
+        self.assertEqual(len(nuevas_enviadas), monitor.MAX_ALERTAS_POR_EMAIL)
+
+        self.assertEqual(guardado["id-0"]["notificaciones"], 1)
+        self.assertFalse(guardado["id-0"]["notificacion_pendiente"])
+
+        self.assertFalse(
+            guardado[id_excluida]["notificacion_pendiente"],
+            f"{id_excluida} quedó excluida por el techo, no debería quedar pendiente",
+        )
+        self.assertEqual(guardado[id_excluida]["notificaciones"], 0)
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_pendiente_por_falla_smtp_sobrevive_sin_email_y_se_confirma_en_la_normal_siguiente(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Corrección del usuario, punto 2: secuencia de 3 corridas —
+        (1) falla el envío real (SMTP caído), (2) --sin-email (debug
+        local), (3) corrida normal con el envío funcionando. La
+        notificación debe seguir pendiente después de (1) y (2), y recién
+        confirmarse en (3) — --sin-email no debe cancelar un pendiente
+        heredado de una falla real."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        # --- Corrida 1: falla el envío real ---
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_cargar_vistos.return_value = {}
+        mock_enviar_email.return_value = False
+        monitor.main()
+
+        guardado_1 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_1["lic-1"]["notificaciones"], 0)
+        self.assertTrue(guardado_1["lic-1"]["notificacion_pendiente"])
+
+        # --- Corrida 2: --sin-email (debug local) ---
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 15, 0)
+        mock_cargar_vistos.return_value = guardado_1
+        mock_enviar_email.reset_mock()
+        monitor.main(enviar_email_flag=False)
+
+        mock_enviar_email.assert_not_called()
+        guardado_2 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_2["lic-1"]["notificaciones"], 0)
+        self.assertTrue(
+            guardado_2["lic-1"]["notificacion_pendiente"],
+            "--sin-email no debería cancelar un pendiente heredado de una falla real de SMTP",
+        )
+
+        # --- Corrida 3: normal, el envío funciona ---
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_cargar_vistos.return_value = guardado_2
+        mock_enviar_email.return_value = True
+        monitor.main()
+
+        guardado_3 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_3["lic-1"]["notificaciones"], 1)
+        self.assertFalse(guardado_3["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_relectura_incompleta_con_resultado_negativo_preserva_el_antecedente_y_no_duplica_email(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Corrección del usuario, punto 3: si una licitación ya notificada
+        como relevante (relevante_la_ultima_vez=True) tiene, en una
+        corrida de reintento, una lectura incompleta que esta vez no
+        encuentra match (relevante=False), NO se debe pisar el antecedente
+        con False — se preserva, para que la relectura siguiente que SÍ
+        confirme relevancia no dispare un email duplicado."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        hash_actual = monitor._hash_contenido(lic)
+
+        # --- Corrida 1: ya notificada antes, esta vez la relectura
+        # (todavía pendiente de resolverse, por eso estado_lectura ya
+        # venía "incompleta") da un resultado negativo no confiable.
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic["titulo"],
+                "hash": hash_actual,
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-11-01T10:00:00",
+                "notificaciones": 1,
+                "relevante_la_ultima_vez": True,
+                "estado_lectura": "incompleta",
+                "detalle_lectura_incompleta": ["doc.pdf: error de red"],
+                "intentos_relectura": 1,
+                "notificacion_pendiente": False,
+            }
+        }
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (False, None, None, "", "incompleta", ["doc.pdf: error de red (otra vez)"])
+
+        monitor.main()
+
+        mock_es_relevante.assert_called_once()  # se reevaluó por estado_lectura="incompleta"
+        mock_catalogo.registrar_llamado.assert_not_called()  # relevante=False esta vez: no entra al catálogo
+        mock_enviar_email.assert_not_called()
+
+        guardado_1 = mock_guardar_vistos.call_args_list[-1][0][0]
+        # El antecedente NO se pierde pese a que esta corrida dio False.
+        self.assertTrue(guardado_1["lic-1"]["relevante_la_ultima_vez"])
+        self.assertEqual(guardado_1["lic-1"]["estado_lectura"], "incompleta")
+        self.assertEqual(guardado_1["lic-1"]["notificaciones"], 1)  # sin cambios
+
+        # --- Corrida 2: la relectura ahora sí se completa y confirma
+        # relevancia — no debe duplicar el email.
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_cargar_vistos.return_value = guardado_1
+        mock_es_relevante.reset_mock()
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "texto", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        monitor.main()
+
+        mock_es_relevante.assert_called_once()
+        mock_catalogo.registrar_llamado.assert_called_once()  # sí entra al catálogo esta vez
+        mock_enviar_email.assert_not_called()  # pero NO se duplica el email
+
+        guardado_2 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_2["lic-1"]["estado_lectura"], "ok")
+        self.assertEqual(guardado_2["lic-1"]["notificaciones"], 1)  # sigue en 1, no se duplicó
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_reintento_de_aviso_de_modificacion_tras_fallo_de_envio_conserva_clasificacion(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Pedido explícito del usuario: un aviso de "modificada" cuyo
+        envío falló se reintenta en la corrida siguiente con una
+        clasificación (score) correcta y recién calculada — no un
+        placeholder ni datos corruptos, aunque el reintento pase por el
+        camino de es_relevante() y no por la rama de "modificadas" (el
+        hash ya no vuelve a cambiar en el reintento)."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic_v1 = self._lic(items_pliego=[{"descripcion": "versión original"}])
+        hash_v1 = monitor._hash_contenido(lic_v1)
+        lic_v2 = self._lic(items_pliego=[{"descripcion": "versión modificada"}])
+        hash_v2 = monitor._hash_contenido(lic_v2)
+        self.assertNotEqual(hash_v1, hash_v2)
+
+        # --- Corrida 1: cambia el hash de un llamado ya relevante -> rama
+        # "modificadas" -> falla el envío.
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 9, 0)
+        mock_cargar_vistos.return_value = {
+            "lic-1": {
+                "titulo": lic_v1["titulo"],
+                "hash": hash_v1,
+                "hash_version": monitor.HASH_CONTENIDO_VERSION,
+                "primera_deteccion": "2026-11-01T10:00:00",
+                "notificaciones": 1,
+                "relevante_la_ultima_vez": True,
+                "estado_lectura": "ok",
+                "detalle_lectura_incompleta": [],
+                "intentos_relectura": 0,
+                "notificacion_pendiente": False,
+            }
+        }
+        mock_obtener.return_value = [lic_v2]
+        mock_enviar_email.return_value = False
+
+        monitor.main()
+
+        mock_es_relevante.assert_not_called()  # rama "modificadas": no reevalúa relevancia
+        guardado_1 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_1["lic-1"]["hash"], hash_v2)
+        self.assertEqual(guardado_1["lic-1"]["notificaciones"], 1)  # sin confirmar, falló el envío
+        self.assertTrue(guardado_1["lic-1"]["notificacion_pendiente"])
+
+        # --- Corrida 2: mismo hash (v2) que quedó guardado — el reintento
+        # entra por es_relevante() (ya no por "modificadas", el hash no
+        # volvió a cambiar), con una clasificación real y distinta (score
+        # 77) para confirmar que no es un valor arrastrado/placeholder.
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_cargar_vistos.return_value = guardado_1
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso(score=77)
+        mock_enviar_email.reset_mock()
+        mock_enviar_email.return_value = True
+
+        monitor.main()
+
+        mock_es_relevante.assert_called_once()
+        args, _ = mock_enviar_email.call_args
+        nuevas_enviadas, _modificadas, _omitidas, _novedades = args
+        self.assertEqual(len(nuevas_enviadas), 1)
+        self.assertEqual(nuevas_enviadas[0]["clasificacion"].puntaje, 77)
+
+        guardado_2 = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_2["lic-1"]["notificaciones"], 2)
+        self.assertFalse(guardado_2["lic-1"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_reintentos_de_lectura_incompleta_permite_exactamente_max_reintentos_tras_el_intento_original(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Confirma la semántica corregida de MAX_REINTENTOS_LECTURA_
+        INCOMPLETA: el intento ORIGINAL que queda incompleto no cuenta
+        como reintento — recién a partir de la segunda corrida (la
+        primera reevaluación) se empieza a contar. Con MAX=3 se permiten
+        3 reintentos reales después del intento original (4 intentos en
+        total) antes de dejar de insistir."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (False, None, None, "", "incompleta", ["doc.pdf: error de red"])
+        mock_cargar_vistos.return_value = {}
+
+        intentos_esperados_tras_cada_corrida = [0, 1, 2, 3]
+        vistos_actual: dict = {}
+        for i, intentos_esperados in enumerate(intentos_esperados_tras_cada_corrida, start=1):
+            mock_datetime.now.return_value = datetime(2026, 12, i, 9, 0)
+            mock_cargar_vistos.return_value = vistos_actual
+            mock_es_relevante.reset_mock()
+
+            monitor.main()
+
+            # Hasta la corrida 4 inclusive, siempre se reevalúa (corrida 1:
+            # es nueva; corridas 2-4: intentos_relectura previo < 3).
+            mock_es_relevante.assert_called_once()
+            vistos_actual = mock_guardar_vistos.call_args_list[-1][0][0]
+            self.assertEqual(vistos_actual["lic-1"]["intentos_relectura"], intentos_esperados)
+            self.assertEqual(vistos_actual["lic-1"]["estado_lectura"], "incompleta")
+
+        # Corrida 5: ya se agotaron los 3 reintentos (intentos_relectura
+        # quedó en 3) — no se vuelve a llamar es_relevante().
+        mock_datetime.now.return_value = datetime(2026, 12, 5, 9, 0)
+        mock_cargar_vistos.return_value = vistos_actual
+        mock_es_relevante.reset_mock()
+
+        monitor.main()
+
+        mock_es_relevante.assert_not_called()
+        vistos_final = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(vistos_final["lic-1"]["intentos_relectura"], 3)
+
+
+class TestEtapa1PersistenciaDePendientesAntesDelEnvio(unittest.TestCase):
+    """Quinta ronda de revisión del usuario (2026-12-02): notificacion_
+    pendiente se activa después de los filtros de antigüedad/techo, pero
+    antes de esta corrección solo quedaba en memoria hasta el guardado
+    final de guardar_vistos() (después de intentar enviar_email() y de la
+    reconciliación). El checkpoint periódico intra-corrida
+    (CHECKPOINT_CADA_N_ITEMS) solo corre DENTRO del loop de procesamiento,
+    que ya terminó para cuando se activa el pendiente — así que si el
+    proceso se interrumpía entre la activación y ese guardado final (ej.
+    timeout del workflow durante el envío del email), el disco quedaba con
+    el hash ya actualizado (eso sí lo persistía el checkpoint del loop)
+    pero notificacion_pendiente=False — la próxima corrida no detectaba
+    nada para reintentar y la notificación se perdía en silencio para
+    siempre. Ahora se persiste inmediatamente después de activar el
+    pendiente, ANTES de llamar a enviar_email()."""
+
+    def _lic(self, id_="lic-1", titulo="Compra Directa 1/2026", fecha="2026-12-01"):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": [],
+            "items_pliego": [],
+        }
+
+    def _informe_falso(self, score=60):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=score, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_pendiente_queda_persistido_antes_de_llamar_a_enviar_email(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic()
+        mock_cargar_vistos.return_value = {}
+        mock_obtener.return_value = [lic]
+        mock_es_relevante.return_value = (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.return_value = self._informe_falso()
+
+        orden_de_llamadas: list[str] = []
+        estado_pendiente_al_momento_de_guardar: list[bool | None] = []
+
+        def fake_guardar_vistos(vistos):
+            orden_de_llamadas.append("guardar_vistos")
+            entrada = vistos.get(lic["id"])
+            estado_pendiente_al_momento_de_guardar.append(
+                entrada.get("notificacion_pendiente") if entrada else None
+            )
+
+        def fake_enviar_email(*args, **kwargs):
+            orden_de_llamadas.append("enviar_email")
+            return True
+
+        mock_guardar_vistos.side_effect = fake_guardar_vistos
+        mock_enviar_email.side_effect = fake_enviar_email
+
+        monitor.main()
+
+        # guardar_vistos() tiene que haberse llamado al menos una vez antes
+        # que enviar_email() (y al menos otra vez después, al cierre).
+        self.assertIn("guardar_vistos", orden_de_llamadas)
+        self.assertIn("enviar_email", orden_de_llamadas)
+        indice_primer_guardado = orden_de_llamadas.index("guardar_vistos")
+        indice_envio = orden_de_llamadas.index("enviar_email")
+        self.assertLess(
+            indice_primer_guardado, indice_envio,
+            "guardar_vistos() debe llamarse antes que enviar_email(), no después",
+        )
+        # Y en ESE primer guardado (el que ocurrió antes de intentar el
+        # envío), notificacion_pendiente ya debe estar persistido en True
+        # — no alcanza con que el cambio quede solo en memoria hasta el
+        # guardado final.
+        self.assertTrue(
+            estado_pendiente_al_momento_de_guardar[0],
+            "notificacion_pendiente debe estar persistido en True ANTES de intentar el envío",
+        )
+
+
+class TestEtapa1SextaRondaResolucionDePendientes(unittest.TestCase):
+    """Sexta ronda de revisión del usuario (2026-12-02), tres escenarios
+    sobre notificacion_pendiente que no quedaban resueltos explícitamente:
+    1) debe tener prioridad sobre los filtros de antigüedad/techo del
+       email (si no, puede quedar postergada para siempre); 2) si la
+       reevaluación confirma con lectura confiable que ya no es relevante,
+       el pendiente debe cancelarse explícitamente, no quedar colgado; 3)
+       si la lectura sigue incompleta hasta agotar los reintentos, el
+       pendiente debe resolverse (con alerta operativa) en vez de generar
+       un ciclo de reprocesamiento sin fin."""
+
+    def _lic(self, id_="lic-1", titulo="Licitación con pliego", fecha="2026-12-01"):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": [],
+            "items_pliego": [],
+        }
+
+    def _informe_falso(self, score=60):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=score, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    def _previo_pendiente(self, estado_lectura="ok", intentos_relectura=0, fecha_deteccion="2026-11-01T00:00:00"):
+        return {
+            "titulo": "pendiente de antes",
+            "hash": "hash-viejo-irrelevante",
+            "hash_version": monitor.HASH_CONTENIDO_VERSION,
+            "primera_deteccion": fecha_deteccion,
+            "notificaciones": 0,
+            "relevante_la_ultima_vez": True,
+            "estado_lectura": estado_lectura,
+            "detalle_lectura_incompleta": [],
+            "intentos_relectura": intentos_relectura,
+            "notificacion_pendiente": True,
+        }
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_pendiente_previo_tiene_prioridad_sobre_antiguedad_y_techo(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Punto 1: un pendiente heredado de un envío anterior que falló
+        no debe quedar afuera del email ni por antigüedad (fecha vieja) ni
+        por el techo (MAX_ALERTAS_POR_EMAIL ya lleno con detecciones
+        nuevas) — tiene prioridad sobre ambos filtros."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 1, 12, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+        mock_enviar_email.return_value = True
+
+        # Exactamente MAX_ALERTAS_POR_EMAIL detecciones NUEVAS (sin
+        # pendiente previo), publicadas hoy, con scores únicos — llenan el
+        # techo justo al límite (ninguna se excluye todavía por técho).
+        n = monitor.MAX_ALERTAS_POR_EMAIL
+        nuevas_lics = [self._lic(id_=f"nueva-{i}", titulo=f"Nueva {i}", fecha="2026-12-01") for i in range(n)]
+        scores = {f"nueva-{i}": 90 - i for i in range(n)}
+
+        # Un ítem adicional que YA venía "notificacion_pendiente=True" de
+        # una corrida anterior (SMTP falló): publicado hace mucho (sería
+        # excluido por antigüedad) y con el score más bajo de todos (sería
+        # excluido por techo si compitiera con los 30 de arriba).
+        lic_pendiente = self._lic(id_="lic-pendiente", titulo="Pendiente vieja", fecha="2026-08-01")
+
+        mock_cargar_vistos.return_value = {"lic-pendiente": self._previo_pendiente()}
+        mock_obtener.return_value = nuevas_lics + [lic_pendiente]
+        mock_es_relevante.side_effect = lambda lic: (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+
+        def _analizar(titulo, url, texto, errores, codigos_articulo=None, items_pliego=None):
+            if titulo == "Pendiente vieja":
+                return self._informe_falso(score=1)  # el más bajo de todos
+            idx = int(titulo.split()[-1])
+            return self._informe_falso(score=scores[f"nueva-{idx}"])
+
+        mock_report_mod.analizar_licitacion.side_effect = _analizar
+
+        monitor.main()
+
+        args, _ = mock_enviar_email.call_args
+        nuevas_enviadas, _modificadas, omitidas, _novedades = args
+        ids_enviados = [lic["id"] for lic in nuevas_enviadas]
+
+        # Las 30 nuevas entran todas (el techo se llena justo, nada se
+        # excluye todavía) Y el pendiente viejo entra IGUAL, por encima
+        # del techo nominal y pese a su fecha vieja — no se le aplicó
+        # ninguno de los dos filtros.
+        self.assertIn("lic-pendiente", ids_enviados)
+        self.assertEqual(len(nuevas_enviadas), n + 1)
+        self.assertEqual(omitidas, 0)
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-pendiente"]["notificaciones"], 1)
+        self.assertFalse(guardado["lic-pendiente"]["notificacion_pendiente"])
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_pendiente_se_cancela_explicitamente_si_reevaluacion_confirma_no_relevante(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Punto 2: si la reevaluación completa, con lectura CONFIABLE
+        (estado_lectura="ok"), confirma que el llamado ya no es relevante,
+        el pendiente debe cancelarse explícitamente — no debe quedar
+        "notificacion_pendiente=True" colgado para siempre."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic(id_="lic-ya-no-relevante", fecha="2026-12-01")
+        mock_cargar_vistos.return_value = {"lic-ya-no-relevante": self._previo_pendiente()}
+        mock_obtener.return_value = [lic]
+        # Lectura confiable ("ok") que confirma que ya no es relevante.
+        mock_es_relevante.return_value = (False, None, None, "", "ok", [])
+
+        monitor.main()
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertFalse(
+            guardado["lic-ya-no-relevante"]["notificacion_pendiente"],
+            "un resultado NO relevante con lectura confiable debe cancelar el pendiente",
+        )
+        # No había nada más para mandar — no se intenta ningún envío.
+        mock_enviar_email.assert_not_called()
+
+    @patch("monitor._enviar_alerta_operativa")
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_pendiente_se_cancela_y_alerta_al_agotar_reintentos_de_lectura_incompleta(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod, mock_alerta_operativa,
+    ):
+        """Punto 3: si la lectura sigue incompleta corrida tras corrida
+        hasta agotar MAX_REINTENTOS_LECTURA_INCOMPLETA, el pendiente debe
+        resolverse (cancelarse, con una alerta operativa para revisión
+        manual) en vez de seguir disparando necesita_reevaluacion sin
+        límite — evita el ciclo de reprocesamiento infinito."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic(id_="lic-roto", fecha="2026-12-01")
+        # Ya veía incompleta, y ya agotó los reintentos (intentos_relectura
+        # == MAX_REINTENTOS_LECTURA_INCOMPLETA).
+        previo = self._previo_pendiente(
+            estado_lectura="incompleta",
+            intentos_relectura=monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA,
+        )
+        mock_cargar_vistos.return_value = {"lic-roto": previo}
+        mock_obtener.return_value = [lic]
+        # Sigue incompleta en ESTA corrida también.
+        mock_es_relevante.return_value = (False, None, None, "", "incompleta", ["pliego.pdf: error de OCR"])
+
+        monitor.main()
+
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertFalse(
+            guardado["lic-roto"]["notificacion_pendiente"],
+            "reintentos agotados con lectura aún incompleta debe resolver (cancelar) el pendiente",
+        )
+        # intentos_relectura se mantiene en el tope, no sigue subiendo.
+        self.assertEqual(guardado["lic-roto"]["intentos_relectura"], monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA)
+        mock_alerta_operativa.assert_called_once()
+        asunto, cuerpo = mock_alerta_operativa.call_args[0]
+        self.assertIn("Licitación con pliego", asunto)  # el título de la licitación entra en el asunto
+        self.assertIn("pendiente", asunto.lower())
+        self.assertIn("reintentos", cuerpo.lower())
+        mock_enviar_email.assert_not_called()
+
+
+class TestEtapa1SeptimaRondaCasosLimite(unittest.TestCase):
+    """Séptima ronda de revisión del usuario (2026-12-02), dos últimos
+    casos límite sobre notificacion_pendiente: 1) --sin-email no debe
+    activar ni persistir pendientes NUEVOS en el guardado intermedio (solo
+    los heredados deben sobrevivir); 2) el agotamiento de reintentos para
+    un pendiente debe calcularse con el contador RESULTANTE del intento
+    actual (no con el previo, que deja una corrida de más), y una entrada
+    que YA llega con el límite agotado no debe disparar otra extracción
+    solo porque el pendiente siga activo."""
+
+    def _lic(self, id_="lic-1", titulo="Licitación con pliego", fecha="2026-12-01"):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": [],
+            "items_pliego": [],
+        }
+
+    def _informe_falso(self, score=60):
+        informe = MagicMock()
+        informe.markdown = "informe"
+        informe.clasificacion = MagicMock(puntaje=score, nivel=3, simbolo="★★★", etiqueta="Media")
+        informe.ya_adjudicados = []
+        informe.cierre = None
+        return informe
+
+    def _previo_pendiente(self, estado_lectura="ok", intentos_relectura=0):
+        return {
+            "titulo": "pendiente de antes",
+            "hash": "hash-viejo-irrelevante",
+            "hash_version": monitor.HASH_CONTENIDO_VERSION,
+            "primera_deteccion": "2026-11-01T00:00:00",
+            "notificaciones": 0,
+            "relevante_la_ultima_vez": True,
+            "estado_lectura": estado_lectura,
+            "detalle_lectura_incompleta": [],
+            "intentos_relectura": intentos_relectura,
+            "notificacion_pendiente": True,
+        }
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_sin_email_no_persiste_pendiente_nuevo_en_el_guardado_intermedio(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Punto 1: con --sin-email, un ítem recién detectado (sin
+        pendiente previo) NUNCA debe aparecer con notificacion_pendiente=
+        True en NINGÚN guardado de esta corrida — ni siquiera en uno
+        intermedio — porque nunca hubo intención real de mandarlo. Si el
+        proceso se "interrumpiera" justo después de cualquiera de los
+        guardados capturados acá, el disco no debe mostrar un pendiente
+        falso. El heredado, en cambio, debe seguir en True hasta el
+        final, como ya garantizaba la quinta/sexta ronda."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic_nueva = self._lic(id_="nueva-sin-email", fecha="2026-12-01")
+        lic_heredada = self._lic(id_="heredada-pendiente", fecha="2026-12-01")
+
+        mock_cargar_vistos.return_value = {"heredada-pendiente": self._previo_pendiente()}
+        mock_obtener.return_value = [lic_nueva, lic_heredada]
+        mock_es_relevante.side_effect = lambda lic: (True, "piso vinílico", "título/descripción/ítems", "", "ok", [])
+        mock_report_mod.analizar_licitacion.side_effect = lambda *a, **k: self._informe_falso(score=60)
+
+        snapshots_guardados = []
+
+        def fake_guardar_vistos(v):
+            snapshots_guardados.append(json.loads(json.dumps(v)))
+
+        mock_guardar_vistos.side_effect = fake_guardar_vistos
+
+        monitor.main(enviar_email_flag=False)
+
+        # --sin-email: nunca se intenta un envío real.
+        mock_enviar_email.assert_not_called()
+
+        # En NINGÚN guardado (ni intermedio ni final) el ítem recién
+        # detectado debe aparecer con notificacion_pendiente=True —
+        # simula que, aunque el proceso se hubiera interrumpido justo
+        # después de cualquiera de estos guardados, el disco nunca
+        # muestra un pendiente que nadie intentó mandar de verdad.
+        for snap in snapshots_guardados:
+            entrada_nueva = snap.get("nueva-sin-email")
+            if entrada_nueva is not None:
+                self.assertFalse(
+                    entrada_nueva.get("notificacion_pendiente"),
+                    "un ítem nuevo en --sin-email nunca debe quedar persistido como pendiente",
+                )
+
+        # El heredado sigue pendiente hasta el final — --sin-email no lo
+        # cancela (no cambia respecto a rondas anteriores).
+        guardado_final = snapshots_guardados[-1]
+        self.assertTrue(guardado_final["heredada-pendiente"]["notificacion_pendiente"])
+
+    @patch("monitor._enviar_alerta_operativa")
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_tercer_reintento_incompleto_cancela_pendiente_en_la_misma_corrida(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod, mock_alerta_operativa,
+    ):
+        """Punto 2 (primera parte): con intentos_relectura previo=2 (van 2
+        reintentos) y MAX_REINTENTOS_LECTURA_INCOMPLETA=3, si el 3er
+        reintento de ESTA corrida también termina incompleto, el contador
+        resultante pasa a 3 — justo el tope — y el pendiente debe
+        cancelarse (con alerta) en ESTA MISMA corrida, no recién en la
+        siguiente."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        self.assertEqual(monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA, 3)
+        lic = self._lic(id_="lic-tercer-reintento", fecha="2026-12-01")
+        previo = self._previo_pendiente(estado_lectura="incompleta", intentos_relectura=2)
+        mock_cargar_vistos.return_value = {"lic-tercer-reintento": previo}
+        mock_obtener.return_value = [lic]
+        # El 3er reintento de esta corrida también sigue incompleto.
+        mock_es_relevante.return_value = (False, None, None, "", "incompleta", ["pliego.pdf: error de OCR"])
+
+        monitor.main()
+
+        mock_es_relevante.assert_called_once()  # sí se reintentó esta vez (2 < 3)
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado["lic-tercer-reintento"]["intentos_relectura"], 3)
+        self.assertFalse(
+            guardado["lic-tercer-reintento"]["notificacion_pendiente"],
+            "el 3er reintento fallido debe cancelar el pendiente en la MISMA corrida, "
+            "no dejarlo para la siguiente",
+        )
+        mock_alerta_operativa.assert_called_once()
+        mock_enviar_email.assert_not_called()
+
+    @patch("monitor._enviar_alerta_operativa")
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_limite_ya_agotado_no_dispara_otra_extraccion(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod, mock_alerta_operativa,
+    ):
+        """Punto 2 (segunda parte): si la entrada YA llega con
+        intentos_relectura == MAX_REINTENTOS_LECTURA_INCOMPLETA (agotado
+        desde una corrida anterior) y notificacion_pendiente sigue activo,
+        no se debe llamar a es_relevante() de nuevo solo porque el
+        pendiente siga en True — se resuelve y alerta directo."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic = self._lic(id_="lic-ya-agotado", fecha="2026-12-01")
+        previo = self._previo_pendiente(
+            estado_lectura="incompleta",
+            intentos_relectura=monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA,
+        )
+        mock_cargar_vistos.return_value = {"lic-ya-agotado": previo}
+        mock_obtener.return_value = [lic]
+
+        monitor.main()
+
+        mock_es_relevante.assert_not_called()  # no hace falta otra extracción
+        guardado = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertFalse(guardado["lic-ya-agotado"]["notificacion_pendiente"])
+        self.assertEqual(guardado["lic-ya-agotado"]["intentos_relectura"], monitor.MAX_REINTENTOS_LECTURA_INCOMPLETA)
+        mock_alerta_operativa.assert_called_once()
+        mock_enviar_email.assert_not_called()
+
+
+class TestEtapa1OctavaRondaRamaModificadas(unittest.TestCase):
+    """Octava ronda de revisión del usuario (2026-12-02): la rama
+    "modificadas" (cambio de hash detectado sobre un llamado ya visto y
+    que ya era relevante) activaba notificacion_pendiente=True de forma
+    incondicional, sin mirar enviar_email_flag — el mismo riesgo que la
+    séptima ronda (punto 1) ya había cerrado para "nuevas_para_mail",
+    pero sin cerrarlo acá: un cambio recién detectado en una corrida
+    --sin-email podía quedar persistido como pendiente por el checkpoint
+    intra-loop si el proceso se interrumpía antes de la reconciliación
+    final, generando un pendiente "falso" que una corrida normal futura
+    reenviaría sin que nunca hubiera habido intención real de mandarlo
+    esta vez."""
+
+    def _lic(self, id_="lic-1", titulo="Licitación con pliego", fecha="2026-12-01"):
+        return {
+            "id": id_,
+            "titulo": titulo,
+            "descripcion": "desc",
+            "fecha": fecha,
+            "url": f"https://example.com/{id_}",
+            "url_ficha": f"https://example.com/{id_}",
+            "documentos": [],
+            "items_pliego": [],
+        }
+
+    def _previo_modificable(self, notificacion_pendiente=False, notificaciones=1):
+        """Un previo cuyo hash NO coincide con el que _hash_contenido()
+        calcula para el lic de _lic() de arriba — dispara la rama
+        "modificadas" — y que NO necesita reevaluación completa (lectura
+        ok, sin pendiente heredado por defecto), para que el cambio se
+        procese puramente por la rama de hash distinto."""
+        return {
+            "titulo": "título viejo, antes del cambio",
+            "hash": "hash-viejo-no-coincide-con-el-actual",
+            "hash_version": monitor.HASH_CONTENIDO_VERSION,
+            "primera_deteccion": "2026-11-01T00:00:00",
+            "notificaciones": notificaciones,
+            "relevante_la_ultima_vez": True,
+            "estado_lectura": "ok",
+            "detalle_lectura_incompleta": [],
+            "intentos_relectura": 0,
+            "notificacion_pendiente": notificacion_pendiente,
+        }
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_sin_email_modificada_nueva_no_persiste_pendiente_en_ningun_guardado(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """Con --sin-email, un cambio (rama "modificadas") detectado por
+        primera vez en ESTA corrida (sin pendiente heredado) nunca debe
+        aparecer con notificacion_pendiente=True en NINGÚN guardado —
+        exactamente el mismo criterio que la séptima ronda ya garantizaba
+        para "nuevas_para_mail", ahora también para "modificadas".
+
+        El guardado dedicado post-loop (gateado por enviar_email_flag
+        desde la séptima ronda) ya se salta en --sin-email sin importar
+        esta rama, así que el único punto donde el bug de la octava
+        ronda podía verse en el disco era el checkpoint periódico DENTRO
+        del loop principal (CHECKPOINT_CADA_N_ITEMS=25): por eso acá se
+        agregan ítems de relleno después de la 'modificada' hasta que ese
+        checkpoint se dispare, y se captura esa foto intermedia."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic_modificada = self._lic(id_="modificada-sin-email", fecha="2026-12-01")
+        rellenos = [self._lic(id_=f"relleno-{i}", fecha="2026-12-01") for i in range(2, 32)]
+        mock_cargar_vistos.return_value = {
+            "modificada-sin-email": self._previo_modificable(notificacion_pendiente=False),
+        }
+        mock_obtener.return_value = [lic_modificada] + rellenos
+        # Los rellenos sí pasan por es_relevante() (no tienen hash previo
+        # ni pendiente) — se marcan no relevantes para no sumar ruido.
+        mock_es_relevante.side_effect = lambda lic: (False, None, None, "", "ok", [])
+        mock_report_mod.analizar_licitacion.side_effect = lambda *a, **k: self._informe_falso(score=10)
+
+        snapshots_guardados = []
+
+        def fake_guardar_vistos(v):
+            snapshots_guardados.append(json.loads(json.dumps(v)))
+
+        mock_guardar_vistos.side_effect = fake_guardar_vistos
+
+        monitor.main(enviar_email_flag=False)
+
+        # El checkpoint periódico tiene que haberse disparado al menos
+        # una vez antes del guardado final — si no, el test no estaría
+        # probando nada (ver docstring).
+        self.assertGreater(
+            len(snapshots_guardados), 1,
+            "el checkpoint periódico no se disparó — subir la cantidad de rellenos",
+        )
+        mock_enviar_email.assert_not_called()
+        for snap in snapshots_guardados:
+            entrada = snap.get("modificada-sin-email")
+            if entrada is not None:
+                self.assertFalse(
+                    entrada.get("notificacion_pendiente"),
+                    "una 'modificada' nueva en --sin-email nunca debe quedar persistida como "
+                    "pendiente, ni siquiera en un guardado intermedio (checkpoint periódico)",
+                )
+
+    @patch("monitor.seguimiento_mod")
+    @patch("monitor.datetime")
+    @patch("monitor.enviar_email")
+    @patch("monitor.catalogo")
+    @patch("monitor.report_mod")
+    @patch("monitor._leer_pliego")
+    @patch("monitor.es_relevante")
+    @patch("monitor.guardar_vistos")
+    @patch("monitor.cargar_vistos")
+    @patch("monitor.obtener_licitaciones")
+    def test_modificada_se_activa_y_persiste_antes_del_envio_en_corrida_normal(
+        self, mock_obtener, mock_cargar_vistos, mock_guardar_vistos, mock_es_relevante,
+        mock_leer_pliego, mock_report_mod, mock_catalogo, mock_enviar_email, mock_datetime,
+        mock_seguimiento_mod,
+    ):
+        """En una corrida normal (enviar_email_flag=True, el default),
+        una "modificada" nueva sí debe quedar activada y persistida con
+        notificacion_pendiente=True ANTES de llamar a enviar_email() —
+        mismo criterio de persistencia previa al envío que ya regía para
+        "nuevas_para_mail" desde la quinta ronda — y confirmada
+        (notificaciones++, notificacion_pendiente=False) una vez que
+        enviar_email() devuelve True."""
+        mock_seguimiento_mod.cargar.return_value = {}
+        mock_datetime.now.return_value = datetime(2026, 12, 2, 9, 0)
+        mock_datetime.strptime = datetime.strptime
+        mock_datetime.fromisoformat = datetime.fromisoformat
+        mock_leer_pliego.return_value = monitor.parser_mod.PliegoExtraido()
+
+        lic_modificada = self._lic(id_="modificada-normal", fecha="2026-12-01")
+        mock_cargar_vistos.return_value = {
+            "modificada-normal": self._previo_modificable(notificacion_pendiente=False, notificaciones=1),
+        }
+        mock_obtener.return_value = [lic_modificada]
+
+        orden_de_eventos = []
+        mock_enviar_email.side_effect = lambda *a, **k: orden_de_eventos.append("enviar_email") or True
+
+        def fake_guardar_vistos(v):
+            orden_de_eventos.append("guardar_vistos")
+            entrada = v.get("modificada-normal")
+            if entrada is not None and entrada.get("notificacion_pendiente") and "enviar_email" not in orden_de_eventos:
+                orden_de_eventos.append("guardado_con_pendiente_antes_del_envio")
+
+        mock_guardar_vistos.side_effect = fake_guardar_vistos
+
+        monitor.main(enviar_email_flag=True)
+
+        mock_enviar_email.assert_called_once()
+        self.assertIn("guardado_con_pendiente_antes_del_envio", orden_de_eventos)
+        self.assertLess(
+            orden_de_eventos.index("guardado_con_pendiente_antes_del_envio"),
+            orden_de_eventos.index("enviar_email"),
+            "el pendiente de la 'modificada' debe persistirse ANTES de intentar enviar_email()",
+        )
+
+        guardado_final = mock_guardar_vistos.call_args_list[-1][0][0]
+        self.assertEqual(guardado_final["modificada-normal"]["notificaciones"], 2)
+        self.assertFalse(guardado_final["modificada-normal"]["notificacion_pendiente"])
 
 
 if __name__ == "__main__":
