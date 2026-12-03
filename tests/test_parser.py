@@ -95,11 +95,21 @@ class TestExtraerArchivoLocalConTimeout(unittest.TestCase):
         self.assertEqual(doc.paginas_leidas, 1)
 
     def test_extension_no_soportada_devuelve_error_sin_colgar(self):
-        path = Path(self._tmp_pdf(suffix=".zip"))
+        # 2026-12-01: antes este test usaba suffix=".zip" para simular una
+        # "extensión no soportada" — pero .zip SÍ es una extensión
+        # soportada (ver _EXTRACTORES/_extraer_zip), así que en realidad
+        # ejercitaba un camino distinto (un .zip corrupto, con el mensaje
+        # de error real de la librería zipfile, no el de "extensión no
+        # soportada" de extraer_archivo_local()). Confirmado contra el
+        # historial de git: esta falla es preexistente y no tiene relación
+        # con ningún cambio de esta sesión — era un test desactualizado
+        # desde que se agregó soporte de comprimidos. Se corrige usando
+        # una extensión que de verdad no está en EXTENSIONES_SOPORTADAS.
+        path = Path(self._tmp_pdf(suffix=".xyz"))
         path.write_bytes(b"contenido irrelevante")
 
         doc = parser_mod.extraer_archivo_local_con_timeout(
-            path, nombre="anexo.zip", url="https://x/anexo.zip", timeout_segundos=10,
+            path, nombre="anexo.xyz", url="https://x/anexo.xyz", timeout_segundos=10,
         )
 
         self.assertIsNotNone(doc.error)
@@ -259,11 +269,50 @@ class TestOcrPdfEscaneado(unittest.TestCase):
         self.assertIn("VINILICO", texto)
         self.assertEqual(paginas, 1)
 
-    def test_si_ocr_falla_se_degrada_a_texto_vacio_sin_excepcion(self):
-        # Fail-safe: con imagen incrustada (se intenta OCR) pero
-        # _ocr_pdf_escaneado() revienta (falta tesseract, imagen corrupta,
-        # lo que sea) — nunca debe propagar la excepción ni dejar el
-        # pliego entero sin leer, solo queda igual que sin este fallback.
+    def test_si_ocr_falla_se_propaga_como_error_del_documento_sin_romper_el_pliego(self):
+        # 2026-12-01 (Hallazgo 3 de la especificación de implementación,
+        # Etapa 1): antes, un fallo de OCR se degradaba en silencio a
+        # texto vacío SIN dejar ningún rastro en DocumentoExtraido.error —
+        # indistinguible de un pliego genuinamente irrelevante, lo que
+        # hacía que monitor.py lo tratara como "evaluado, no relevante" y
+        # lo descartara para siempre en vistos sin reintentar (ver
+        # claude/monitor_pipeline_estado.md). Ahora _extraer_pdf() propaga
+        # una excepción real; extraer_archivo_local() (una capa más
+        # arriba) ya tiene su propio try/except genérico que la convierte
+        # en un DocumentoExtraido.error normal — el resto del pliego y de
+        # la corrida siguen sin romperse (fail-safe intacto), solo que
+        # ahora el fallo queda registrado en vez de perderse.
+        pagina_mock = unittest.mock.MagicMock()
+        pagina_mock.extract_text.return_value = ""
+        pagina_mock.images = [unittest.mock.MagicMock()]
+        reader_mock = unittest.mock.MagicMock()
+        reader_mock.pages = [pagina_mock]
+
+        # Nivel unitario: _extraer_pdf() en sí mismo propaga.
+        with unittest.mock.patch("pypdf.PdfReader", return_value=reader_mock), \
+             unittest.mock.patch("parser._ocr_pdf_escaneado", side_effect=RuntimeError("falta tesseract")):
+            with self.assertRaises(RuntimeError):
+                parser_mod._extraer_pdf(Path("no-se-abre-esta-mockeado.pdf"))
+
+        # Nivel de integración: extraer_archivo_local() la convierte en un
+        # DocumentoExtraido.error, sin propagar nada hacia el pipeline.
+        with unittest.mock.patch("pypdf.PdfReader", return_value=reader_mock), \
+             unittest.mock.patch("parser._ocr_pdf_escaneado", side_effect=RuntimeError("falta tesseract")):
+            doc = parser_mod.extraer_archivo_local(
+                Path("no-se-abre-esta-mockeado.pdf"), nombre="pliego.pdf", url="https://x/pliego.pdf",
+            )
+
+        self.assertIsNotNone(doc.error)
+        self.assertIn("tesseract", doc.error)
+        self.assertFalse(doc.ok)
+
+    def test_ocr_sin_ningun_texto_reconocible_tambien_se_marca_como_error(self):
+        # Caso distinto del anterior: acá _ocr_pdf_escaneado() NO revienta
+        # (tesseract corrió sin excepción), pero no encontró ningún texto.
+        # No se puede confirmar si la página está genuinamente en blanco o
+        # si el OCR no pudo leerla (mala calidad de escaneo, rotación,
+        # etc.) — se trata con la misma cautela que un fallo franco, en
+        # vez de asumir silenciosamente "no es relevante" (ver Hallazgo 3).
         pagina_mock = unittest.mock.MagicMock()
         pagina_mock.extract_text.return_value = ""
         pagina_mock.images = [unittest.mock.MagicMock()]
@@ -271,11 +320,9 @@ class TestOcrPdfEscaneado(unittest.TestCase):
         reader_mock.pages = [pagina_mock]
 
         with unittest.mock.patch("pypdf.PdfReader", return_value=reader_mock), \
-             unittest.mock.patch("parser._ocr_pdf_escaneado", side_effect=RuntimeError("falta tesseract")):
-            texto, paginas = parser_mod._extraer_pdf(Path("no-se-abre-esta-mockeado.pdf"))
-
-        self.assertEqual(texto, "")
-        self.assertEqual(paginas, 1)
+             unittest.mock.patch("parser._ocr_pdf_escaneado", return_value=("", 1)):
+            with self.assertRaises(RuntimeError):
+                parser_mod._extraer_pdf(Path("no-se-abre-esta-mockeado.pdf"))
 
     def test_con_imagen_incrustada_y_sin_texto_si_llama_a_ocr(self):
         # Caso espejo del de "no dispara OCR" de arriba: CON imagen
