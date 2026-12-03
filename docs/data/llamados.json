@@ -2405,6 +2405,47 @@
       "CAMINERO DE PVC"
     ]
   },
+  "0adef1f232b314c1a37845254e8ef20a": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_flotantes",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391687.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 17:15:07",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "0adef1f232b314c1a37845254e8ef20a",
+    "informe": "informes/0adef1f232b314c1a37845254e8ef20a.md",
+    "keyword": "mdf + melamina",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Ganadería, Agricultura y Pesca (MGAP)",
+    "primera_deteccion": "2026-12-03T12:24:04",
+    "que_es": "Licitación de Ministerio de Ganadería, Agricultura y Pesca (MGAP) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos flotantes/laminados, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"mdf\": «DE OFICINA (ergonómica) Anexo I 16 3 73193 Escritorio de MDF sin cajones Anexo I 16 4 57312 Mesa sala de reuniones Anex»",
+    "score": 43,
+    "simbolo": "★★",
+    "titulo": "PFI - Comparación de precios 42026/2026",
+    "ultima_actualizacion": "2026-12-03T12:24:04",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391687",
+    "ya_adjudicados": [
+      "ZOCALO EN MDF"
+    ]
+  },
   "0af5096d370687bdb2687fa622d837c0": {
     "cambio_detectado": false,
     "categorias": [
@@ -4005,6 +4046,41 @@
       "PERFIL U DE ALUMINIO"
     ]
   },
+  "11ad83c51fd28b5dd2b1659c6425a3b0": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391705.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 16:00:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "11ad83c51fd28b5dd2b1659c6425a3b0",
+    "informe": "informes/11ad83c51fd28b5dd2b1659c6425a3b0.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Relaciones Exteriores (MRREE)",
+    "primera_deteccion": "2026-12-03T12:24:11",
+    "que_es": "Licitación de Ministerio de Relaciones Exteriores (MRREE) — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «estimada Cada oferta deberá presentarse engrampada y/o encarpetada. La copia deberá ser igual al original. En caso que la»",
+    "score": 31,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109638/2026",
+    "ultima_actualizacion": "2026-12-03T12:24:11",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391705",
+    "ya_adjudicados": []
+  },
   "11b22d58211f101310c9baac1d7feff1": {
     "cambio_detectado": false,
     "categorias": [
@@ -5157,6 +5233,35 @@
     "titulo": "Compra Directa 2385/2026",
     "ultima_actualizacion": "2026-09-29T16:23:49",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375662",
+    "ya_adjudicados": []
+  },
+  "174a858e76077ff98276888bf5d234f9": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390851.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 14:00:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "174a858e76077ff98276888bf5d234f9",
+    "informe": "informes/174a858e76077ff98276888bf5d234f9.md",
+    "keyword": "acero inoxidable + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-03T12:36:49",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «ANEXO A COMPRAS DIRECTAS SE SOLICITA SE CUMPLA CON LOS REQUISITOS QUE SE DETALLAN A CONTINUACIÓN:  SOLICITUD: Adquisición de Materiales destinados a la reforma edilicia en la sección vigilancia electrónica DGIIP.  COTIZAR : Precio unitario (sin IVA) y Total (con IVA), modalidad plaza, en pesos uru…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 371/2026",
+    "ultima_actualizacion": "2026-12-03T12:36:49",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390851",
     "ya_adjudicados": []
   },
   "176ed0b6ea9cbbdb4c753364799f2db2": {
@@ -8871,6 +8976,41 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "257c14130f6a63d2f1280ec101bad99b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391681.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 15:15:13",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "257c14130f6a63d2f1280ec101bad99b",
+    "informe": "informes/257c14130f6a63d2f1280ec101bad99b.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Relaciones Exteriores (MRREE)",
+    "primera_deteccion": "2026-12-03T12:26:19",
+    "que_es": "Licitación de Ministerio de Relaciones Exteriores (MRREE) — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «estimada Cada oferta deberá presentarse engrampada y/o encarpetada. La copia deberá ser igual al original. En caso que la»",
+    "score": 31,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109637/2026",
+    "ultima_actualizacion": "2026-12-03T12:26:19",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391681",
+    "ya_adjudicados": []
+  },
   "259f2507b730b552d0974b27771b3f01": {
     "cambio_detectado": false,
     "categorias": [
@@ -11284,6 +11424,37 @@
       "GOMA DE LATEX 1.5 ESPESOR 3 MM",
       "GOMA NATURAL EN PLANCHA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "2e587f15c54dae5ae33b661b806be001": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390601.docx"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 15:55:10",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "2e587f15c54dae5ae33b661b806be001",
+    "informe": "informes/2e587f15c54dae5ae33b661b806be001.md",
+    "keyword": "código ya adjudicado: CORTINADO",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Transporte y Obras Públicas (MTOP)",
+    "primera_deteccion": "2026-12-03T12:24:12",
+    "que_es": "Licitación de Ministerio de Transporte y Obras Públicas (MTOP) — busca ninguna coincidencia directa de categoría. Texto disponible: «Montevideo, 2 de diciembre de 2026.- Sr. Proveedor: Ref. Compra Directa 346/2026.- La Dirección Nacional de Vialidad del Ministerio de Transporte y Obras Públicas, convoca a compra directa por “Cortinas de tela black out”. Exp. 26-8013. CONDICIONES TÉCNICAS DE CONTRATACIÓN QUE DEBERÁN CUMPLIR LOS AR…»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 346/2026",
+    "ultima_actualizacion": "2026-12-03T12:24:12",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390601",
+    "ya_adjudicados": [
+      "CORTINADO"
     ]
   },
   "2e7aa4d1120cff7496b9ed80b1252e4c": {
@@ -15286,6 +15457,41 @@
     "titulo": "Licitación Abreviada 103848/2026",
     "ultima_actualizacion": "2026-08-27T22:32:59",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357900",
+    "ya_adjudicados": []
+  },
+  "454224381d439d193a5330424058d25b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1390868.doc"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 08:05:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "454224381d439d193a5330424058d25b",
+    "informe": "informes/454224381d439d193a5330424058d25b.md",
+    "keyword": "aluminio + epoxi + materiales de construcción",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-03T12:51:21",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Normativa/certificación mencionada. Menciona \"r11\": «| |5 |8 KG |DE ELECTRODOS 2,5 O 3,25MM R11 | |6 |200 |REMACHES POP 3»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 306/2026",
+    "ultima_actualizacion": "2026-12-03T12:51:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390868",
     "ya_adjudicados": []
   },
   "454fcceb6b1977573f32dfc4f45fd9c2": {
@@ -34697,6 +34903,41 @@
       "CAMINERO DE PVC"
     ]
   },
+  "930f75735711d64bf344b5fb7cbccc21": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1391537.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 13:15:12",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "930f75735711d64bf344b5fb7cbccc21",
+    "informe": "informes/930f75735711d64bf344b5fb7cbccc21.md",
+    "keyword": "polietileno + polietileno de alta densidad + pvc",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-03T12:37:13",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto). Menciona \"pp\": «HP, caudal nominal 25 m3/h, descarga 2 ½ pulgadas. 2 Caño PP termofusión Ø63 mm 40 metros 3 Caño de desagüe Ø110 mm 15 m»",
+    "score": 35,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 9/2026",
+    "ultima_actualizacion": "2026-12-03T12:37:13",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391537",
+    "ya_adjudicados": []
+  },
   "932a8ac51b71c1fbc00cf189dcc9c507": {
     "cambio_detectado": false,
     "categorias": [
@@ -35388,6 +35629,97 @@
     "ya_adjudicados": [
       "VARILLA DE ALUMINIO",
       "PERFIL U DE ALUMINIO"
+    ]
+  },
+  "95b7aa904923c7dca4d155612d10706c": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "alfombras",
+      "errores_comunes",
+      "felpudos",
+      "marcas",
+      "materiales",
+      "pisos_flotantes",
+      "pisos_goma",
+      "pisos_madera",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Alfombras",
+      "Felpudos y camineros",
+      "Marca de mercado mencionada",
+      "Material mencionado (revisar contexto)",
+      "Pisos de goma",
+      "Pisos de madera",
+      "Pisos flotantes/laminados",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1391324.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 09:25:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "95b7aa904923c7dca4d155612d10706c",
+    "informe": "informes/95b7aa904923c7dca4d155612d10706c.md",
+    "keyword": "piso flotante",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "116859",
+    "organismo": "UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas",
+    "primera_deteccion": "2026-12-03T12:46:42",
+    "que_es": "Licitación de UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas — busca Abreviatura técnica del rubro, Accesorios de instalación, Alfombras, Felpudos y camineros, Marca de mercado mencionada, Material mencionado (revisar contexto), Pisos de goma, Pisos de madera, Pisos flotantes/laminados, Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «ventilación cada 10 m2 del sustrato existente. El caño de PVC perforado será amurado a la losa con material pobre en por»",
+    "score": 39,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 966326/2026",
+    "ultima_actualizacion": "2026-12-03T12:46:42",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391324",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO FLOTANTE",
+      "ALFOMBRA DE GOMA",
+      "BALDOSA LISA",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PISO MODULAR DE PVC",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "PISO DE GOMA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "ALFOMBRA DE LANA",
+      "REDUCTOR PARA PISO FLOTANTE",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "CAMINERO DE GOMA",
+      "TAPAJUNTAS",
+      "PERFIL U DE ALUMINIO",
+      "BALDOSA VINILICA",
+      "JUNTA PARA PISO FLOTANTE",
+      "CAMINERO DE FIELTRO",
+      "BALDOSA DE GOMA",
+      "COLOCACION DE ZOCALO",
+      "PLANCHA DE GOMA EVA",
+      "ZOCALO EN MDF",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
+      "CAMINERO DE ACRILICO",
+      "GOMA NATURAL EN PLANCHA",
+      "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
   "95fdbb83f7e4f0671f54b74d92fcf7d6": {
@@ -40717,6 +41049,94 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507241",
     "ya_adjudicados": []
   },
+  "arce-municipal:i507530": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "adhesivos",
+      "errores_comunes",
+      "materiales",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Adhesivos",
+      "Material mencionado (revisar contexto)",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507530",
+    "informe": "informes/arce-municipal_i507530.md",
+    "keyword": "sellador para juntas",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-03T12:55:59",
+    "que_es": "Licitación de Intendencia de Canelones — busca Abreviatura técnica del rubro, Adhesivos, Material mencionado (revisar contexto), Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"sellador para juntas\": «rápidamente perdiendo su ductilidad. Dicho material será un sellador para juntas de elasticidad permanente a base de poliuretano, del tipo P»",
+    "score": 42,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 2353/2026",
+    "ultima_actualizacion": "2026-12-03T12:55:59",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507530",
+    "ya_adjudicados": [
+      "BALDOSA LISA",
+      "FELPUDO",
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ENTREPUERTA METALICA",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "CESPED SINTETICO",
+      "COLOCACION DE PANES DE CESPED",
+      "BALDOSA VINILICA",
+      "BALDOSA DE GOMA",
+      "REPARACION DE PISO DE MADERA"
+    ]
+  },
+  "arce-municipal:i507559": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-02",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507559",
+    "informe": "informes/arce-municipal_i507559.md",
+    "keyword": "bastón de aluminio",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-03T12:55:31",
+    "que_es": "Licitación de Intendencia de Canelones — busca Accesorios de instalación, Material mencionado (revisar contexto). Menciona \"bastón de aluminio\": «perficies). 4. ACCESORIOS Y SUMINISTROS INCLUIDOS - Rover: Bastón de aluminio o fibra de carbono telescópico y soporte de colectora. - Ba»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 2344/2026",
+    "ultima_actualizacion": "2026-12-03T12:55:31",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507559",
+    "ya_adjudicados": [
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO"
+    ]
+  },
   "b01bdcc16ebff2c607c0b578da05512d": {
     "cambio_detectado": false,
     "categorias": [
@@ -44658,6 +45078,53 @@
     "ultima_actualizacion": "2026-08-27T20:41:03",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1356317",
     "ya_adjudicados": []
+  },
+  "bfd633ee8e123e83591a281a16812caf": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "marcas"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Marca de mercado mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1391215.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 13:45:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "bfd633ee8e123e83591a281a16812caf",
+    "informe": "informes/bfd633ee8e123e83591a281a16812caf.md",
+    "keyword": "alfombra antiestatica",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ANEP - Administración Nacional de Educación Pública",
+    "primera_deteccion": "2026-12-03T12:37:02",
+    "que_es": "Licitación de ANEP - Administración Nacional de Educación Pública — busca Alfombras, Marca de mercado mencionada. Menciona \"alfombra\": «lo solicitado se tomará como que las posee. 9 6 Manta o alfombra antiestática. ● Manta antiestática para trabajos de elect»",
+    "score": 30,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 211/2026",
+    "ultima_actualizacion": "2026-12-03T12:37:02",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391215",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "COLOCACION DE ALFOMBRA",
+      "ALFOMBRA DE GOMA",
+      "ALFOMBRA DE FIELTRO",
+      "ALFOMBRA DE LANA",
+      "ALFOMBRA BOUCLE",
+      "REPARACION DE ALFOMBRA",
+      "LIMPIEZA DE ALFOMBRA",
+      "ALFOMBRA ATRAPA POLVO",
+      "VARILLA DE BRONCE PARA ALFOMBRA",
+      "ALFOMBRA DE YUTE"
+    ]
   },
   "bfffc19c3879b3711b8a031a4ebcd09f": {
     "cambio_detectado": false,
@@ -54673,6 +55140,50 @@
     "ultima_actualizacion": "2026-10-16T14:35:05",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380047",
     "ya_adjudicados": []
+  },
+  "ef68f70b585685dd7cfd30c8a373e449": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1389605.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 02 Dec 2026 12:40:11",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "ef68f70b585685dd7cfd30c8a373e449",
+    "informe": "informes/ef68f70b585685dd7cfd30c8a373e449.md",
+    "keyword": "goma + polipropileno + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-03T12:37:30",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto). Menciona \"goma\": «Codos de 40 mm PP de 45° hembra hembra 60 20 1 uni. Aro de goma salida inodoro 37057 21 2 uni. Tornillos sanitario para in»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 124/2026",
+    "ultima_actualizacion": "2026-12-03T12:37:30",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389605",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
   },
   "ef6c8e5a1017fa3c12309453284d017b": {
     "cambio_detectado": false,
