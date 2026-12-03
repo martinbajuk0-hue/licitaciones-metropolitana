@@ -28,7 +28,7 @@ class TestKeywordsAmpliado(unittest.TestCase):
             "url": "",
             "documentos": [],
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         # No hay ningún término de producto Metropolitana en título/descripción,
         # solo lugares_uso — no debe considerarse relevante en esta etapa
         # (y como no hay documentos, tampoco puede leer el pliego).
@@ -41,9 +41,15 @@ class TestKeywordsAmpliado(unittest.TestCase):
             "url": "",
             "documentos": [],
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertTrue(relevante)
-        self.assertEqual(fuente, "título/descripción")
+        # 2026-12-01: este string cambió de "título/descripción" a
+        # "título/descripción/ítems" cuando es_relevante() empezó a
+        # matchear también contra tender.items[] (2026-09-07) — este test
+        # quedó con el string viejo desde entonces, sin relación con
+        # ningún cambio de esta sesión (confirmado contra el historial de
+        # git: esta falla es preexistente a los últimos 2 deploys).
+        self.assertEqual(fuente, "título/descripción/ítems")
 
     def test_una_sola_palabra_generica_en_titulo_no_alcanza(self):
         # Caso real de la auditoría 2026-07-10: "aluminio" solo, en un
@@ -54,7 +60,7 @@ class TestKeywordsAmpliado(unittest.TestCase):
             "url": "",
             "documentos": [],
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertFalse(relevante)
 
     def test_dos_palabras_genericas_distintas_si_marcan_relevante(self):
@@ -66,7 +72,7 @@ class TestKeywordsAmpliado(unittest.TestCase):
             "url": "",
             "documentos": [],
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertTrue(relevante)
 
     def test_termino_multipalabra_alcanza_solo_bajo_la_nueva_regla(self):
@@ -76,7 +82,7 @@ class TestKeywordsAmpliado(unittest.TestCase):
             "url": "",
             "documentos": [],
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertTrue(relevante)
 
     def test_decidir_relevancia_una_palabra_sola_no_alcanza(self):
@@ -440,7 +446,7 @@ class TestAlertasTotales(unittest.TestCase):
             "documentos": [],
             "url": "https://www.comprasestatales.gub.uy/ocds/release/test-cancha-i501608",
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertTrue(relevante)
         self.assertEqual(kw, "cancha")
         self.assertEqual(fuente, monitor.FUENTE_ALERTA_TOTAL)
@@ -456,7 +462,7 @@ class TestAlertasTotales(unittest.TestCase):
             "documentos": [],
             "url": "https://www.comprasestatales.gub.uy/ocds/release/test-alquiler-con-cancha",
         }
-        relevante, kw, fuente, _ = monitor.es_relevante(lic)
+        relevante, kw, fuente, *_resto = monitor.es_relevante(lic)
         self.assertFalse(relevante)
 
 
