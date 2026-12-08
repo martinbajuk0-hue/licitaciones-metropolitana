@@ -33,6 +33,16 @@
     "organismo": null,
     "primera_deteccion": "2026-12-08T22:06:25",
     "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Accesorios de instalación, Marca de mercado mencionada, Material mencionado (revisar contexto), Pisos flotantes/laminados. Menciona \"flotante\": «DIRECTA N°4103/2026 \"PISOS FLOTANTES\" OBJETO DEL»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:16:08"
+    },
     "score": 52,
     "simbolo": "★★★",
     "titulo": "Compra Directa 4103/2026",
@@ -82,7 +92,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:22:57"
+      "ultima_revision": "2026-12-08T22:16:09"
     },
     "score": 0,
     "simbolo": "★",
@@ -127,7 +137,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:22:58"
+      "ultima_revision": "2026-12-08T22:16:10"
     },
     "score": 10,
     "simbolo": "★",
@@ -190,7 +200,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:22:59"
+      "ultima_revision": "2026-12-08T22:16:11"
     },
     "score": 13,
     "simbolo": "★",
@@ -254,7 +264,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:00"
+      "ultima_revision": "2026-12-08T22:16:13"
     },
     "score": 48,
     "simbolo": "★★★",
@@ -778,7 +788,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:01"
+      "ultima_revision": "2026-12-08T22:16:13"
     },
     "score": 37,
     "simbolo": "★★",
@@ -835,7 +845,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:02"
+      "ultima_revision": "2026-12-08T22:16:14"
     },
     "score": 15,
     "simbolo": "★",
@@ -996,7 +1006,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:03"
+      "ultima_revision": "2026-12-08T22:16:16"
     },
     "score": 0,
     "simbolo": "★",
@@ -1149,7 +1159,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:04"
+      "ultima_revision": "2026-12-08T22:16:17"
     },
     "score": 36,
     "simbolo": "★★",
@@ -1202,7 +1212,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:05"
+      "ultima_revision": "2026-12-08T22:16:19"
     },
     "score": 26,
     "simbolo": "★★",
@@ -1342,7 +1352,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:06"
+      "ultima_revision": "2026-12-08T22:16:19"
     },
     "score": 15,
     "simbolo": "★",
@@ -1445,7 +1455,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:07"
+      "ultima_revision": "2026-12-08T22:16:21"
     },
     "score": 35,
     "simbolo": "★★",
@@ -1558,7 +1568,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:08"
+      "ultima_revision": "2026-12-08T22:16:22"
     },
     "score": 23,
     "simbolo": "★",
@@ -1658,7 +1668,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:09"
+      "ultima_revision": "2026-12-08T22:16:23"
     },
     "score": 20,
     "simbolo": "★",
@@ -2103,7 +2113,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:10"
+      "ultima_revision": "2026-12-08T22:16:25"
     },
     "score": 39,
     "simbolo": "★★",
@@ -2226,7 +2236,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:11"
+      "ultima_revision": "2026-12-08T22:16:26"
     },
     "score": 33,
     "simbolo": "★★",
@@ -2278,7 +2288,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:12"
+      "ultima_revision": "2026-12-08T22:16:28"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -2440,7 +2450,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:13"
+      "ultima_revision": "2026-12-08T22:16:29"
     },
     "score": 10,
     "simbolo": "★",
@@ -2498,7 +2508,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:14"
+      "ultima_revision": "2026-12-08T22:16:30"
     },
     "score": 43,
     "simbolo": "★★",
@@ -2648,7 +2658,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:14"
+      "ultima_revision": "2026-12-08T22:16:31"
     },
     "score": 0,
     "simbolo": "★",
@@ -2791,7 +2801,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:15"
+      "ultima_revision": "2026-12-08T22:16:32"
     },
     "score": 31,
     "simbolo": "★★",
@@ -2989,7 +2999,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:16"
+      "ultima_revision": "2026-12-08T22:16:33"
     },
     "score": 37,
     "simbolo": "★★",
@@ -3055,7 +3065,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:17"
+      "ultima_revision": "2026-12-08T22:16:34"
     },
     "score": 30,
     "simbolo": "★★",
@@ -3212,7 +3222,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:18"
+      "ultima_revision": "2026-12-08T22:16:36"
     },
     "score": 55,
     "simbolo": "★★★",
@@ -3435,7 +3445,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:19"
+      "ultima_revision": "2026-12-08T22:16:36"
     },
     "score": 29,
     "simbolo": "★★",
@@ -3585,7 +3595,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:19"
+      "ultima_revision": "2026-12-08T22:16:37"
     },
     "score": 64,
     "simbolo": "★★★",
@@ -3681,7 +3691,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:20"
+      "ultima_revision": "2026-12-08T22:16:38"
     },
     "score": 60,
     "simbolo": "★★★",
@@ -3750,7 +3760,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:22"
+      "ultima_revision": "2026-12-08T22:16:39"
     },
     "score": 14,
     "simbolo": "★",
@@ -3793,7 +3803,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:23"
+      "ultima_revision": "2026-12-08T22:16:40"
     },
     "score": 25,
     "simbolo": "★★",
@@ -3832,7 +3842,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:23"
+      "ultima_revision": "2026-12-08T22:16:41"
     },
     "score": 25,
     "simbolo": "★★",
@@ -3876,7 +3886,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:24"
+      "ultima_revision": "2026-12-08T22:16:42"
     },
     "score": 15,
     "simbolo": "★",
@@ -3921,7 +3931,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:25"
+      "ultima_revision": "2026-12-08T22:16:43"
     },
     "score": 22,
     "simbolo": "★",
@@ -4008,7 +4018,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:26"
+      "ultima_revision": "2026-12-08T22:16:44"
     },
     "score": 25,
     "simbolo": "★★",
@@ -4145,7 +4155,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:27"
+      "ultima_revision": "2026-12-08T22:16:45"
     },
     "score": 31,
     "simbolo": "★★",
@@ -4282,7 +4292,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:27"
+      "ultima_revision": "2026-12-08T22:16:46"
     },
     "score": 29,
     "simbolo": "★★",
@@ -4348,7 +4358,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:28"
+      "ultima_revision": "2026-12-08T22:16:47"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -4474,7 +4484,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:29"
+      "ultima_revision": "2026-12-08T22:16:48"
     },
     "score": 36,
     "simbolo": "★★",
@@ -4602,7 +4612,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:29"
+      "ultima_revision": "2026-12-08T22:16:49"
     },
     "score": 0,
     "simbolo": "★",
@@ -4647,7 +4657,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:30"
+      "ultima_revision": "2026-12-08T22:16:50"
     },
     "score": 37,
     "simbolo": "★★",
@@ -4941,7 +4951,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:31"
+      "ultima_revision": "2026-12-08T22:16:51"
     },
     "score": 38,
     "simbolo": "★★",
@@ -5055,7 +5065,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:32"
+      "ultima_revision": "2026-12-08T22:16:52"
     },
     "score": 31,
     "simbolo": "★★",
@@ -5104,7 +5114,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:33"
+      "ultima_revision": "2026-12-08T22:16:53"
     },
     "score": 37,
     "simbolo": "★★",
@@ -5160,7 +5170,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:34"
+      "ultima_revision": "2026-12-08T22:16:54"
     },
     "score": 33,
     "simbolo": "★★",
@@ -5383,7 +5393,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:34"
+      "ultima_revision": "2026-12-08T22:16:55"
     },
     "score": 0,
     "simbolo": "★",
@@ -5432,7 +5442,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:35"
+      "ultima_revision": "2026-12-08T22:16:55"
     },
     "score": 24,
     "simbolo": "★",
@@ -5784,7 +5794,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:35"
+      "ultima_revision": "2026-12-08T22:16:56"
     },
     "score": 21,
     "simbolo": "★",
@@ -5960,7 +5970,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:36"
+      "ultima_revision": "2026-12-08T22:16:57"
     },
     "score": 0,
     "simbolo": "★",
@@ -6037,7 +6047,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:37"
+      "ultima_revision": "2026-12-08T22:16:58"
     },
     "score": 39,
     "simbolo": "★★",
@@ -6172,7 +6182,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:37"
+      "ultima_revision": "2026-12-08T22:16:59"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -6233,7 +6243,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:38"
+      "ultima_revision": "2026-12-08T22:17:00"
     },
     "score": 33,
     "simbolo": "★★",
@@ -6283,7 +6293,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:39"
+      "ultima_revision": "2026-12-08T22:17:01"
     },
     "score": 19,
     "simbolo": "★",
@@ -6325,7 +6335,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:40"
+      "ultima_revision": "2026-12-08T22:17:02"
     },
     "score": 4,
     "simbolo": "★",
@@ -6521,7 +6531,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:41"
+      "ultima_revision": "2026-12-08T22:17:03"
     },
     "score": 34,
     "simbolo": "★★",
@@ -6618,7 +6628,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:41"
+      "ultima_revision": "2026-12-08T22:17:04"
     },
     "score": 0,
     "simbolo": "★",
@@ -6665,7 +6675,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:42"
+      "ultima_revision": "2026-12-08T22:17:05"
     },
     "score": 23,
     "simbolo": "★",
@@ -6711,7 +6721,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:43"
+      "ultima_revision": "2026-12-08T22:17:05"
     },
     "score": 2,
     "simbolo": "★",
@@ -6821,7 +6831,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:43"
+      "ultima_revision": "2026-12-08T22:17:06"
     },
     "score": 41,
     "simbolo": "★★",
@@ -6880,7 +6890,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:44"
+      "ultima_revision": "2026-12-08T22:17:07"
     },
     "score": 17,
     "simbolo": "★",
@@ -6923,7 +6933,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:45"
+      "ultima_revision": "2026-12-08T22:17:08"
     },
     "score": 2,
     "simbolo": "★",
@@ -6967,7 +6977,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:45"
+      "ultima_revision": "2026-12-08T22:17:09"
     },
     "score": 1,
     "simbolo": "★",
@@ -7120,7 +7130,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:46"
+      "ultima_revision": "2026-12-08T22:17:10"
     },
     "score": 42,
     "simbolo": "★★",
@@ -7175,7 +7185,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:47"
+      "ultima_revision": "2026-12-08T22:17:11"
     },
     "score": 13,
     "simbolo": "★",
@@ -7223,7 +7233,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:47"
+      "ultima_revision": "2026-12-08T22:17:12"
     },
     "score": 13,
     "simbolo": "★",
@@ -7359,7 +7369,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:48"
+      "ultima_revision": "2026-12-08T22:17:13"
     },
     "score": 16,
     "simbolo": "★",
@@ -7597,7 +7607,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:48"
+      "ultima_revision": "2026-12-08T22:17:14"
     },
     "score": 39,
     "simbolo": "★★",
@@ -7652,7 +7662,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:49"
+      "ultima_revision": "2026-12-08T22:17:15"
     },
     "score": 33,
     "simbolo": "★★",
@@ -7901,7 +7911,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:50"
+      "ultima_revision": "2026-12-08T22:17:16"
     },
     "score": 36,
     "simbolo": "★★",
@@ -8026,7 +8036,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:50"
+      "ultima_revision": "2026-12-08T22:17:16"
     },
     "score": 0,
     "simbolo": "★",
@@ -8121,7 +8131,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:52"
+      "ultima_revision": "2026-12-08T22:17:17"
     },
     "score": 0,
     "simbolo": "★",
@@ -8180,7 +8190,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:52"
+      "ultima_revision": "2026-12-08T22:17:18"
     },
     "score": 39,
     "simbolo": "★★",
@@ -8306,7 +8316,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:53"
+      "ultima_revision": "2026-12-08T22:17:19"
     },
     "score": 21,
     "simbolo": "★",
@@ -8509,7 +8519,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:54"
+      "ultima_revision": "2026-12-08T22:17:20"
     },
     "score": 41,
     "simbolo": "★★",
@@ -8608,7 +8618,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:54"
+      "ultima_revision": "2026-12-08T22:17:21"
     },
     "score": 25,
     "simbolo": "★★",
@@ -8721,7 +8731,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:55"
+      "ultima_revision": "2026-12-08T22:17:22"
     },
     "score": 22,
     "simbolo": "★",
@@ -8780,7 +8790,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:56"
+      "ultima_revision": "2026-12-08T22:17:23"
     },
     "score": 11,
     "simbolo": "★",
@@ -8823,7 +8833,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:57"
+      "ultima_revision": "2026-12-08T22:17:25"
     },
     "score": 21,
     "simbolo": "★",
@@ -8917,7 +8927,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:58"
+      "ultima_revision": "2026-12-08T22:17:26"
     },
     "score": 9,
     "simbolo": "★",
@@ -9076,7 +9086,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:59"
+      "ultima_revision": "2026-12-08T22:17:28"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -9140,7 +9150,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:23:59"
+      "ultima_revision": "2026-12-08T22:17:29"
     },
     "score": 31,
     "simbolo": "★★",
@@ -9227,7 +9237,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:00"
+      "ultima_revision": "2026-12-08T22:17:30"
     },
     "score": 0,
     "simbolo": "★",
@@ -9578,7 +9588,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:01"
+      "ultima_revision": "2026-12-08T22:17:31"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -9727,7 +9737,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:02"
+      "ultima_revision": "2026-12-08T22:17:33"
     },
     "score": 0,
     "simbolo": "★",
@@ -9936,7 +9946,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:02"
+      "ultima_revision": "2026-12-08T22:17:34"
     },
     "score": 17,
     "simbolo": "★",
@@ -9983,7 +9993,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:03"
+      "ultima_revision": "2026-12-08T22:17:35"
     },
     "score": 14,
     "simbolo": "★",
@@ -10030,7 +10040,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:04"
+      "ultima_revision": "2026-12-08T22:17:36"
     },
     "score": 7,
     "simbolo": "★",
@@ -10095,7 +10105,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:04"
+      "ultima_revision": "2026-12-08T22:17:37"
     },
     "score": 39,
     "simbolo": "★★",
@@ -10178,7 +10188,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:05"
+      "ultima_revision": "2026-12-08T22:17:38"
     },
     "score": 14,
     "simbolo": "★",
@@ -10395,7 +10405,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:06"
+      "ultima_revision": "2026-12-08T22:17:39"
     },
     "score": 14,
     "simbolo": "★",
@@ -10442,7 +10452,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:06"
+      "ultima_revision": "2026-12-08T22:17:40"
     },
     "score": 29,
     "simbolo": "★★",
@@ -10554,7 +10564,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:07"
+      "ultima_revision": "2026-12-08T22:17:41"
     },
     "score": 31,
     "simbolo": "★★",
@@ -10769,7 +10779,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:08"
+      "ultima_revision": "2026-12-08T22:17:42"
     },
     "score": 0,
     "simbolo": "★",
@@ -10952,7 +10962,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:08"
+      "ultima_revision": "2026-12-08T22:17:43"
     },
     "score": 29,
     "simbolo": "★★",
@@ -11051,7 +11061,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:09"
+      "ultima_revision": "2026-12-08T22:17:44"
     },
     "score": 25,
     "simbolo": "★★",
@@ -11117,7 +11127,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:10"
+      "ultima_revision": "2026-12-08T22:17:45"
     },
     "score": 36,
     "simbolo": "★★",
@@ -11200,7 +11210,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:11"
+      "ultima_revision": "2026-12-08T22:17:46"
     },
     "score": 55,
     "simbolo": "★★★",
@@ -11260,7 +11270,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:11"
+      "ultima_revision": "2026-12-08T22:17:47"
     },
     "score": 11,
     "simbolo": "★",
@@ -11400,7 +11410,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:12"
+      "ultima_revision": "2026-12-08T22:17:48"
     },
     "score": 17,
     "simbolo": "★",
@@ -11449,7 +11459,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:13"
+      "ultima_revision": "2026-12-08T22:17:50"
     },
     "score": 35,
     "simbolo": "★★",
@@ -11585,7 +11595,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:13"
+      "ultima_revision": "2026-12-08T22:17:51"
     },
     "score": 16,
     "simbolo": "★",
@@ -11633,7 +11643,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:14"
+      "ultima_revision": "2026-12-08T22:17:52"
     },
     "score": 25,
     "simbolo": "★★",
@@ -11679,7 +11689,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:15"
+      "ultima_revision": "2026-12-08T22:17:52"
     },
     "score": 0,
     "simbolo": "★",
@@ -11730,7 +11740,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:15"
+      "ultima_revision": "2026-12-08T22:17:53"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -11973,7 +11983,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:16"
+      "ultima_revision": "2026-12-08T22:17:54"
     },
     "score": 11,
     "simbolo": "★",
@@ -12025,7 +12035,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:16"
+      "ultima_revision": "2026-12-08T22:17:55"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -12074,7 +12084,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:17"
+      "ultima_revision": "2026-12-08T22:17:56"
     },
     "score": 17,
     "simbolo": "★",
@@ -12126,7 +12136,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:18"
+      "ultima_revision": "2026-12-08T22:17:57"
     },
     "score": 0,
     "simbolo": "★",
@@ -12306,7 +12316,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:19"
+      "ultima_revision": "2026-12-08T22:17:58"
     },
     "score": 0,
     "simbolo": "★",
@@ -12351,7 +12361,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:19"
+      "ultima_revision": "2026-12-08T22:17:59"
     },
     "score": 19,
     "simbolo": "★",
@@ -12545,7 +12555,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:20"
+      "ultima_revision": "2026-12-08T22:18:01"
     },
     "score": 48,
     "simbolo": "★★★",
@@ -12603,7 +12613,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:21"
+      "ultima_revision": "2026-12-08T22:18:02"
     },
     "score": 22,
     "simbolo": "★",
@@ -12646,7 +12656,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:22"
+      "ultima_revision": "2026-12-08T22:18:02"
     },
     "score": 2,
     "simbolo": "★",
@@ -12972,7 +12982,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:22"
+      "ultima_revision": "2026-12-08T22:18:03"
     },
     "score": 27,
     "simbolo": "★★",
@@ -13071,7 +13081,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:23"
+      "ultima_revision": "2026-12-08T22:18:04"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -13169,7 +13179,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:23"
+      "ultima_revision": "2026-12-08T22:18:05"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -13272,7 +13282,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:24"
+      "ultima_revision": "2026-12-08T22:18:06"
     },
     "score": 17,
     "simbolo": "★",
@@ -13473,7 +13483,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:25"
+      "ultima_revision": "2026-12-08T22:18:07"
     },
     "score": 22,
     "simbolo": "★",
@@ -13767,7 +13777,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:25"
+      "ultima_revision": "2026-12-08T22:18:08"
     },
     "score": 57,
     "simbolo": "★★★",
@@ -13836,7 +13846,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:26"
+      "ultima_revision": "2026-12-08T22:18:09"
     },
     "score": 36,
     "simbolo": "★★",
@@ -13911,7 +13921,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:27"
+      "ultima_revision": "2026-12-08T22:18:10"
     },
     "score": 0,
     "simbolo": "★",
@@ -13959,7 +13969,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:27"
+      "ultima_revision": "2026-12-08T22:18:10"
     },
     "score": 39,
     "simbolo": "★★",
@@ -14008,7 +14018,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:28"
+      "ultima_revision": "2026-12-08T22:18:11"
     },
     "score": 26,
     "simbolo": "★★",
@@ -14058,7 +14068,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:29"
+      "ultima_revision": "2026-12-08T22:18:12"
     },
     "score": 26,
     "simbolo": "★★",
@@ -14096,14 +14106,14 @@
     "primera_deteccion": "2026-11-16T20:02:40",
     "que_es": "Licitación de ANEP - Administración Nacional de Educación Pública — busca Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro. Menciona \"aluminio\": «ibra de vidrio o poliéster recubierta con una película de aluminio ignífugo. Con visor: Plástico transparente y estructura re»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 270.399,04",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada totalmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:29"
+      "ultima_revision": "2026-12-08T22:18:13"
     },
     "score": 26,
     "simbolo": "★★",
@@ -14252,7 +14262,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:30"
+      "ultima_revision": "2026-12-08T22:18:14"
     },
     "score": 23,
     "simbolo": "★",
@@ -14514,7 +14524,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:31"
+      "ultima_revision": "2026-12-08T22:18:15"
     },
     "score": 32,
     "simbolo": "★★",
@@ -14662,7 +14672,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:31"
+      "ultima_revision": "2026-12-08T22:18:16"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -14714,7 +14724,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:32"
+      "ultima_revision": "2026-12-08T22:18:17"
     },
     "score": 38,
     "simbolo": "★★",
@@ -14761,14 +14771,14 @@
     "primera_deteccion": "2026-11-16T20:44:39",
     "que_es": "Licitación de Ministerio de Transporte y Obras Públicas (MTOP) — busca Material mencionado (revisar contexto), Pisos flotantes/laminados, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"laminado de alta resistencia\": «ón y Materiales • Estructura: Doble pared de chapa de acero laminado de alta resistencia (espesor mínimo de 1.0 mm) totalmente soldada o ens…»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 212.707,00",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada totalmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:32"
+      "ultima_revision": "2026-12-08T22:18:18"
     },
     "score": 41,
     "simbolo": "★★",
@@ -14811,7 +14821,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:33"
+      "ultima_revision": "2026-12-08T22:18:19"
     },
     "score": 43,
     "simbolo": "★★",
@@ -14862,7 +14872,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:34"
+      "ultima_revision": "2026-12-08T22:18:20"
     },
     "score": 35,
     "simbolo": "★★",
@@ -14909,7 +14919,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:35"
+      "ultima_revision": "2026-12-08T22:18:21"
     },
     "score": 21,
     "simbolo": "★",
@@ -14967,7 +14977,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:35"
+      "ultima_revision": "2026-12-08T22:18:22"
     },
     "score": 13,
     "simbolo": "★",
@@ -15014,6 +15024,16 @@
     "organismo": "Ministerio de Defensa Nacional (MDN)",
     "primera_deteccion": "2026-12-08T22:01:43",
     "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"pvc\": «de mayor diámetro (30 cm), mediante un conducto de chapa, PVC o material técnicamente adecuado, que permita la conexión»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:18:23"
+    },
     "score": 45,
     "simbolo": "★★★",
     "titulo": "Compra Directa 34/2026",
@@ -15145,7 +15165,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:36"
+      "ultima_revision": "2026-12-08T22:18:23"
     },
     "score": 4,
     "simbolo": "★",
@@ -15289,7 +15309,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:37"
+      "ultima_revision": "2026-12-08T22:18:24"
     },
     "score": 21,
     "simbolo": "★",
@@ -15369,7 +15389,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:38"
+      "ultima_revision": "2026-12-08T22:18:25"
     },
     "score": 0,
     "simbolo": "★",
@@ -15412,7 +15432,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:38"
+      "ultima_revision": "2026-12-08T22:18:27"
     },
     "score": 9,
     "simbolo": "★",
@@ -15498,7 +15518,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:39"
+      "ultima_revision": "2026-12-08T22:18:28"
     },
     "score": 32,
     "simbolo": "★★",
@@ -15549,7 +15569,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:39"
+      "ultima_revision": "2026-12-08T22:18:28"
     },
     "score": 17,
     "simbolo": "★",
@@ -15636,7 +15656,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:40"
+      "ultima_revision": "2026-12-08T22:18:29"
     },
     "score": 8,
     "simbolo": "★",
@@ -15718,7 +15738,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:41"
+      "ultima_revision": "2026-12-08T22:18:30"
     },
     "score": 25,
     "simbolo": "★★",
@@ -15763,7 +15783,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:41"
+      "ultima_revision": "2026-12-08T22:18:31"
     },
     "score": 2,
     "simbolo": "★",
@@ -15808,7 +15828,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:42"
+      "ultima_revision": "2026-12-08T22:18:32"
     },
     "score": 14,
     "simbolo": "★",
@@ -15850,7 +15870,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:43"
+      "ultima_revision": "2026-12-08T22:18:33"
     },
     "score": 2,
     "simbolo": "★",
@@ -16112,7 +16132,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:43"
+      "ultima_revision": "2026-12-08T22:18:34"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -16314,7 +16334,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:44"
+      "ultima_revision": "2026-12-08T22:18:35"
     },
     "score": 23,
     "simbolo": "★",
@@ -16359,7 +16379,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:45"
+      "ultima_revision": "2026-12-08T22:18:35"
     },
     "score": 31,
     "simbolo": "★★",
@@ -16406,7 +16426,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:45"
+      "ultima_revision": "2026-12-08T22:18:36"
     },
     "score": 59,
     "simbolo": "★★★",
@@ -16551,7 +16571,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:46"
+      "ultima_revision": "2026-12-08T22:18:37"
     },
     "score": 25,
     "simbolo": "★★",
@@ -16626,7 +16646,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:47"
+      "ultima_revision": "2026-12-08T22:18:38"
     },
     "score": 48,
     "simbolo": "★★★",
@@ -16671,7 +16691,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:47"
+      "ultima_revision": "2026-12-08T22:18:39"
     },
     "score": 29,
     "simbolo": "★★",
@@ -16967,7 +16987,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:48"
+      "ultima_revision": "2026-12-08T22:18:40"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -17082,14 +17102,14 @@
     "primera_deteccion": "2026-11-05T17:53:09",
     "que_es": "Licitación de ANTEL - Administración Nacional de Telecomunicaciones — busca Alfombras, Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «er todos los folios que componen la misma engrampados y/o encarpetados. La copia deberá ser igual al original. En caso que la»",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "24/11/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 402.600,00",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:48"
+      "resolucion": "Adjudicada totalmente",
+      "resolucion_nro": "109704/2026",
+      "ultima_revision": "2026-12-08T22:18:41"
     },
     "score": 38,
     "simbolo": "★★",
@@ -17129,7 +17149,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:49"
+      "ultima_revision": "2026-12-08T22:18:42"
     },
     "score": 0,
     "simbolo": "★",
@@ -17226,7 +17246,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:50"
+      "ultima_revision": "2026-12-08T22:18:43"
     },
     "score": 1,
     "simbolo": "★",
@@ -17274,7 +17294,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:50"
+      "ultima_revision": "2026-12-08T22:18:43"
     },
     "score": 2,
     "simbolo": "★",
@@ -17462,7 +17482,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:51"
+      "ultima_revision": "2026-12-08T22:18:44"
     },
     "score": 18,
     "simbolo": "★",
@@ -17562,14 +17582,14 @@
     "primera_deteccion": "2026-11-11T17:44:36",
     "que_es": "Licitación de Ministerio del Interior (MI) — busca ninguna coincidencia directa de categoría. Texto disponible: «Av. San Martín N.º 2676, teléfono 20303308, cientifica-compras@minterior.gub.uy Dirección Coordinación Administrativa Departamento de Compras PLIEGO DE CONDICIONES PARTICULARES INCISO: 04 Unidad Ejecutora: 28 Concurso de Precios (modalidad electrónica) Nº 7/ 2026 Acuerdo Marco APERTURA ELEC TRÓNICA…»",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "08/12/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 250.089,02",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:52"
+      "resolucion": "Adjudicada parcialmente",
+      "resolucion_nro": "448/2026",
+      "ultima_revision": "2026-12-08T22:18:45"
     },
     "score": 0,
     "simbolo": "★",
@@ -17611,7 +17631,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:52"
+      "ultima_revision": "2026-12-08T22:18:46"
     },
     "score": 25,
     "simbolo": "★★",
@@ -17770,7 +17790,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:53"
+      "ultima_revision": "2026-12-08T22:18:47"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -17983,7 +18003,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:54"
+      "ultima_revision": "2026-12-08T22:18:48"
     },
     "score": 25,
     "simbolo": "★★",
@@ -18140,7 +18160,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:54"
+      "ultima_revision": "2026-12-08T22:18:49"
     },
     "score": 12,
     "simbolo": "★",
@@ -18348,7 +18368,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:55"
+      "ultima_revision": "2026-12-08T22:18:50"
     },
     "score": 39,
     "simbolo": "★★",
@@ -18529,7 +18549,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:56"
+      "ultima_revision": "2026-12-08T22:18:51"
     },
     "score": 0,
     "simbolo": "★",
@@ -18570,7 +18590,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:56"
+      "ultima_revision": "2026-12-08T22:18:52"
     },
     "score": 17,
     "simbolo": "★",
@@ -18663,7 +18683,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:57"
+      "ultima_revision": "2026-12-08T22:18:53"
     },
     "score": 26,
     "simbolo": "★★",
@@ -18711,7 +18731,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:58"
+      "ultima_revision": "2026-12-08T22:18:54"
     },
     "score": 0,
     "simbolo": "★",
@@ -18804,7 +18824,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:58"
+      "ultima_revision": "2026-12-08T22:18:55"
     },
     "score": 13,
     "simbolo": "★",
@@ -19001,7 +19021,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:24:59"
+      "ultima_revision": "2026-12-08T22:18:56"
     },
     "score": 15,
     "simbolo": "★",
@@ -19164,7 +19184,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:00"
+      "ultima_revision": "2026-12-08T22:18:56"
     },
     "score": 17,
     "simbolo": "★",
@@ -19220,7 +19240,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:00"
+      "ultima_revision": "2026-12-08T22:18:57"
     },
     "score": 41,
     "simbolo": "★★",
@@ -19270,7 +19290,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:01"
+      "ultima_revision": "2026-12-08T22:18:58"
     },
     "score": 17,
     "simbolo": "★",
@@ -19362,7 +19382,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:01"
+      "ultima_revision": "2026-12-08T22:18:59"
     },
     "score": 33,
     "simbolo": "★★",
@@ -19454,7 +19474,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:02"
+      "ultima_revision": "2026-12-08T22:19:00"
     },
     "score": 25,
     "simbolo": "★★",
@@ -19498,7 +19518,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:03"
+      "ultima_revision": "2026-12-08T22:19:01"
     },
     "score": 3,
     "simbolo": "★",
@@ -19545,7 +19565,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:03"
+      "ultima_revision": "2026-12-08T22:19:02"
     },
     "score": 20,
     "simbolo": "★",
@@ -19596,7 +19616,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:04"
+      "ultima_revision": "2026-12-08T22:19:03"
     },
     "score": 0,
     "simbolo": "★",
@@ -19687,7 +19707,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:05"
+      "ultima_revision": "2026-12-08T22:19:03"
     },
     "score": 14,
     "simbolo": "★",
@@ -19740,7 +19760,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:05"
+      "ultima_revision": "2026-12-08T22:19:04"
     },
     "score": 80,
     "simbolo": "★★★★",
@@ -19790,7 +19810,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:06"
+      "ultima_revision": "2026-12-08T22:19:05"
     },
     "score": 25,
     "simbolo": "★★",
@@ -19908,7 +19928,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:07"
+      "ultima_revision": "2026-12-08T22:19:06"
     },
     "score": 36,
     "simbolo": "★★",
@@ -19989,7 +20009,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:07"
+      "ultima_revision": "2026-12-08T22:19:07"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -20132,7 +20152,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:08"
+      "ultima_revision": "2026-12-08T22:19:08"
     },
     "score": 27,
     "simbolo": "★★",
@@ -20270,7 +20290,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:09"
+      "ultima_revision": "2026-12-08T22:19:09"
     },
     "score": 33,
     "simbolo": "★★",
@@ -20367,7 +20387,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:09"
+      "ultima_revision": "2026-12-08T22:19:10"
     },
     "score": 0,
     "simbolo": "★",
@@ -20457,7 +20477,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:10"
+      "ultima_revision": "2026-12-08T22:19:11"
     },
     "score": 13,
     "simbolo": "★",
@@ -20509,7 +20529,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:11"
+      "ultima_revision": "2026-12-08T22:19:12"
     },
     "score": 43,
     "simbolo": "★★",
@@ -20628,7 +20648,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:11"
+      "ultima_revision": "2026-12-08T22:19:13"
     },
     "score": 17,
     "simbolo": "★",
@@ -20675,7 +20695,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:12"
+      "ultima_revision": "2026-12-08T22:19:14"
     },
     "score": 0,
     "simbolo": "★",
@@ -20718,7 +20738,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:13"
+      "ultima_revision": "2026-12-08T22:19:15"
     },
     "score": 0,
     "simbolo": "★",
@@ -20800,7 +20820,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:13"
+      "ultima_revision": "2026-12-08T22:19:15"
     },
     "score": 8,
     "simbolo": "★",
@@ -20839,7 +20859,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:14"
+      "ultima_revision": "2026-12-08T22:19:17"
     },
     "score": 25,
     "simbolo": "★★",
@@ -20883,7 +20903,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:15"
+      "ultima_revision": "2026-12-08T22:19:17"
     },
     "score": 0,
     "simbolo": "★",
@@ -20926,7 +20946,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:16"
+      "ultima_revision": "2026-12-08T22:19:18"
     },
     "score": 14,
     "simbolo": "★",
@@ -20975,7 +20995,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:16"
+      "ultima_revision": "2026-12-08T22:19:19"
     },
     "score": 33,
     "simbolo": "★★",
@@ -21079,7 +21099,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:17"
+      "ultima_revision": "2026-12-08T22:19:20"
     },
     "score": 26,
     "simbolo": "★★",
@@ -21143,7 +21163,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:18"
+      "ultima_revision": "2026-12-08T22:19:21"
     },
     "score": 33,
     "simbolo": "★★",
@@ -21338,7 +21358,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:18"
+      "ultima_revision": "2026-12-08T22:19:22"
     },
     "score": 43,
     "simbolo": "★★",
@@ -21423,7 +21443,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:19"
+      "ultima_revision": "2026-12-08T22:19:23"
     },
     "score": 0,
     "simbolo": "★",
@@ -21590,7 +21610,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:20"
+      "ultima_revision": "2026-12-08T22:19:24"
     },
     "score": 17,
     "simbolo": "★",
@@ -21715,7 +21735,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:20"
+      "ultima_revision": "2026-12-08T22:19:25"
     },
     "score": 13,
     "simbolo": "★",
@@ -21870,7 +21890,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:21"
+      "ultima_revision": "2026-12-08T22:19:26"
     },
     "score": 30,
     "simbolo": "★★",
@@ -21921,7 +21941,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:22"
+      "ultima_revision": "2026-12-08T22:19:27"
     },
     "score": 14,
     "simbolo": "★",
@@ -22051,7 +22071,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:22"
+      "ultima_revision": "2026-12-08T22:19:28"
     },
     "score": 33,
     "simbolo": "★★",
@@ -22099,7 +22119,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:23"
+      "ultima_revision": "2026-12-08T22:19:28"
     },
     "score": 37,
     "simbolo": "★★",
@@ -22150,7 +22170,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:24"
+      "ultima_revision": "2026-12-08T22:19:29"
     },
     "score": 0,
     "simbolo": "★",
@@ -22329,7 +22349,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:25"
+      "ultima_revision": "2026-12-08T22:19:30"
     },
     "score": 61,
     "simbolo": "★★★",
@@ -22441,7 +22461,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:25"
+      "ultima_revision": "2026-12-08T22:19:31"
     },
     "score": 4,
     "simbolo": "★",
@@ -22779,7 +22799,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:26"
+      "ultima_revision": "2026-12-08T22:19:32"
     },
     "score": 39,
     "simbolo": "★★",
@@ -22924,7 +22944,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:27"
+      "ultima_revision": "2026-12-08T22:19:33"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -23015,7 +23035,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:27"
+      "ultima_revision": "2026-12-08T22:19:34"
     },
     "score": 33,
     "simbolo": "★★",
@@ -23050,14 +23070,14 @@
     "organismo": "Ministerio del Interior (MI)",
     "primera_deteccion": "2026-08-18T20:19:18",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "08/10/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 2.371.760,86",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:28"
+      "resolucion": "Adjudicada totalmente",
+      "resolucion_nro": "4025/2026",
+      "ultima_revision": "2026-12-08T22:19:35"
     },
     "score": 0,
     "simbolo": "★",
@@ -23104,7 +23124,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:29"
+      "ultima_revision": "2026-12-08T22:19:36"
     },
     "score": 11,
     "simbolo": "★",
@@ -23253,7 +23273,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:29"
+      "ultima_revision": "2026-12-08T22:19:37"
     },
     "score": 17,
     "simbolo": "★",
@@ -23429,7 +23449,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:30"
+      "ultima_revision": "2026-12-08T22:19:37"
     },
     "score": 2,
     "simbolo": "★",
@@ -23474,7 +23494,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:30"
+      "ultima_revision": "2026-12-08T22:19:38"
     },
     "score": 29,
     "simbolo": "★★",
@@ -23511,7 +23531,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:31"
+      "ultima_revision": "2026-12-08T22:19:39"
     },
     "score": 0,
     "simbolo": "★",
@@ -23554,7 +23574,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:32"
+      "ultima_revision": "2026-12-08T22:19:40"
     },
     "score": 17,
     "simbolo": "★",
@@ -23597,7 +23617,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:33"
+      "ultima_revision": "2026-12-08T22:19:41"
     },
     "score": 14,
     "simbolo": "★",
@@ -23642,7 +23662,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:33"
+      "ultima_revision": "2026-12-08T22:19:42"
     },
     "score": 16,
     "simbolo": "★",
@@ -23696,7 +23716,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:34"
+      "ultima_revision": "2026-12-08T22:19:43"
     },
     "score": 28,
     "simbolo": "★★",
@@ -23739,7 +23759,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:35"
+      "ultima_revision": "2026-12-08T22:19:44"
     },
     "score": 8,
     "simbolo": "★",
@@ -23771,14 +23791,14 @@
     "primera_deteccion": "2026-11-04T18:26:18",
     "que_es": "Licitación de Ministerio del Interior (MI) — busca ninguna coincidencia directa de categoría. Texto disponible: «ORGANISMO CONTRATANTE: MINISTERIO DEL INTERIOR DIRECCIÓN NACIONAL DE POLICÍA CAMINERA UE 023 OBJETO DEL LLAMADO: Adquisición de 1 (uno) contenedor equipado para el Departamento de Rocha para ésta Dirección Nacional.- TIPO Y NÚMERO DE PROCEDIMIENTO: Concurso de Precios Nro. 06 / 2026 MODALIDAD ELECTR…»",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "08/12/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 886.061,60",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:35"
+      "resolucion": "Adjudicada totalmente",
+      "resolucion_nro": "3015/2026",
+      "ultima_revision": "2026-12-08T22:19:45"
     },
     "score": 0,
     "simbolo": "★",
@@ -23862,7 +23882,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:36"
+      "ultima_revision": "2026-12-08T22:19:46"
     },
     "score": 43,
     "simbolo": "★★",
@@ -23963,7 +23983,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:37"
+      "ultima_revision": "2026-12-08T22:19:47"
     },
     "score": 33,
     "simbolo": "★★",
@@ -24049,7 +24069,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:37"
+      "ultima_revision": "2026-12-08T22:19:47"
     },
     "score": 2,
     "simbolo": "★",
@@ -24100,7 +24120,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:38"
+      "ultima_revision": "2026-12-08T22:19:48"
     },
     "score": 18,
     "simbolo": "★",
@@ -24231,7 +24251,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:39"
+      "ultima_revision": "2026-12-08T22:19:49"
     },
     "score": 11,
     "simbolo": "★",
@@ -24277,7 +24297,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:39"
+      "ultima_revision": "2026-12-08T22:19:50"
     },
     "score": 22,
     "simbolo": "★",
@@ -24324,7 +24344,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:40"
+      "ultima_revision": "2026-12-08T22:19:51"
     },
     "score": 2,
     "simbolo": "★",
@@ -24565,7 +24585,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:40"
+      "ultima_revision": "2026-12-08T22:19:52"
     },
     "score": 2,
     "simbolo": "★",
@@ -24615,7 +24635,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:41"
+      "ultima_revision": "2026-12-08T22:19:53"
     },
     "score": 44,
     "simbolo": "★★",
@@ -24658,7 +24678,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:42"
+      "ultima_revision": "2026-12-08T22:19:54"
     },
     "score": 2,
     "simbolo": "★",
@@ -24750,7 +24770,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:42"
+      "ultima_revision": "2026-12-08T22:19:54"
     },
     "score": 39,
     "simbolo": "★★",
@@ -24891,7 +24911,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:43"
+      "ultima_revision": "2026-12-08T22:19:55"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -24947,7 +24967,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:44"
+      "ultima_revision": "2026-12-08T22:19:56"
     },
     "score": 35,
     "simbolo": "★★",
@@ -25144,7 +25164,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:44"
+      "ultima_revision": "2026-12-08T22:19:57"
     },
     "score": 11,
     "simbolo": "★",
@@ -25197,7 +25217,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:45"
+      "ultima_revision": "2026-12-08T22:19:58"
     },
     "score": 39,
     "simbolo": "★★",
@@ -25351,7 +25371,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:46"
+      "ultima_revision": "2026-12-08T22:19:59"
     },
     "score": 17,
     "simbolo": "★",
@@ -25403,7 +25423,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:46"
+      "ultima_revision": "2026-12-08T22:20:00"
     },
     "score": 13,
     "simbolo": "★",
@@ -25526,7 +25546,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:47"
+      "ultima_revision": "2026-12-08T22:20:01"
     },
     "score": 25,
     "simbolo": "★★",
@@ -25656,7 +25676,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:48"
+      "ultima_revision": "2026-12-08T22:20:02"
     },
     "score": 36,
     "simbolo": "★★",
@@ -25736,7 +25756,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:48"
+      "ultima_revision": "2026-12-08T22:20:02"
     },
     "score": 3,
     "simbolo": "★",
@@ -25883,7 +25903,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:49"
+      "ultima_revision": "2026-12-08T22:20:04"
     },
     "score": 39,
     "simbolo": "★★",
@@ -25997,7 +26017,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:50"
+      "ultima_revision": "2026-12-08T22:20:05"
     },
     "score": 24,
     "simbolo": "★",
@@ -26050,7 +26070,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:50"
+      "ultima_revision": "2026-12-08T22:20:05"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -26109,7 +26129,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:51"
+      "ultima_revision": "2026-12-08T22:20:06"
     },
     "score": 0,
     "simbolo": "★",
@@ -26340,7 +26360,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:52"
+      "ultima_revision": "2026-12-08T22:20:07"
     },
     "score": 23,
     "simbolo": "★",
@@ -26489,7 +26509,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:52"
+      "ultima_revision": "2026-12-08T22:20:08"
     },
     "score": 18,
     "simbolo": "★",
@@ -26595,7 +26615,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:53"
+      "ultima_revision": "2026-12-08T22:20:09"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -26708,7 +26728,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:54"
+      "ultima_revision": "2026-12-08T22:20:10"
     },
     "score": 7,
     "simbolo": "★",
@@ -26833,7 +26853,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:54"
+      "ultima_revision": "2026-12-08T22:20:11"
     },
     "score": 17,
     "simbolo": "★",
@@ -26974,6 +26994,16 @@
     "organismo": null,
     "primera_deteccion": "2026-12-08T22:01:17",
     "que_es": "Licitación de organismo no identificado — busca Alfombras, Material mencionado (revisar contexto), Pisos vinílicos, Variante/error ortográfico de un término del rubro. Menciona \"vinilica\": «60 50 CINTA DOBLE FAZ 12 MM (para sobres) SI 15 84 150 COLA VINILICA 250 ML SI 16 2606 200 CORRECTOR EN CINTA 12mm mínimo 9 mts»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:20:12"
+    },
     "score": 30,
     "simbolo": "★★",
     "titulo": "Compra Directa 126/2026",
@@ -27219,7 +27249,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:55"
+      "ultima_revision": "2026-12-08T22:20:13"
     },
     "score": 41,
     "simbolo": "★★",
@@ -27261,7 +27291,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:56"
+      "ultima_revision": "2026-12-08T22:20:14"
     },
     "score": 0,
     "simbolo": "★",
@@ -27533,7 +27563,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:56"
+      "ultima_revision": "2026-12-08T22:20:14"
     },
     "score": 23,
     "simbolo": "★",
@@ -27629,7 +27659,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:57"
+      "ultima_revision": "2026-12-08T22:20:15"
     },
     "score": 29,
     "simbolo": "★★",
@@ -27694,7 +27724,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:58"
+      "ultima_revision": "2026-12-08T22:20:16"
     },
     "score": 37,
     "simbolo": "★★",
@@ -27831,14 +27861,14 @@
     "primera_deteccion": "2026-11-11T18:02:06",
     "que_es": "Licitación de OSE - Obras Sanitarias del Estado — busca Marca de mercado mencionada, Material mencionado (revisar contexto). Menciona \"cerámica\": «uoroelastómeros, | | | |cerámica, zafiro, vidrio o | | |»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "U$S 32.476,40",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada totalmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:58"
+      "ultima_revision": "2026-12-08T22:20:17"
     },
     "score": 23,
     "simbolo": "★",
@@ -27987,7 +28017,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:25:59"
+      "ultima_revision": "2026-12-08T22:20:18"
     },
     "score": 33,
     "simbolo": "★★",
@@ -28036,7 +28066,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:00"
+      "ultima_revision": "2026-12-08T22:20:19"
     },
     "score": 0,
     "simbolo": "★",
@@ -28178,7 +28208,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:00"
+      "ultima_revision": "2026-12-08T22:20:20"
     },
     "score": 36,
     "simbolo": "★★",
@@ -28257,7 +28287,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:01"
+      "ultima_revision": "2026-12-08T22:20:21"
     },
     "score": 11,
     "simbolo": "★",
@@ -28321,7 +28351,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:02"
+      "ultima_revision": "2026-12-08T22:20:21"
     },
     "score": 36,
     "simbolo": "★★",
@@ -28422,7 +28452,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:02"
+      "ultima_revision": "2026-12-08T22:20:22"
     },
     "score": 32,
     "simbolo": "★★",
@@ -28505,7 +28535,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:03"
+      "ultima_revision": "2026-12-08T22:20:23"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -28650,6 +28680,16 @@
     "organismo": null,
     "primera_deteccion": "2026-12-08T22:05:58",
     "que_es": "Licitación de organismo no identificado — busca Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro, apertura 2026-12-14. Menciona \"poliuretano\": «paldo y de altura de asiento Base: con ruedas, 5 rayos en poliuretano de alta resistencia o metálicas recubiertas o acero inox/c»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:20:24"
+    },
     "score": 14,
     "simbolo": "★",
     "titulo": "Compra Directa 28/2026",
@@ -28823,7 +28863,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:04"
+      "ultima_revision": "2026-12-08T22:20:25"
     },
     "score": 27,
     "simbolo": "★★",
@@ -28910,7 +28950,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:05"
+      "ultima_revision": "2026-12-08T22:20:26"
     },
     "score": 23,
     "simbolo": "★",
@@ -28953,7 +28993,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:05"
+      "ultima_revision": "2026-12-08T22:20:27"
     },
     "score": 21,
     "simbolo": "★",
@@ -29092,7 +29132,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:06"
+      "ultima_revision": "2026-12-08T22:20:28"
     },
     "score": 25,
     "simbolo": "★★",
@@ -29293,7 +29333,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:07"
+      "ultima_revision": "2026-12-08T22:20:28"
     },
     "score": 0,
     "simbolo": "★",
@@ -29338,7 +29378,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:07"
+      "ultima_revision": "2026-12-08T22:20:29"
     },
     "score": 28,
     "simbolo": "★★",
@@ -29436,7 +29476,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:08"
+      "ultima_revision": "2026-12-08T22:20:30"
     },
     "score": 25,
     "simbolo": "★★",
@@ -29648,7 +29688,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:09"
+      "ultima_revision": "2026-12-08T22:20:31"
     },
     "score": 23,
     "simbolo": "★",
@@ -29701,7 +29741,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:09"
+      "ultima_revision": "2026-12-08T22:20:32"
     },
     "score": 33,
     "simbolo": "★★",
@@ -29755,7 +29795,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:10"
+      "ultima_revision": "2026-12-08T22:20:33"
     },
     "score": 20,
     "simbolo": "★",
@@ -29811,7 +29851,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:11"
+      "ultima_revision": "2026-12-08T22:20:34"
     },
     "score": 41,
     "simbolo": "★★",
@@ -29859,7 +29899,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:12"
+      "ultima_revision": "2026-12-08T22:20:35"
     },
     "score": 35,
     "simbolo": "★★",
@@ -29902,7 +29942,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:14"
+      "ultima_revision": "2026-12-08T22:20:36"
     },
     "score": 0,
     "simbolo": "★",
@@ -29946,7 +29986,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:15"
+      "ultima_revision": "2026-12-08T22:20:37"
     },
     "score": 7,
     "simbolo": "★",
@@ -30003,7 +30043,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:16"
+      "ultima_revision": "2026-12-08T22:20:37"
     },
     "score": 15,
     "simbolo": "★",
@@ -30074,7 +30114,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:17"
+      "ultima_revision": "2026-12-08T22:20:38"
     },
     "score": 19,
     "simbolo": "★",
@@ -30166,7 +30206,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:18"
+      "ultima_revision": "2026-12-08T22:20:39"
     },
     "score": 2,
     "simbolo": "★",
@@ -30266,7 +30306,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:19"
+      "ultima_revision": "2026-12-08T22:20:40"
     },
     "score": 7,
     "simbolo": "★",
@@ -30317,7 +30357,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:20"
+      "ultima_revision": "2026-12-08T22:20:41"
     },
     "score": 23,
     "simbolo": "★",
@@ -30371,7 +30411,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:21"
+      "ultima_revision": "2026-12-08T22:20:42"
     },
     "score": 23,
     "simbolo": "★",
@@ -30424,7 +30464,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:21"
+      "ultima_revision": "2026-12-08T22:20:43"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -30527,7 +30567,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:22"
+      "ultima_revision": "2026-12-08T22:20:44"
     },
     "score": 39,
     "simbolo": "★★",
@@ -30613,7 +30653,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:23"
+      "ultima_revision": "2026-12-08T22:20:45"
     },
     "score": 5,
     "simbolo": "★",
@@ -30709,7 +30749,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:24"
+      "ultima_revision": "2026-12-08T22:20:45"
     },
     "score": 37,
     "simbolo": "★★",
@@ -30746,7 +30786,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:25"
+      "ultima_revision": "2026-12-08T22:20:46"
     },
     "score": 0,
     "simbolo": "★",
@@ -30944,7 +30984,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:26"
+      "ultima_revision": "2026-12-08T22:20:47"
     },
     "score": 19,
     "simbolo": "★",
@@ -31070,7 +31110,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:27"
+      "ultima_revision": "2026-12-08T22:20:48"
     },
     "score": 36,
     "simbolo": "★★",
@@ -31354,7 +31394,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:28"
+      "ultima_revision": "2026-12-08T22:20:49"
     },
     "score": 26,
     "simbolo": "★★",
@@ -31482,6 +31522,16 @@
     "organismo": "BPS - Banco de Previsión Social",
     "primera_deteccion": "2026-12-08T22:06:22",
     "que_es": "Licitación de BPS - Banco de Previsión Social — busca Accesorios de instalación, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"zocalo\": «acion seccion de PPT de 20x20 a 40x40 un 1 4 0.3 T.4.2 Zocalo Ho.Ao. H. 15 cm sobre NPT glb 1 4 0.4 T.4.2 Modificaci»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:20:50"
+    },
     "score": 41,
     "simbolo": "★★",
     "titulo": "Compra Directa 6639/2026",
@@ -31585,7 +31635,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:28"
+      "ultima_revision": "2026-12-08T22:20:51"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -31639,7 +31689,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:29"
+      "ultima_revision": "2026-12-08T22:20:52"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -31776,7 +31826,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:30"
+      "ultima_revision": "2026-12-08T22:20:52"
     },
     "score": 2,
     "simbolo": "★",
@@ -31864,7 +31914,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:31"
+      "ultima_revision": "2026-12-08T22:20:53"
     },
     "score": 17,
     "simbolo": "★",
@@ -31911,7 +31961,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:32"
+      "ultima_revision": "2026-12-08T22:20:54"
     },
     "score": 43,
     "simbolo": "★★",
@@ -32102,7 +32152,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:32"
+      "ultima_revision": "2026-12-08T22:20:55"
     },
     "score": 21,
     "simbolo": "★",
@@ -32297,7 +32347,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:33"
+      "ultima_revision": "2026-12-08T22:20:56"
     },
     "score": 7,
     "simbolo": "★",
@@ -32397,7 +32447,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:34"
+      "ultima_revision": "2026-12-08T22:20:57"
     },
     "score": 39,
     "simbolo": "★★",
@@ -32468,7 +32518,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:35"
+      "ultima_revision": "2026-12-08T22:20:58"
     },
     "score": 16,
     "simbolo": "★",
@@ -32659,14 +32709,14 @@
     "primera_deteccion": "2026-10-10T00:50:41",
     "que_es": "Licitación de ANP - Administración Nacional de Puertos — busca Material mencionado (revisar contexto), Pisos flotantes/laminados. Menciona \"melamina\": «inuos, productos químicos y caídas • Material: plástico o melamina • Capacidad: 250 cc +/-30cc, provisto de asa. • Color:»",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "24/11/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 1.124.298,81",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:35"
+      "resolucion": "Adjudicada parcialmente",
+      "resolucion_nro": "4/2026",
+      "ultima_revision": "2026-12-08T22:20:59"
     },
     "score": 15,
     "simbolo": "★",
@@ -32901,7 +32951,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:36"
+      "ultima_revision": "2026-12-08T22:21:00"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -33003,7 +33053,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:37"
+      "ultima_revision": "2026-12-08T22:21:00"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -33292,7 +33342,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:38"
+      "ultima_revision": "2026-12-08T22:21:01"
     },
     "score": 0,
     "simbolo": "★",
@@ -33573,7 +33623,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:39"
+      "ultima_revision": "2026-12-08T22:21:02"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -33622,7 +33672,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:39"
+      "ultima_revision": "2026-12-08T22:21:03"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -33913,7 +33963,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:40"
+      "ultima_revision": "2026-12-08T22:21:04"
     },
     "score": 25,
     "simbolo": "★★",
@@ -33951,14 +34001,14 @@
     "primera_deteccion": "2026-11-19T02:20:31",
     "que_es": "Licitación de BPS - Banco de Previsión Social — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «00 unidades 5 880 Clip metálico 28mm Hasta 200 cajas 6 6679 Carpeta con tapa transparente p/ A4 Hasta 150 unidades 7 7161 Caja»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 23.499,10",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada parcialmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:41"
+      "ultima_revision": "2026-12-08T22:21:05"
     },
     "score": 30,
     "simbolo": "★★",
@@ -34013,7 +34063,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:42"
+      "ultima_revision": "2026-12-08T22:21:06"
     },
     "score": 55,
     "simbolo": "★★★",
@@ -34207,7 +34257,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:42"
+      "ultima_revision": "2026-12-08T22:21:07"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -34276,7 +34326,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:43"
+      "ultima_revision": "2026-12-08T22:21:08"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -34333,7 +34383,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:44"
+      "ultima_revision": "2026-12-08T22:21:09"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -34483,7 +34533,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:45"
+      "ultima_revision": "2026-12-08T22:21:10"
     },
     "score": 25,
     "simbolo": "★★",
@@ -34621,7 +34671,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:45"
+      "ultima_revision": "2026-12-08T22:21:11"
     },
     "score": 0,
     "simbolo": "★",
@@ -34666,7 +34716,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:46"
+      "ultima_revision": "2026-12-08T22:21:12"
     },
     "score": 29,
     "simbolo": "★★",
@@ -34760,7 +34810,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:46"
+      "ultima_revision": "2026-12-08T22:21:13"
     },
     "score": 0,
     "simbolo": "★",
@@ -35077,7 +35127,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:47"
+      "ultima_revision": "2026-12-08T22:21:14"
     },
     "score": 11,
     "simbolo": "★",
@@ -35170,7 +35220,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:48"
+      "ultima_revision": "2026-12-08T22:21:14"
     },
     "score": 17,
     "simbolo": "★",
@@ -35362,7 +35412,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:49"
+      "ultima_revision": "2026-12-08T22:21:15"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -35444,7 +35494,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:50"
+      "ultima_revision": "2026-12-08T22:21:16"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -35496,7 +35546,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:51"
+      "ultima_revision": "2026-12-08T22:21:17"
     },
     "score": 2,
     "simbolo": "★",
@@ -35546,7 +35596,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:52"
+      "ultima_revision": "2026-12-08T22:21:18"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -35623,7 +35673,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:52"
+      "ultima_revision": "2026-12-08T22:21:19"
     },
     "score": 30,
     "simbolo": "★★",
@@ -35682,7 +35732,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:53"
+      "ultima_revision": "2026-12-08T22:21:20"
     },
     "score": 35,
     "simbolo": "★★",
@@ -35806,7 +35856,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:54"
+      "ultima_revision": "2026-12-08T22:21:21"
     },
     "score": 0,
     "simbolo": "★",
@@ -35845,7 +35895,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:54"
+      "ultima_revision": "2026-12-08T22:21:22"
     },
     "score": 0,
     "simbolo": "★",
@@ -35891,7 +35941,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:55"
+      "ultima_revision": "2026-12-08T22:21:23"
     },
     "score": 8,
     "simbolo": "★",
@@ -35935,7 +35985,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:56"
+      "ultima_revision": "2026-12-08T22:21:23"
     },
     "score": 0,
     "simbolo": "★",
@@ -35981,7 +36031,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:56"
+      "ultima_revision": "2026-12-08T22:21:25"
     },
     "score": 35,
     "simbolo": "★★",
@@ -36033,7 +36083,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:57"
+      "ultima_revision": "2026-12-08T22:21:26"
     },
     "score": 6,
     "simbolo": "★",
@@ -36330,7 +36380,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:58"
+      "ultima_revision": "2026-12-08T22:21:28"
     },
     "score": 27,
     "simbolo": "★★",
@@ -36440,7 +36490,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:59"
+      "ultima_revision": "2026-12-08T22:21:29"
     },
     "score": 39,
     "simbolo": "★★",
@@ -36753,7 +36803,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:26:59"
+      "ultima_revision": "2026-12-08T22:21:31"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -36857,7 +36907,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:00"
+      "ultima_revision": "2026-12-08T22:21:32"
     },
     "score": 40,
     "simbolo": "★★",
@@ -37104,7 +37154,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:00"
+      "ultima_revision": "2026-12-08T22:21:33"
     },
     "score": 0,
     "simbolo": "★",
@@ -37230,7 +37280,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:01"
+      "ultima_revision": "2026-12-08T22:21:34"
     },
     "score": 41,
     "simbolo": "★★",
@@ -37355,7 +37405,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:02"
+      "ultima_revision": "2026-12-08T22:21:36"
     },
     "score": 2,
     "simbolo": "★",
@@ -37404,7 +37454,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:02"
+      "ultima_revision": "2026-12-08T22:21:37"
     },
     "score": 48,
     "simbolo": "★★★",
@@ -37510,7 +37560,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:03"
+      "ultima_revision": "2026-12-08T22:21:38"
     },
     "score": 22,
     "simbolo": "★",
@@ -37824,7 +37874,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:05"
+      "ultima_revision": "2026-12-08T22:21:40"
     },
     "score": 14,
     "simbolo": "★",
@@ -37947,7 +37997,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:06"
+      "ultima_revision": "2026-12-08T22:21:40"
     },
     "score": 1,
     "simbolo": "★",
@@ -38213,7 +38263,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:07"
+      "ultima_revision": "2026-12-08T22:21:41"
     },
     "score": 0,
     "simbolo": "★",
@@ -38308,7 +38358,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:07"
+      "ultima_revision": "2026-12-08T22:21:42"
     },
     "score": 15,
     "simbolo": "★",
@@ -38504,7 +38554,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:08"
+      "ultima_revision": "2026-12-08T22:21:43"
     },
     "score": 14,
     "simbolo": "★",
@@ -38566,7 +38616,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:09"
+      "ultima_revision": "2026-12-08T22:21:44"
     },
     "score": 36,
     "simbolo": "★★",
@@ -38918,7 +38968,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:09"
+      "ultima_revision": "2026-12-08T22:21:45"
     },
     "score": 39,
     "simbolo": "★★",
@@ -39171,7 +39221,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:10"
+      "ultima_revision": "2026-12-08T22:21:47"
     },
     "score": 29,
     "simbolo": "★★",
@@ -39220,7 +39270,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:11"
+      "ultima_revision": "2026-12-08T22:21:48"
     },
     "score": 2,
     "simbolo": "★",
@@ -39337,7 +39387,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:11"
+      "ultima_revision": "2026-12-08T22:21:49"
     },
     "score": 28,
     "simbolo": "★★",
@@ -39417,7 +39467,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:12"
+      "ultima_revision": "2026-12-08T22:21:50"
     },
     "score": 22,
     "simbolo": "★",
@@ -39471,7 +39521,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:13"
+      "ultima_revision": "2026-12-08T22:21:52"
     },
     "score": 5,
     "simbolo": "★",
@@ -39510,7 +39560,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:13"
+      "ultima_revision": "2026-12-08T22:21:52"
     },
     "score": 0,
     "simbolo": "★",
@@ -39606,7 +39656,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:14"
+      "ultima_revision": "2026-12-08T22:21:54"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -39732,7 +39782,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:15"
+      "ultima_revision": "2026-12-08T22:21:55"
     },
     "score": 53,
     "simbolo": "★★★",
@@ -39824,7 +39874,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:16"
+      "ultima_revision": "2026-12-08T22:21:56"
     },
     "score": 0,
     "simbolo": "★",
@@ -39979,7 +40029,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:16"
+      "ultima_revision": "2026-12-08T22:21:57"
     },
     "score": 23,
     "simbolo": "★",
@@ -40022,7 +40072,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:17"
+      "ultima_revision": "2026-12-08T22:21:58"
     },
     "score": 25,
     "simbolo": "★★",
@@ -40067,7 +40117,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:18"
+      "ultima_revision": "2026-12-08T22:21:59"
     },
     "score": 23,
     "simbolo": "★",
@@ -40127,7 +40177,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:18"
+      "ultima_revision": "2026-12-08T22:22:00"
     },
     "score": 53,
     "simbolo": "★★★",
@@ -40175,7 +40225,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:19"
+      "ultima_revision": "2026-12-08T22:22:01"
     },
     "score": 2,
     "simbolo": "★",
@@ -40220,7 +40270,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:20"
+      "ultima_revision": "2026-12-08T22:22:02"
     },
     "score": 21,
     "simbolo": "★",
@@ -40267,7 +40317,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:20"
+      "ultima_revision": "2026-12-08T22:22:03"
     },
     "score": 22,
     "simbolo": "★",
@@ -40306,7 +40356,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:21"
+      "ultima_revision": "2026-12-08T22:22:04"
     },
     "score": 0,
     "simbolo": "★",
@@ -40345,7 +40395,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:22"
+      "ultima_revision": "2026-12-08T22:22:04"
     },
     "score": 0,
     "simbolo": "★",
@@ -40454,7 +40504,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:22"
+      "ultima_revision": "2026-12-08T22:22:05"
     },
     "score": 29,
     "simbolo": "★★",
@@ -40623,7 +40673,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:23"
+      "ultima_revision": "2026-12-08T22:22:06"
     },
     "score": 38,
     "simbolo": "★★",
@@ -40981,7 +41031,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:24"
+      "ultima_revision": "2026-12-08T22:22:07"
     },
     "score": 9,
     "simbolo": "★",
@@ -41029,7 +41079,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:24"
+      "ultima_revision": "2026-12-08T22:22:08"
     },
     "score": 10,
     "simbolo": "★",
@@ -41142,7 +41192,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:25"
+      "ultima_revision": "2026-12-08T22:22:09"
     },
     "score": 47,
     "simbolo": "★★★",
@@ -41206,7 +41256,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:26"
+      "ultima_revision": "2026-12-08T22:22:10"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -41487,7 +41537,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:26"
+      "ultima_revision": "2026-12-08T22:22:11"
     },
     "score": 25,
     "simbolo": "★★",
@@ -41626,7 +41676,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:27"
+      "ultima_revision": "2026-12-08T22:22:11"
     },
     "score": 6,
     "simbolo": "★",
@@ -41686,7 +41736,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:28"
+      "ultima_revision": "2026-12-08T22:22:12"
     },
     "score": 1,
     "simbolo": "★",
@@ -41739,7 +41789,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:28"
+      "ultima_revision": "2026-12-08T22:22:13"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -41851,7 +41901,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:29"
+      "ultima_revision": "2026-12-08T22:22:14"
     },
     "score": 15,
     "simbolo": "★",
@@ -41904,7 +41954,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:30"
+      "ultima_revision": "2026-12-08T22:22:15"
     },
     "score": 17,
     "simbolo": "★",
@@ -41947,7 +41997,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:30"
+      "ultima_revision": "2026-12-08T22:22:16"
     },
     "score": 29,
     "simbolo": "★★",
@@ -41993,7 +42043,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:31"
+      "ultima_revision": "2026-12-08T22:22:17"
     },
     "score": 21,
     "simbolo": "★",
@@ -42042,7 +42092,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:32"
+      "ultima_revision": "2026-12-08T22:22:18"
     },
     "score": 42,
     "simbolo": "★★",
@@ -42098,7 +42148,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:32"
+      "ultima_revision": "2026-12-08T22:22:18"
     },
     "score": 29,
     "simbolo": "★★",
@@ -42144,7 +42194,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:33"
+      "ultima_revision": "2026-12-08T22:22:19"
     },
     "score": 29,
     "simbolo": "★★",
@@ -42185,7 +42235,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:33"
+      "ultima_revision": "2026-12-08T22:22:20"
     },
     "score": 0,
     "simbolo": "★",
@@ -42232,7 +42282,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:34"
+      "ultima_revision": "2026-12-08T22:22:21"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -42273,6 +42323,16 @@
     "organismo": "Intendencia de Montevideo",
     "primera_deteccion": "2026-12-08T22:12:24",
     "que_es": "Licitación de Intendencia de Montevideo — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «ers troquelados (2500 de cada diseño). Material: vinilo (pvc adhesivo) para garantizar que tengan cierta duración y no l»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:22:22"
+    },
     "score": 41,
     "simbolo": "★★",
     "titulo": "Compra Directa D201960/2026",
@@ -42325,7 +42385,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:35"
+      "ultima_revision": "2026-12-08T22:22:23"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -42369,7 +42429,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:35"
+      "ultima_revision": "2026-12-08T22:22:24"
     },
     "score": 17,
     "simbolo": "★",
@@ -42412,7 +42472,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:36"
+      "ultima_revision": "2026-12-08T22:22:25"
     },
     "score": 2,
     "simbolo": "★",
@@ -42512,7 +42572,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:37"
+      "ultima_revision": "2026-12-08T22:22:26"
     },
     "score": 31,
     "simbolo": "★★",
@@ -42547,6 +42607,16 @@
     "organismo": null,
     "primera_deteccion": "2026-12-08T22:01:41",
     "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «DEPARTAMENTO GESTIÓN DE COMPRAS Y STOCK Juncal 1385 piso 4° | Teléfono 29173380 internos 6000-6001 e-mail: compras@ambiente.gub.uy Toda consulta deberá ser enviada a compras@ambiente.gub.uy con copia al contacto correspondiente. Las respuestas serán publicadas en el portal www.comprasestatales.gub.u…»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:22:27"
+    },
     "score": 0,
     "simbolo": "★",
     "titulo": "Compra Directa 159/2026",
@@ -42587,7 +42657,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:38"
+      "ultima_revision": "2026-12-08T22:22:28"
     },
     "score": 21,
     "simbolo": "★",
@@ -42643,7 +42713,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:38"
+      "ultima_revision": "2026-12-08T22:22:29"
     },
     "score": 50,
     "simbolo": "★★★",
@@ -42699,7 +42769,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:39"
+      "ultima_revision": "2026-12-08T22:22:30"
     },
     "score": 0,
     "simbolo": "★",
@@ -42787,7 +42857,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:40"
+      "ultima_revision": "2026-12-08T22:22:31"
     },
     "score": 14,
     "simbolo": "★",
@@ -42847,7 +42917,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:41"
+      "ultima_revision": "2026-12-08T22:22:32"
     },
     "score": 27,
     "simbolo": "★★",
@@ -43000,7 +43070,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:42"
+      "ultima_revision": "2026-12-08T22:22:33"
     },
     "score": 19,
     "simbolo": "★",
@@ -43374,7 +43444,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:43"
+      "ultima_revision": "2026-12-08T22:22:34"
     },
     "score": 30,
     "simbolo": "★★",
@@ -43421,7 +43491,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:43"
+      "ultima_revision": "2026-12-08T22:22:34"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -43642,7 +43712,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:44"
+      "ultima_revision": "2026-12-08T22:22:35"
     },
     "score": 56,
     "simbolo": "★★★",
@@ -43694,7 +43764,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:45"
+      "ultima_revision": "2026-12-08T22:22:36"
     },
     "score": 8,
     "simbolo": "★",
@@ -43755,7 +43825,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:45"
+      "ultima_revision": "2026-12-08T22:22:37"
     },
     "score": 26,
     "simbolo": "★★",
@@ -43806,7 +43876,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:46"
+      "ultima_revision": "2026-12-08T22:22:38"
     },
     "score": 7,
     "simbolo": "★",
@@ -43936,7 +44006,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:47"
+      "ultima_revision": "2026-12-08T22:22:39"
     },
     "score": 0,
     "simbolo": "★",
@@ -44161,7 +44231,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:47"
+      "ultima_revision": "2026-12-08T22:22:40"
     },
     "score": 0,
     "simbolo": "★",
@@ -44217,7 +44287,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:48"
+      "ultima_revision": "2026-12-08T22:22:41"
     },
     "score": 33,
     "simbolo": "★★",
@@ -44325,7 +44395,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:48"
+      "ultima_revision": "2026-12-08T22:22:41"
     },
     "score": 25,
     "simbolo": "★★",
@@ -44369,7 +44439,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:49"
+      "ultima_revision": "2026-12-08T22:22:42"
     },
     "score": 0,
     "simbolo": "★",
@@ -44460,7 +44530,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:50"
+      "ultima_revision": "2026-12-08T22:22:43"
     },
     "score": 29,
     "simbolo": "★★",
@@ -44551,7 +44621,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:51"
+      "ultima_revision": "2026-12-08T22:22:44"
     },
     "score": 3,
     "simbolo": "★",
@@ -44603,7 +44673,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:51"
+      "ultima_revision": "2026-12-08T22:22:45"
     },
     "score": 17,
     "simbolo": "★",
@@ -44647,7 +44717,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:52"
+      "ultima_revision": "2026-12-08T22:22:46"
     },
     "score": 1,
     "simbolo": "★",
@@ -44708,7 +44778,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:53"
+      "ultima_revision": "2026-12-08T22:22:47"
     },
     "score": 32,
     "simbolo": "★★",
@@ -44762,7 +44832,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:53"
+      "ultima_revision": "2026-12-08T22:22:47"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -44807,7 +44877,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:54"
+      "ultima_revision": "2026-12-08T22:22:49"
     },
     "score": 1,
     "simbolo": "★",
@@ -44943,7 +45013,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:55"
+      "ultima_revision": "2026-12-08T22:22:50"
     },
     "score": 7,
     "simbolo": "★",
@@ -45048,7 +45118,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:55"
+      "ultima_revision": "2026-12-08T22:22:51"
     },
     "score": 17,
     "simbolo": "★",
@@ -45102,7 +45172,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:56"
+      "ultima_revision": "2026-12-08T22:22:51"
     },
     "score": 73,
     "simbolo": "★★★★",
@@ -45224,7 +45294,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:56"
+      "ultima_revision": "2026-12-08T22:22:52"
     },
     "score": 24,
     "simbolo": "★",
@@ -45278,7 +45348,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:57"
+      "ultima_revision": "2026-12-08T22:22:53"
     },
     "score": 18,
     "simbolo": "★",
@@ -45396,7 +45466,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:58"
+      "ultima_revision": "2026-12-08T22:22:54"
     },
     "score": 38,
     "simbolo": "★★",
@@ -45488,7 +45558,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:58"
+      "ultima_revision": "2026-12-08T22:22:55"
     },
     "score": 2,
     "simbolo": "★",
@@ -45539,7 +45609,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:27:59"
+      "ultima_revision": "2026-12-08T22:22:56"
     },
     "score": 38,
     "simbolo": "★★",
@@ -45601,7 +45671,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:00"
+      "ultima_revision": "2026-12-08T22:22:57"
     },
     "score": 0,
     "simbolo": "★",
@@ -45645,7 +45715,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:00"
+      "ultima_revision": "2026-12-08T22:22:58"
     },
     "score": 20,
     "simbolo": "★",
@@ -45746,7 +45816,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:01"
+      "ultima_revision": "2026-12-08T22:22:58"
     },
     "score": 0,
     "simbolo": "★",
@@ -45847,7 +45917,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:02"
+      "ultima_revision": "2026-12-08T22:22:59"
     },
     "score": 53,
     "simbolo": "★★★",
@@ -45914,7 +45984,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:02"
+      "ultima_revision": "2026-12-08T22:23:00"
     },
     "score": 17,
     "simbolo": "★",
@@ -46034,7 +46104,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:03"
+      "ultima_revision": "2026-12-08T22:23:01"
     },
     "score": 12,
     "simbolo": "★",
@@ -46101,7 +46171,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:04"
+      "ultima_revision": "2026-12-08T22:23:02"
     },
     "score": 31,
     "simbolo": "★★",
@@ -46343,7 +46413,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:04"
+      "ultima_revision": "2026-12-08T22:23:03"
     },
     "score": 30,
     "simbolo": "★★",
@@ -46604,7 +46674,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:05"
+      "ultima_revision": "2026-12-08T22:23:04"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -46656,7 +46726,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:05"
+      "ultima_revision": "2026-12-08T22:23:05"
     },
     "score": 10,
     "simbolo": "★",
@@ -46703,7 +46773,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:06"
+      "ultima_revision": "2026-12-08T22:23:05"
     },
     "score": 25,
     "simbolo": "★★",
@@ -46744,7 +46814,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:07"
+      "ultima_revision": "2026-12-08T22:23:06"
     },
     "score": 0,
     "simbolo": "★",
@@ -46991,7 +47061,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:07"
+      "ultima_revision": "2026-12-08T22:23:07"
     },
     "score": 46,
     "simbolo": "★★★",
@@ -47047,7 +47117,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:08"
+      "ultima_revision": "2026-12-08T22:23:08"
     },
     "score": 37,
     "simbolo": "★★",
@@ -47142,7 +47212,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:09"
+      "ultima_revision": "2026-12-08T22:23:09"
     },
     "score": 23,
     "simbolo": "★",
@@ -47265,7 +47335,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:10"
+      "ultima_revision": "2026-12-08T22:23:10"
     },
     "score": 4,
     "simbolo": "★",
@@ -47423,7 +47493,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:11"
+      "ultima_revision": "2026-12-08T22:23:11"
     },
     "score": 43,
     "simbolo": "★★",
@@ -47515,7 +47585,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:12"
+      "ultima_revision": "2026-12-08T22:23:12"
     },
     "score": 2,
     "simbolo": "★",
@@ -47556,7 +47626,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:12"
+      "ultima_revision": "2026-12-08T22:23:13"
     },
     "score": 25,
     "simbolo": "★★",
@@ -47810,7 +47880,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:13"
+      "ultima_revision": "2026-12-08T22:23:13"
     },
     "score": 28,
     "simbolo": "★★",
@@ -47896,7 +47966,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:13"
+      "ultima_revision": "2026-12-08T22:23:14"
     },
     "score": 1,
     "simbolo": "★",
@@ -47984,14 +48054,14 @@
     "primera_deteccion": "2026-10-10T00:33:30",
     "que_es": "Licitación de ANP - Administración Nacional de Puertos — busca Material mencionado (revisar contexto). Menciona \"acero inoxidable\": «AD 49 2 319 ESCURRIDOR DE VAJILLA / (VARIANTE: MATERIAL ACERO INOXIDABLE) UNIDAD 120 Nota: Los oferentes deberán realizar la cot»",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "26/11/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 2.688.056,65",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:14"
+      "resolucion": "Adjudicada totalmente",
+      "resolucion_nro": "10/2026",
+      "ultima_revision": "2026-12-08T22:23:15"
     },
     "score": 1,
     "simbolo": "★",
@@ -48135,7 +48205,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:15"
+      "ultima_revision": "2026-12-08T22:23:16"
     },
     "score": 6,
     "simbolo": "★",
@@ -48186,7 +48256,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:15"
+      "ultima_revision": "2026-12-08T22:23:17"
     },
     "score": 35,
     "simbolo": "★★",
@@ -48241,7 +48311,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:16"
+      "ultima_revision": "2026-12-08T22:23:18"
     },
     "score": 13,
     "simbolo": "★",
@@ -48494,7 +48564,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:17"
+      "ultima_revision": "2026-12-08T22:23:19"
     },
     "score": 35,
     "simbolo": "★★",
@@ -48549,7 +48619,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:17"
+      "ultima_revision": "2026-12-08T22:23:20"
     },
     "score": 36,
     "simbolo": "★★",
@@ -48597,7 +48667,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:18"
+      "ultima_revision": "2026-12-08T22:23:20"
     },
     "score": 25,
     "simbolo": "★★",
@@ -48827,7 +48897,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:19"
+      "ultima_revision": "2026-12-08T22:23:21"
     },
     "score": 7,
     "simbolo": "★",
@@ -48873,14 +48943,14 @@
     "primera_deteccion": "2026-11-20T18:35:26",
     "que_es": "Licitación de Ministerio de Ambiente — busca Abreviatura técnica del rubro, Accesorios de instalación, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «| | |11 |399 |CAÑO DE PVC |CAÑO CORRUGADO 25MM X 50MTS rollos |500 MTS»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 599.837,13",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada totalmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:19"
+      "ultima_revision": "2026-12-08T22:23:22"
     },
     "score": 68,
     "simbolo": "★★★★",
@@ -48950,7 +49020,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:20"
+      "ultima_revision": "2026-12-08T22:23:23"
     },
     "score": 18,
     "simbolo": "★",
@@ -48994,6 +49064,16 @@
     "organismo": "Ministerio de Defensa Nacional (MDN)",
     "primera_deteccion": "2026-12-08T22:03:50",
     "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Normativa/certificación mencionada. Menciona \"pp\": «provisoria de la Torre de | |paracaidismo del C.I.PP.OO.EE.E. | |CO»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:23:24"
+    },
     "score": 35,
     "simbolo": "★★",
     "titulo": "Compra Directa 1596/2026",
@@ -49035,7 +49115,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:21"
+      "ultima_revision": "2026-12-08T22:23:25"
     },
     "score": 17,
     "simbolo": "★",
@@ -49082,7 +49162,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:21"
+      "ultima_revision": "2026-12-08T22:23:26"
     },
     "score": 29,
     "simbolo": "★★",
@@ -49173,7 +49253,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:23"
+      "ultima_revision": "2026-12-08T22:23:27"
     },
     "score": 17,
     "simbolo": "★",
@@ -49346,7 +49426,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:23"
+      "ultima_revision": "2026-12-08T22:23:28"
     },
     "score": 9,
     "simbolo": "★",
@@ -49456,7 +49536,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:24"
+      "ultima_revision": "2026-12-08T22:23:29"
     },
     "score": 36,
     "simbolo": "★★",
@@ -49539,7 +49619,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:24"
+      "ultima_revision": "2026-12-08T22:23:29"
     },
     "score": 26,
     "simbolo": "★★",
@@ -49648,7 +49728,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:25"
+      "ultima_revision": "2026-12-08T22:23:30"
     },
     "score": 28,
     "simbolo": "★★",
@@ -49696,7 +49776,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:26"
+      "ultima_revision": "2026-12-08T22:23:31"
     },
     "score": 13,
     "simbolo": "★",
@@ -49739,7 +49819,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:26"
+      "ultima_revision": "2026-12-08T22:23:32"
     },
     "score": 2,
     "simbolo": "★",
@@ -49894,7 +49974,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:27"
+      "ultima_revision": "2026-12-08T22:23:33"
     },
     "score": 20,
     "simbolo": "★",
@@ -49945,7 +50025,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:28"
+      "ultima_revision": "2026-12-08T22:23:34"
     },
     "score": 25,
     "simbolo": "★★",
@@ -49992,7 +50072,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:28"
+      "ultima_revision": "2026-12-08T22:23:35"
     },
     "score": 6,
     "simbolo": "★",
@@ -50333,7 +50413,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:29"
+      "ultima_revision": "2026-12-08T22:23:36"
     },
     "score": 39,
     "simbolo": "★★",
@@ -50399,7 +50479,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:30"
+      "ultima_revision": "2026-12-08T22:23:36"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -50505,7 +50585,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:30"
+      "ultima_revision": "2026-12-08T22:23:37"
     },
     "score": 11,
     "simbolo": "★",
@@ -50598,7 +50678,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:31"
+      "ultima_revision": "2026-12-08T22:23:38"
     },
     "score": 17,
     "simbolo": "★",
@@ -50700,7 +50780,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:32"
+      "ultima_revision": "2026-12-08T22:23:39"
     },
     "score": 32,
     "simbolo": "★★",
@@ -50753,7 +50833,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:32"
+      "ultima_revision": "2026-12-08T22:23:40"
     },
     "score": 0,
     "simbolo": "★",
@@ -50802,7 +50882,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:33"
+      "ultima_revision": "2026-12-08T22:23:41"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -50892,7 +50972,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:33"
+      "ultima_revision": "2026-12-08T22:23:42"
     },
     "score": 2,
     "simbolo": "★",
@@ -50993,7 +51073,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:34"
+      "ultima_revision": "2026-12-08T22:23:43"
     },
     "score": 22,
     "simbolo": "★",
@@ -51095,7 +51175,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:35"
+      "ultima_revision": "2026-12-08T22:23:44"
     },
     "score": 12,
     "simbolo": "★",
@@ -51206,7 +51286,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:36"
+      "ultima_revision": "2026-12-08T22:23:45"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -51261,7 +51341,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:36"
+      "ultima_revision": "2026-12-08T22:23:45"
     },
     "score": 0,
     "simbolo": "★",
@@ -51447,7 +51527,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:38"
+      "ultima_revision": "2026-12-08T22:23:46"
     },
     "score": 11,
     "simbolo": "★",
@@ -51556,7 +51636,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:38"
+      "ultima_revision": "2026-12-08T22:23:47"
     },
     "score": 35,
     "simbolo": "★★",
@@ -51772,7 +51852,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:39"
+      "ultima_revision": "2026-12-08T22:23:48"
     },
     "score": 16,
     "simbolo": "★",
@@ -51913,7 +51993,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:40"
+      "ultima_revision": "2026-12-08T22:23:49"
     },
     "score": 9,
     "simbolo": "★",
@@ -52194,14 +52274,14 @@
     "primera_deteccion": "2026-11-19T18:54:28",
     "que_es": "Licitación de Ministerio de Trabajo y Seguridad Social (MTSS) — busca Abreviatura técnica del rubro, Accesorios de instalación, Material mencionado (revisar contexto), Pisos SPC, Pisos flotantes/laminados, Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro, apertura 2026-11-27. Menciona \"piso vinílico\": «lidad que Incastain. e- Sobre los tableros se instalará un piso vinílico SPC de 5,5 mm de espesor con goma IXPE, en formato de tabl»",
     "resultado": {
-      "estado": "pendiente",
+      "estado": "no_presentamos",
       "fecha_resolucion": null,
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 410.479,29",
       "nos_presentamos": false,
-      "resolucion": null,
+      "resolucion": "Adjudicada totalmente",
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:40"
+      "ultima_revision": "2026-12-08T22:23:50"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -52361,7 +52441,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:41"
+      "ultima_revision": "2026-12-08T22:23:51"
     },
     "score": 18,
     "simbolo": "★",
@@ -52417,7 +52497,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:41"
+      "ultima_revision": "2026-12-08T22:23:52"
     },
     "score": 38,
     "simbolo": "★★",
@@ -52504,7 +52584,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:42"
+      "ultima_revision": "2026-12-08T22:23:53"
     },
     "score": 0,
     "simbolo": "★",
@@ -52549,7 +52629,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:43"
+      "ultima_revision": "2026-12-08T22:23:54"
     },
     "score": 35,
     "simbolo": "★★",
@@ -52598,7 +52678,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:43"
+      "ultima_revision": "2026-12-08T22:23:54"
     },
     "score": 43,
     "simbolo": "★★",
@@ -52654,7 +52734,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:44"
+      "ultima_revision": "2026-12-08T22:23:55"
     },
     "score": 42,
     "simbolo": "★★",
@@ -52711,7 +52791,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:45"
+      "ultima_revision": "2026-12-08T22:23:56"
     },
     "score": 21,
     "simbolo": "★",
@@ -52763,7 +52843,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:45"
+      "ultima_revision": "2026-12-08T22:23:57"
     },
     "score": 25,
     "simbolo": "★★",
@@ -52855,7 +52935,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:46"
+      "ultima_revision": "2026-12-08T22:23:58"
     },
     "score": 7,
     "simbolo": "★",
@@ -53069,7 +53149,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:47"
+      "ultima_revision": "2026-12-08T22:23:59"
     },
     "score": 0,
     "simbolo": "★",
@@ -53116,7 +53196,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:47"
+      "ultima_revision": "2026-12-08T22:24:00"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -53260,7 +53340,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:48"
+      "ultima_revision": "2026-12-08T22:24:01"
     },
     "score": 29,
     "simbolo": "★★",
@@ -53351,7 +53431,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:49"
+      "ultima_revision": "2026-12-08T22:24:02"
     },
     "score": 16,
     "simbolo": "★",
@@ -53402,7 +53482,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:49"
+      "ultima_revision": "2026-12-08T22:24:02"
     },
     "score": 41,
     "simbolo": "★★",
@@ -53501,7 +53581,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:50"
+      "ultima_revision": "2026-12-08T22:24:04"
     },
     "score": 31,
     "simbolo": "★★",
@@ -53554,7 +53634,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:51"
+      "ultima_revision": "2026-12-08T22:24:04"
     },
     "score": 50,
     "simbolo": "★★★",
@@ -53599,7 +53679,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:51"
+      "ultima_revision": "2026-12-08T22:24:05"
     },
     "score": 25,
     "simbolo": "★★",
@@ -53648,7 +53728,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:52"
+      "ultima_revision": "2026-12-08T22:24:06"
     },
     "score": 42,
     "simbolo": "★★",
@@ -53694,7 +53774,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:53"
+      "ultima_revision": "2026-12-08T22:24:07"
     },
     "score": 21,
     "simbolo": "★",
@@ -53777,7 +53857,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:53"
+      "ultima_revision": "2026-12-08T22:24:08"
     },
     "score": 1,
     "simbolo": "★",
@@ -53816,7 +53896,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:54"
+      "ultima_revision": "2026-12-08T22:24:09"
     },
     "score": 0,
     "simbolo": "★",
@@ -53955,7 +54035,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:55"
+      "ultima_revision": "2026-12-08T22:24:10"
     },
     "score": 38,
     "simbolo": "★★",
@@ -53999,7 +54079,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:55"
+      "ultima_revision": "2026-12-08T22:24:10"
     },
     "score": 25,
     "simbolo": "★★",
@@ -54094,7 +54174,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:56"
+      "ultima_revision": "2026-12-08T22:24:11"
     },
     "score": 35,
     "simbolo": "★★",
@@ -54287,7 +54367,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:57"
+      "ultima_revision": "2026-12-08T22:24:12"
     },
     "score": 48,
     "simbolo": "★★★",
@@ -54471,7 +54551,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:57"
+      "ultima_revision": "2026-12-08T22:24:13"
     },
     "score": 29,
     "simbolo": "★★",
@@ -54637,7 +54717,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:58"
+      "ultima_revision": "2026-12-08T22:24:14"
     },
     "score": 25,
     "simbolo": "★★",
@@ -54854,7 +54934,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:59"
+      "ultima_revision": "2026-12-08T22:24:15"
     },
     "score": 30,
     "simbolo": "★★",
@@ -54914,7 +54994,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:28:59"
+      "ultima_revision": "2026-12-08T22:24:16"
     },
     "score": 28,
     "simbolo": "★★",
@@ -55012,7 +55092,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:00"
+      "ultima_revision": "2026-12-08T22:24:17"
     },
     "score": 13,
     "simbolo": "★",
@@ -55366,7 +55446,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:01"
+      "ultima_revision": "2026-12-08T22:24:18"
     },
     "score": 0,
     "simbolo": "★",
@@ -55409,7 +55489,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:01"
+      "ultima_revision": "2026-12-08T22:24:18"
     },
     "score": 25,
     "simbolo": "★★",
@@ -55550,7 +55630,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:02"
+      "ultima_revision": "2026-12-08T22:24:19"
     },
     "score": 42,
     "simbolo": "★★",
@@ -55667,7 +55747,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:02"
+      "ultima_revision": "2026-12-08T22:24:20"
     },
     "score": 30,
     "simbolo": "★★",
@@ -55783,7 +55863,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:03"
+      "ultima_revision": "2026-12-08T22:24:21"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -55857,7 +55937,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:04"
+      "ultima_revision": "2026-12-08T22:24:22"
     },
     "score": 39,
     "simbolo": "★★",
@@ -55931,7 +56011,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:04"
+      "ultima_revision": "2026-12-08T22:24:23"
     },
     "score": 30,
     "simbolo": "★★",
@@ -56079,7 +56159,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:05"
+      "ultima_revision": "2026-12-08T22:24:24"
     },
     "score": 25,
     "simbolo": "★★",
@@ -56272,7 +56352,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:06"
+      "ultima_revision": "2026-12-08T22:24:25"
     },
     "score": 19,
     "simbolo": "★",
@@ -56552,7 +56632,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:06"
+      "ultima_revision": "2026-12-08T22:24:26"
     },
     "score": 14,
     "simbolo": "★",
@@ -56603,7 +56683,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:07"
+      "ultima_revision": "2026-12-08T22:24:26"
     },
     "score": 1,
     "simbolo": "★",
@@ -56707,7 +56787,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:08"
+      "ultima_revision": "2026-12-08T22:24:27"
     },
     "score": 2,
     "simbolo": "★",
@@ -56753,7 +56833,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:08"
+      "ultima_revision": "2026-12-08T22:24:28"
     },
     "score": 14,
     "simbolo": "★",
@@ -56839,7 +56919,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:09"
+      "ultima_revision": "2026-12-08T22:24:29"
     },
     "score": 20,
     "simbolo": "★",
@@ -56886,7 +56966,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:10"
+      "ultima_revision": "2026-12-08T22:24:30"
     },
     "score": 2,
     "simbolo": "★",
@@ -56970,7 +57050,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:10"
+      "ultima_revision": "2026-12-08T22:24:31"
     },
     "score": 17,
     "simbolo": "★",
@@ -57028,7 +57108,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:11"
+      "ultima_revision": "2026-12-08T22:24:32"
     },
     "score": 43,
     "simbolo": "★★",
@@ -57146,7 +57226,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:12"
+      "ultima_revision": "2026-12-08T22:24:33"
     },
     "score": 29,
     "simbolo": "★★",
@@ -57304,7 +57384,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:12"
+      "ultima_revision": "2026-12-08T22:24:33"
     },
     "score": 13,
     "simbolo": "★",
@@ -57415,7 +57495,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:13"
+      "ultima_revision": "2026-12-08T22:24:34"
     },
     "score": 7,
     "simbolo": "★",
@@ -57458,7 +57538,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:14"
+      "ultima_revision": "2026-12-08T22:24:35"
     },
     "score": 0,
     "simbolo": "★",
@@ -57505,7 +57585,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:14"
+      "ultima_revision": "2026-12-08T22:24:36"
     },
     "score": 34,
     "simbolo": "★★",
@@ -57549,7 +57629,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:15"
+      "ultima_revision": "2026-12-08T22:24:37"
     },
     "score": 0,
     "simbolo": "★",
@@ -57596,7 +57676,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:16"
+      "ultima_revision": "2026-12-08T22:24:38"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -57640,7 +57720,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:16"
+      "ultima_revision": "2026-12-08T22:24:39"
     },
     "score": 13,
     "simbolo": "★",
@@ -57692,7 +57772,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:17"
+      "ultima_revision": "2026-12-08T22:24:39"
     },
     "score": 21,
     "simbolo": "★",
@@ -57748,7 +57828,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:18"
+      "ultima_revision": "2026-12-08T22:24:41"
     },
     "score": 51,
     "simbolo": "★★★",
@@ -57808,7 +57888,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:18"
+      "ultima_revision": "2026-12-08T22:24:42"
     },
     "score": 1,
     "simbolo": "★",
@@ -57914,7 +57994,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:19"
+      "ultima_revision": "2026-12-08T22:24:42"
     },
     "score": 36,
     "simbolo": "★★",
@@ -58051,7 +58131,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:20"
+      "ultima_revision": "2026-12-08T22:24:43"
     },
     "score": 49,
     "simbolo": "★★★",
@@ -58163,7 +58243,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:20"
+      "ultima_revision": "2026-12-08T22:24:44"
     },
     "score": 2,
     "simbolo": "★",
@@ -58303,7 +58383,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:21"
+      "ultima_revision": "2026-12-08T22:24:45"
     },
     "score": 5,
     "simbolo": "★",
@@ -58349,7 +58429,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:22"
+      "ultima_revision": "2026-12-08T22:24:46"
     },
     "score": 5,
     "simbolo": "★",
@@ -58399,7 +58479,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:22"
+      "ultima_revision": "2026-12-08T22:24:47"
     },
     "score": 39,
     "simbolo": "★★",
@@ -58657,6 +58737,16 @@
     "organismo": null,
     "primera_deteccion": "2026-12-08T22:05:59",
     "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Compra Directa 3519/2026 Artículos de limpieza para proveer a los centros oficiales dependientes de la Dirección dptal de Flores.»",
+    "resultado": {
+      "estado": "pendiente",
+      "fecha_resolucion": null,
+      "ganamos": null,
+      "monto_total": null,
+      "nos_presentamos": false,
+      "resolucion": null,
+      "resolucion_nro": null,
+      "ultima_revision": "2026-12-08T22:24:48"
+    },
     "score": 0,
     "simbolo": "★",
     "titulo": "Compra Directa 3519/2026",
@@ -58787,7 +58877,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:23"
+      "ultima_revision": "2026-12-08T22:24:49"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -58840,7 +58930,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:24"
+      "ultima_revision": "2026-12-08T22:24:50"
     },
     "score": 45,
     "simbolo": "★★★",
@@ -58890,7 +58980,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:24"
+      "ultima_revision": "2026-12-08T22:24:50"
     },
     "score": 0,
     "simbolo": "★",
@@ -58941,7 +59031,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:25"
+      "ultima_revision": "2026-12-08T22:24:51"
     },
     "score": 36,
     "simbolo": "★★",
@@ -59033,7 +59123,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:26"
+      "ultima_revision": "2026-12-08T22:24:52"
     },
     "score": 55,
     "simbolo": "★★★",
@@ -59094,7 +59184,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:26"
+      "ultima_revision": "2026-12-08T22:24:53"
     },
     "score": 57,
     "simbolo": "★★★",
@@ -59203,7 +59293,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:27"
+      "ultima_revision": "2026-12-08T22:24:54"
     },
     "score": 17,
     "simbolo": "★",
@@ -59301,7 +59391,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:28"
+      "ultima_revision": "2026-12-08T22:24:55"
     },
     "score": 33,
     "simbolo": "★★",
@@ -59516,7 +59606,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:28"
+      "ultima_revision": "2026-12-08T22:24:56"
     },
     "score": 12,
     "simbolo": "★",
@@ -59693,7 +59783,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:29"
+      "ultima_revision": "2026-12-08T22:24:57"
     },
     "score": 23,
     "simbolo": "★",
@@ -59881,7 +59971,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:30"
+      "ultima_revision": "2026-12-08T22:24:58"
     },
     "score": 14,
     "simbolo": "★",
@@ -59928,7 +60018,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:30"
+      "ultima_revision": "2026-12-08T22:24:58"
     },
     "score": 50,
     "simbolo": "★★★",
@@ -59983,7 +60073,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:31"
+      "ultima_revision": "2026-12-08T22:24:59"
     },
     "score": 27,
     "simbolo": "★★",
@@ -60043,7 +60133,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:32"
+      "ultima_revision": "2026-12-08T22:25:00"
     },
     "score": 6,
     "simbolo": "★",
@@ -60143,7 +60233,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:32"
+      "ultima_revision": "2026-12-08T22:25:01"
     },
     "score": 19,
     "simbolo": "★",
@@ -60367,7 +60457,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:33"
+      "ultima_revision": "2026-12-08T22:25:02"
     },
     "score": 4,
     "simbolo": "★",
@@ -60470,7 +60560,7 @@
       "nos_presentamos": false,
       "resolucion": null,
       "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:34"
+      "ultima_revision": "2026-12-08T22:25:03"
     },
     "score": 55,
     "simbolo": "★★★",
@@ -60520,14 +60610,14 @@
     "organismo": "Ministerio de Economía y Finanzas (MEF)",
     "primera_deteccion": "2026-08-18T20:40:59",
     "resultado": {
-      "estado": "pendiente",
-      "fecha_resolucion": null,
+      "estado": "no_presentamos",
+      "fecha_resolucion": "20/10/2026",
       "ganamos": null,
-      "monto_total": null,
+      "monto_total": "$ 424.708,51",
       "nos_presentamos": false,
-      "resolucion": null,
-      "resolucion_nro": null,
-      "ultima_revision": "2026-12-08T00:29:34"
+      "resolucion": "Adjudicada parcialmente",
+      "resolucion_nro": "5679/2026",
+      "ultima_revision": "2026-12-08T22:25:04"
     },
     "score": 21,
     "simbolo": "★",
