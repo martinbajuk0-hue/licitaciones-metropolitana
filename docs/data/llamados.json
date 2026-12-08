@@ -1,4 +1,57 @@
 {
+  "016c4fda9902b28aa57aeeabf3a59822": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "marcas",
+      "materiales",
+      "pisos_flotantes"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Marca de mercado mencionada",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1389114.doc"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 11:25:11",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "016c4fda9902b28aa57aeeabf3a59822",
+    "informe": "informes/016c4fda9902b28aa57aeeabf3a59822.md",
+    "keyword": "código ya adjudicado: PISO FLOTANTE, ZOCALO PARA PISO FLOTANTE, MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T22:06:25",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Accesorios de instalación, Marca de mercado mencionada, Material mencionado (revisar contexto), Pisos flotantes/laminados. Menciona \"flotante\": «DIRECTA N°4103/2026 \"PISOS FLOTANTES\" OBJETO DEL»",
+    "score": 52,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 4103/2026",
+    "ultima_actualizacion": "2026-12-08T22:06:25",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389114",
+    "ya_adjudicados": [
+      "PISO FLOTANTE",
+      "ZOCALO PARA PISO FLOTANTE",
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "ZOCALO DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "REDUCTOR PARA PISO FLOTANTE",
+      "JUNTA PARA PISO FLOTANTE",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF"
+    ]
+  },
   "01aa518a95f41e800ed54468f568bcc4": {
     "cambio_detectado": false,
     "categorias": [],
@@ -14929,6 +14982,50 @@
       "CAMINERO DE PVC"
     ]
   },
+  "404434612035f5429381b392d511ab71": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1393360.pdf"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 13:55:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "404434612035f5429381b392d511ab71",
+    "informe": "informes/404434612035f5429381b392d511ab71.md",
+    "keyword": "memoria constructiva + pvc",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Defensa Nacional (MDN)",
+    "primera_deteccion": "2026-12-08T22:01:43",
+    "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"pvc\": «de mayor diámetro (30 cm), mediante un conducto de chapa, PVC o material técnicamente adecuado, que permita la conexión»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 34/2026",
+    "ultima_actualizacion": "2026-12-08T22:01:43",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393360",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC"
+    ]
+  },
   "4057c1076422ab34c00b71b514ef9399": {
     "cambio_detectado": false,
     "categorias": [],
@@ -26845,6 +26942,58 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390235",
     "ya_adjudicados": []
   },
+  "746a3ae43db2f94e6d8ca310672dbb5c": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1392909.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 14:25:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "746a3ae43db2f94e6d8ca310672dbb5c",
+    "informe": "informes/746a3ae43db2f94e6d8ca310672dbb5c.md",
+    "keyword": "cinta adhesiva doble faz",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T22:01:17",
+    "que_es": "Licitación de organismo no identificado — busca Alfombras, Material mencionado (revisar contexto), Pisos vinílicos, Variante/error ortográfico de un término del rubro. Menciona \"vinilica\": «60 50 CINTA DOBLE FAZ 12 MM (para sobres) SI 15 84 150 COLA VINILICA 250 ML SI 16 2606 200 CORRECTOR EN CINTA 12mm mínimo 9 mts»",
+    "score": 30,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 126/2026",
+    "ultima_actualizacion": "2026-12-08T22:01:17",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392909",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "LONA VINILICA",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "CAMINERO DE GOMA",
+      "BALDOSA VINILICA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE ACRILICO",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "747f9472138476a9e973593f7db6af00": {
     "cambio_detectado": false,
     "categorias": [],
@@ -28472,6 +28621,41 @@
       "CAMINERO DE PVC",
       "REPARACION DE PISO DE MADERA"
     ]
+  },
+  "7a757b59ed7ba8125a65d11a3b88efab": {
+    "cambio_detectado": false,
+    "categorias": [
+      "errores_comunes",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1393005.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": "2026-12-14",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 13:00:14",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "7a757b59ed7ba8125a65d11a3b88efab",
+    "informe": "informes/7a757b59ed7ba8125a65d11a3b88efab.md",
+    "keyword": "poliuretano + recubierta",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T22:05:58",
+    "que_es": "Licitación de organismo no identificado — busca Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro, apertura 2026-12-14. Menciona \"poliuretano\": «paldo y de altura de asiento Base: con ruedas, 5 rayos en poliuretano de alta resistencia o metálicas recubiertas o acero inox/c»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 28/2026",
+    "ultima_actualizacion": "2026-12-08T22:05:58",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393005",
+    "ya_adjudicados": []
   },
   "7a9beda3520d4af63748edacf492a2d7": {
     "cambio_detectado": false,
@@ -31267,6 +31451,50 @@
     "ultima_actualizacion": "2026-08-21T12:50:15",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1361622",
     "ya_adjudicados": []
+  },
+  "85554a050e902173f39e15af91cdc3dc": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios",
+      "errores_comunes",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1393218.rar"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 11:35:15",
+    "fecha_visita": null,
+    "fuente_match": "alerta total (mención directa, sin filtro de score)",
+    "id": "85554a050e902173f39e15af91cdc3dc",
+    "informe": "informes/85554a050e902173f39e15af91cdc3dc.md",
+    "keyword": "cancha",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-08T22:06:22",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Accesorios de instalación, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"zocalo\": «acion seccion de PPT de 20x20 a 40x40 un 1 4 0.3 T.4.2 Zocalo Ho.Ao. H. 15 cm sobre NPT glb 1 4 0.4 T.4.2 Modificaci»",
+    "score": 41,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 6639/2026",
+    "ultima_actualizacion": "2026-12-08T22:06:22",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393218",
+    "ya_adjudicados": [
+      "ZOCALO PARA PISO FLOTANTE",
+      "ZOCALO DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "ZOCALO MONOLITICO",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF"
+    ]
   },
   "85639af09f8c7de6d3d0a28a196c7ac7": {
     "cambio_detectado": false,
@@ -42017,6 +42245,48 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "arce-municipal:i507840": {
+    "cambio_detectado": true,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-04",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507840",
+    "informe": "informes/arce-municipal_i507840.md",
+    "keyword": "pvc + vinilo",
+    "nivel": 2,
+    "notificaciones": 2,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-08T22:12:24",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «ers troquelados (2500 de cada diseño). Material: vinilo (pvc adhesivo) para garantizar que tengan cierta duración y no l»",
+    "score": 41,
+    "simbolo": "★★",
+    "titulo": "Compra Directa D201960/2026",
+    "ultima_actualizacion": "2026-12-08T22:13:25",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507840",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "PAPEL VINILO",
+      "CAMINERO DE PVC",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "arce-municipal:i507969": {
     "cambio_detectado": false,
     "categorias": [
@@ -42254,6 +42524,35 @@
       "PANEL DE MADERA",
       "REPARACION DE PISO DE MADERA"
     ]
+  },
+  "b0fafc7eba43b69493a77c73f19a25b5": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1389621.docx"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 14:00:14",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "b0fafc7eba43b69493a77c73f19a25b5",
+    "informe": "informes/b0fafc7eba43b69493a77c73f19a25b5.md",
+    "keyword": "algodon + carpet + carpeta",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T22:01:41",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «DEPARTAMENTO GESTIÓN DE COMPRAS Y STOCK Juncal 1385 piso 4° | Teléfono 29173380 internos 6000-6001 e-mail: compras@ambiente.gub.uy Toda consulta deberá ser enviada a compras@ambiente.gub.uy con copia al contacto correspondiente. Las respuestas serán publicadas en el portal www.comprasestatales.gub.u…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 159/2026",
+    "ultima_actualizacion": "2026-12-08T22:01:41",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389621",
+    "ya_adjudicados": []
   },
   "b11b147241e640ea4d045fcc59c44d41": {
     "cambio_detectado": false,
@@ -48664,6 +48963,43 @@
       "PROTECTOR EN PVC PARA PISO FLOTANTE",
       "CAMINERO DE PVC"
     ]
+  },
+  "cefe4b4efb5537e25c050a6909e69163": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1385097.doc"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 13:30:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "cefe4b4efb5537e25c050a6909e69163",
+    "informe": "informes/cefe4b4efb5537e25c050a6909e69163.md",
+    "keyword": "pp + r11",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Defensa Nacional (MDN)",
+    "primera_deteccion": "2026-12-08T22:03:50",
+    "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Normativa/certificación mencionada. Menciona \"pp\": «provisoria de la Torre de | |paracaidismo del C.I.PP.OO.EE.E. | |CO»",
+    "score": 35,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 1596/2026",
+    "ultima_actualizacion": "2026-12-08T22:03:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385097",
+    "ya_adjudicados": []
   },
   "cf49817b0ee3cdf35ae11131cb0f7b6b": {
     "cambio_detectado": false,
@@ -58300,6 +58636,33 @@
       "BALDOSA VINILICA",
       "BALDOSA DE GOMA"
     ]
+  },
+  "f66275c0c23c17086bc23e1ffd03ae6d": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 08 Dec 2026 12:50:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "f66275c0c23c17086bc23e1ffd03ae6d",
+    "informe": "informes/f66275c0c23c17086bc23e1ffd03ae6d.md",
+    "keyword": "piso de madera",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T22:05:59",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Compra Directa 3519/2026 Artículos de limpieza para proveer a los centros oficiales dependientes de la Dirección dptal de Flores.»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 3519/2026",
+    "ultima_actualizacion": "2026-12-08T22:05:59",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392926",
+    "ya_adjudicados": []
   },
   "f674bcb2e6e3647b6e021a7504699622": {
     "cambio_detectado": false,
