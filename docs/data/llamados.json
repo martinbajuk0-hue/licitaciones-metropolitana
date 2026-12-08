@@ -10686,6 +10686,35 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "29efa2fdcad5b7757023dc505a8ba388": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1392970.PDF"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 07 Dec 2026 15:15:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "29efa2fdcad5b7757023dc505a8ba388",
+    "informe": "informes/29efa2fdcad5b7757023dc505a8ba388.md",
+    "keyword": "contenedor habitable",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "152121/2026",
+    "organismo": null,
+    "primera_deteccion": "2026-12-07T23:49:37",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Licitación Abreviada 152121/2026 Contratación de una empresa que proporcione personal para monitoreo y vigilancia en Planta Terminal del Este»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 152121/2026",
+    "ultima_actualizacion": "2026-12-07T23:49:37",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392970",
+    "ya_adjudicados": []
+  },
   "2a2eacbeb6d728debdb276a88b545dde": {
     "cambio_detectado": false,
     "categorias": [
@@ -18630,6 +18659,48 @@
       "CAMINERO DE ACRILICO"
     ]
   },
+  "52e5b2303735345a36a212e61a8bbba5": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1384201.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 07 Dec 2026 11:35:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "52e5b2303735345a36a212e61a8bbba5",
+    "informe": "informes/52e5b2303735345a36a212e61a8bbba5.md",
+    "keyword": "poliuretano + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "626/26",
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T00:08:45",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «SET CATETER PARA VÍA VENOSA CENTRAL DE POLIURETANO O DE PVC GRADO MEDICO, DE UN LUMEN CON PUNTA DISTAL MULTIFENESTRA»",
+    "score": 13,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 626/2026",
+    "ultima_actualizacion": "2026-12-08T00:08:45",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384201",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC"
+    ]
+  },
   "53066e068777a62e85ba1f55dc77748f": {
     "cambio_detectado": false,
     "categorias": [
@@ -19235,6 +19306,37 @@
     "ultima_actualizacion": "2026-09-29T16:24:11",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375626",
     "ya_adjudicados": []
+  },
+  "5554dbf61d5c15b41dc4fd91ef8526c6": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1392859.7z"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 07 Dec 2026 13:25:16",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "5554dbf61d5c15b41dc4fd91ef8526c6",
+    "informe": "informes/5554dbf61d5c15b41dc4fd91ef8526c6.md",
+    "keyword": "código ya adjudicado: REPARACION DE PAVIMENTO",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "104345/2026",
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T00:06:14",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Licitación Abreviada 104345/2026 Reparación de caminería interna de subestaciones de trasmisión»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 104345/2026",
+    "ultima_actualizacion": "2026-12-08T00:06:14",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392859",
+    "ya_adjudicados": [
+      "REPARACION DE PAVIMENTO"
+    ]
   },
   "556fb7bd4dd9fe393b79b655f4fce2ad": {
     "cambio_detectado": false,
@@ -27666,6 +27768,53 @@
     "ya_adjudicados": [
       "PERFIL U DE ALUMINIO",
       "VARILLA DE ALUMINIO"
+    ]
+  },
+  "79426ee87620e1cc28b44a85240b5bba": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1392937.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 07 Dec 2026 15:15:14",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "79426ee87620e1cc28b44a85240b5bba",
+    "informe": "informes/79426ee87620e1cc28b44a85240b5bba.md",
+    "keyword": "madera + pino + pvc",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ANEP - Administración Nacional de Educación Pública",
+    "primera_deteccion": "2026-12-07T23:47:35",
+    "que_es": "Licitación de ANEP - Administración Nacional de Educación Pública — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «946 11 42 CARTÓN GRIS 105 X 80 CM, 2 MM, 15 12 5 PLACA DE PVC ESPUMADO BLANCO, PVC expandido alta densidad, placas de 1,»",
+    "score": 33,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 215/2026",
+    "ultima_actualizacion": "2026-12-07T23:47:35",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392937",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "PERFIL U DE ALUMINIO",
+      "CAMINERO DE PVC",
+      "REPARACION DE PISO DE MADERA"
     ]
   },
   "797bba3ed28b1c83fbfbca0e04cde53d": {
@@ -37762,6 +37911,39 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "9db0a2ceb7377ffbda8920ab3bbf880b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1391327.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": "2026-12-10",
+    "fecha_publicacion": "Mon, 07 Dec 2026 10:55:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "9db0a2ceb7377ffbda8920ab3bbf880b",
+    "informe": "informes/9db0a2ceb7377ffbda8920ab3bbf880b.md",
+    "keyword": "ficha de seguridad",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T00:11:01",
+    "que_es": "Licitación de organismo no identificado — busca Normativa/certificación mencionada. Menciona \"ficha de seguridad\": «ona acreditada en R.U.P.E. con facultades para contratar. Ficha de seguridad, Habilitación funcional de empresa y Certificado de Regi»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 685/2026",
+    "ultima_actualizacion": "2026-12-08T00:11:01",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391327",
+    "ya_adjudicados": []
+  },
   "9e9a91017c550a13a0b82bcfe1ecec26": {
     "cambio_detectado": false,
     "categorias": [
@@ -39018,6 +39200,35 @@
     "titulo": "Licitación Abreviada 109263/2026",
     "ultima_actualizacion": "2026-08-21T12:27:20",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1364378",
+    "ya_adjudicados": []
+  },
+  "a4f4ae8a512a8fd35ce76ea152f15e51": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1392714.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 07 Dec 2026 10:30:17",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "a4f4ae8a512a8fd35ce76ea152f15e51",
+    "informe": "informes/a4f4ae8a512a8fd35ce76ea152f15e51.md",
+    "keyword": "goma + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-08T00:13:09",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «ANEXO A COMPRAS DIRECTAS SE SOLICITA SE CUMPLA CON LOS REQUISITOS QUE SE DETALLAN A CONTINUACIÓN:  SOLICITUD: Adquisición de materiales eléctricos  COTIZAR : Precio unitario (sin IVA) y Total (con IVA), modalidad plaza, en pesos uruguayos o dólares estadounidenses (USD).  FORMAS DE PAGO: 30 días…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 386/2026",
+    "ultima_actualizacion": "2026-12-08T00:13:09",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392714",
     "ya_adjudicados": []
   },
   "a53cda9be12f2811687255cd97559916": {
@@ -41744,6 +41955,45 @@
       "ZOCALO DE MADERA",
       "PANEL DE MADERA",
       "REPARACION DE PISO DE MADERA"
+    ]
+  },
+  "arce-municipal:i507969": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_flotantes",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-07",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507969",
+    "informe": "informes/arce-municipal_i507969.md",
+    "keyword": "mdf + reforma de oficina",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-08T00:20:04",
+    "que_es": "Licitación de Intendencia de Canelones — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos flotantes/laminados, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"mdf\": «talle de Suministros Precio 1 73193-0002 1 un ESCRITORIO DE MDF 1.20 x 0.60 x 0.74 M - conbinación de grises 2 cajones 2 73»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 2381/2026",
+    "ultima_actualizacion": "2026-12-08T00:20:04",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507969",
+    "ya_adjudicados": [
+      "ZOCALO EN MDF"
     ]
   },
   "b01bdcc16ebff2c607c0b578da05512d": {
