@@ -22575,6 +22575,50 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "6145ea938475320fa969a9a79e6d2361": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales",
+      "normativas",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Normativa/certificación mencionada",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1393990.zip"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 08:05:07",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "6145ea938475320fa969a9a79e6d2361",
+    "informe": "informes/6145ea938475320fa969a9a79e6d2361.md",
+    "keyword": "aluminio + iram + recubrimiento",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Soriano",
+    "primera_deteccion": "2026-12-12T03:49:46",
+    "que_es": "Licitación de Intendencia de Soriano — busca Material mencionado (revisar contexto), Normativa/certificación mencionada, Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"vinilo\": «confección de los carteles. Método de impresión / corte: Vinilo de corte de alta performance (cast/fundido) o vinilo transl»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Concurso de Precios 50/2026",
+    "ultima_actualizacion": "2026-12-12T03:49:46",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393990",
+    "ya_adjudicados": [
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO",
+      "PAPEL VINILO",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "614ebe738839eed976deb86ef3a5b4f0": {
     "cambio_detectado": false,
     "categorias": [
@@ -23506,6 +23550,53 @@
       "ZOCALO EN MDF"
     ]
   },
+  "645724ab12f82346cf26a2d1986363bd": {
+    "cambio_detectado": false,
+    "categorias": [
+      "decks_exterior",
+      "materiales",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Deck y exterior",
+      "Material mencionado (revisar contexto)",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1387970.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 12:15:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "645724ab12f82346cf26a2d1986363bd",
+    "informe": "informes/645724ab12f82346cf26a2d1986363bd.md",
+    "keyword": "cerámica + goma + paisajismo",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas",
+    "primera_deteccion": "2026-12-12T03:38:20",
+    "que_es": "Licitación de UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas — busca Deck y exterior, Material mencionado (revisar contexto), Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"solario\": «ios indicados en los planos anexos, las plantas ubicadas en solarios de salas de internación, terrazas — incluida la del piso 4»",
+    "score": 41,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 322027/2026",
+    "ultima_actualizacion": "2026-12-12T03:38:20",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387970",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "646d03927d04e47e39764e0cf7a59d62": {
     "cambio_detectado": false,
     "categorias": [
@@ -23940,6 +24031,39 @@
     "titulo": "Licitación Pública 15/2026",
     "ultima_actualizacion": "2026-09-03T23:13:24",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367521",
+    "ya_adjudicados": []
+  },
+  "6637c2d1010f3b2ccdb129b212478b04": {
+    "cambio_detectado": false,
+    "categorias": [
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1394395.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Fri, 11 Dec 2026 09:50:08",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "6637c2d1010f3b2ccdb129b212478b04",
+    "informe": "informes/6637c2d1010f3b2ccdb129b212478b04.md",
+    "keyword": "piso vinilico",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Soriano",
+    "primera_deteccion": "2026-12-12T03:25:04",
+    "que_es": "Licitación de Intendencia de Soriano — busca Normativa/certificación mencionada. Menciona \"ficha de seguridad\": «a experiencia en el uso anterior del producto, así como la ficha de seguridad y ficha técnica; c) La notificación de la adjudicación c»",
+    "score": 17,
+    "simbolo": "★",
+    "titulo": "Concurso de Precios 51/2026",
+    "ultima_actualizacion": "2026-12-12T03:25:04",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394395",
     "ya_adjudicados": []
   },
   "663e326a8b47f05a84aefd7cb042ef9b": {
@@ -35587,6 +35711,63 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371445",
     "ya_adjudicados": []
   },
+  "929593e0b7debea3899c86f91d4ec60d": {
+    "cambio_detectado": false,
+    "categorias": [
+      "errores_comunes",
+      "materiales",
+      "moquettes",
+      "pisos_madera",
+      "servicios",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Moquettes",
+      "Pisos de madera",
+      "Servicios",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1394229.pdf"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 12:45:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "929593e0b7debea3899c86f91d4ec60d",
+    "informe": "informes/929593e0b7debea3899c86f91d4ec60d.md",
+    "keyword": "pisos de madera",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-12T03:35:50",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Material mencionado (revisar contexto), Moquettes, Pisos de madera, Servicios, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pisos de madera\": «deterioros en cielorrasos. • Reparación y mantenimiento de pisos de madera y moquette. • Instalación y reparación de pisos. • Desarm»",
+    "score": 49,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 42/2026",
+    "ultima_actualizacion": "2026-12-12T03:35:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394229",
+    "ya_adjudicados": [
+      "MOQUETTE",
+      "RETIRO DE MOQUETTE",
+      "COLOCACION DE MOQUETTE",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO",
+      "REPARACION DE MOQUETTE",
+      "MANTENIMIENTO EDILICIO",
+      "LIMPIEZA DE MOQUETTE",
+      "REPARACION DE PISO DE MADERA",
+      "MOQUETTE / VERDE",
+      "colocación moquette"
+    ]
+  },
   "92eb4338a9fab7e174396e940ffa89ed": {
     "cambio_detectado": false,
     "categorias": [
@@ -36171,6 +36352,41 @@
       "ENTREPUERTA METALICA",
       "PLANCHA DE GOMA EVA"
     ]
+  },
+  "939bef3722854a18f861bc5270a8fe99": {
+    "cambio_detectado": false,
+    "categorias": [
+      "marcas",
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Marca de mercado mencionada",
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1393901.docx"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 16:15:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "939bef3722854a18f861bc5270a8fe99",
+    "informe": "informes/939bef3722854a18f861bc5270a8fe99.md",
+    "keyword": "iram + roca",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "54/2026",
+    "organismo": "Ministerio de Transporte y Obras Públicas (MTOP)",
+    "primera_deteccion": "2026-12-12T03:27:21",
+    "que_es": "Licitación de Ministerio de Transporte y Obras Públicas (MTOP) — busca Marca de mercado mencionada, Normativa/certificación mencionada. Menciona \"iram\": «ón AFE | 1000 | | Ensayo | Norma | Exigencia Elongación | IRAM-1687-2 | Determinación obligatoria. Índice de lajas | IRAM-»",
+    "score": 23,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 54/2026",
+    "ultima_actualizacion": "2026-12-12T03:27:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393901",
+    "ya_adjudicados": []
   },
   "93ae92a60cc2215cf66c68278f5d3b94": {
     "cambio_detectado": false,
@@ -38488,6 +38704,45 @@
     "ultima_actualizacion": "2026-12-08T00:11:01",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391327",
     "ya_adjudicados": []
+  },
+  "9e4953cffe5f964720c3698e40877a28": {
+    "cambio_detectado": false,
+    "categorias": [
+      "pisos_flotantes"
+    ],
+    "categorias_etiquetas": [
+      "Pisos flotantes/laminados"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1393961.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 09 Dec 2026 23:35:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "9e4953cffe5f964720c3698e40877a28",
+    "informe": "informes/9e4953cffe5f964720c3698e40877a28.md",
+    "keyword": "flotante + flotantes",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "OSE - Obras Sanitarias del Estado",
+    "primera_deteccion": "2026-12-12T03:49:51",
+    "que_es": "Licitación de OSE - Obras Sanitarias del Estado — busca Pisos flotantes/laminados. Menciona \"flotante\": «completa dentro de las lagunas, removiendo la vegetación y flotantes presentes en el pelo de agua, así como la vegetación arrai»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 90041/2026",
+    "ultima_actualizacion": "2026-12-12T03:49:51",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393961",
+    "ya_adjudicados": [
+      "PISO FLOTANTE",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "REDUCTOR PARA PISO FLOTANTE",
+      "JUNTA PARA PISO FLOTANTE"
+    ]
   },
   "9e9a91017c550a13a0b82bcfe1ecec26": {
     "cambio_detectado": false,
@@ -42727,6 +42982,33 @@
       "ZOCALO EN MDF"
     ]
   },
+  "arce-municipal:i508486": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-11",
+    "fecha_visita": null,
+    "fuente_match": "alerta total (mención directa, sin filtro de score)",
+    "id": "arce-municipal:i508486",
+    "informe": "informes/arce-municipal_i508486.md",
+    "keyword": "cancha",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-12T03:49:58",
+    "que_es": "Licitación de Intendencia de Canelones — busca ninguna coincidencia directa de categoría. Texto disponible: «FLORENCIO SANCHEZ 158 - CP 90000 - CANELONES - URUGUAY Tel: 1828 Int. 2300 Ofertas Hasta:16/12/26 HORA 12:00 DIRECCIÓN RECURSOS MATERIALES Doc Identidad: Dirección: Solicitamos cotización para los siguientes Items: - - Teléfono: Nombre Legal: Nombre Comercial: CD 2026 2422 Compra Directa INVITACIÓN…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 2422/2026",
+    "ultima_actualizacion": "2026-12-12T03:49:58",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508486",
+    "ya_adjudicados": []
+  },
   "b01bdcc16ebff2c607c0b578da05512d": {
     "cambio_detectado": false,
     "categorias": [
@@ -43314,6 +43596,52 @@
     "ultima_actualizacion": "2026-10-02T00:34:12",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1376517",
     "ya_adjudicados": []
+  },
+  "b27571c548d0a533c3903e447b19998e": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_goma"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos de goma"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1394485.rar"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Fri, 11 Dec 2026 15:20:13",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "b27571c548d0a533c3903e447b19998e",
+    "informe": "informes/b27571c548d0a533c3903e447b19998e.md",
+    "keyword": "caucho + caucho sintético + epdm",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "AFE - Administración de Ferrocarriles del Estado",
+    "primera_deteccion": "2026-12-12T03:12:37",
+    "que_es": "Licitación de AFE - Administración de Ferrocarriles del Estado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos de goma. Menciona \"epdm\": «MANGA FRENO AIRE COMPRIMIDO PARA CCMM DMU-Y1.pdf COMPUESTO: EPDM PRESION DE TRABAJO: 7 a 10 bar DUREZA: 6545 Shore \"A\" TEMP»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 448/2026",
+    "ultima_actualizacion": "2026-12-12T03:12:37",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394485",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
   },
   "b2d7fdede146c8498d20d17d3a35a019": {
     "cambio_detectado": false,
@@ -47632,6 +47960,60 @@
       "colocación moquette"
     ]
   },
+  "c599340689f50b8b59fee182efd70c48": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios",
+      "decks_exterior",
+      "materiales",
+      "paneles_revestimientos",
+      "pisos_madera",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación",
+      "Deck y exterior",
+      "Material mencionado (revisar contexto)",
+      "Paneles y revestimientos de pared",
+      "Pisos de madera",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1394112.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 10:45:16",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "c599340689f50b8b59fee182efd70c48",
+    "informe": "informes/c599340689f50b8b59fee182efd70c48.md",
+    "keyword": "madera maciza",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Defensa Nacional (MDN)",
+    "primera_deteccion": "2026-12-12T03:44:57",
+    "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Accesorios de instalación, Deck y exterior, Material mencionado (revisar contexto), Paneles y revestimientos de pared, Pisos de madera, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"madera maciza\": «de 5 a 7 cm, con pileta central, con mueble bajo mesada en madera maciza, fondo sin tapa, color blanco, con 2 puertas batientes con»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 33/2026",
+    "ultima_actualizacion": "2026-12-12T03:44:57",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394112",
+    "ya_adjudicados": [
+      "ZOCALO PARA PISO FLOTANTE",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "ZOCALO MONOLITICO",
+      "PERFIL U DE ALUMINIO",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF",
+      "REPARACION DE PISO DE MADERA"
+    ]
+  },
   "c66313fd67c8c49857e8509a9e4b52c9": {
     "cambio_detectado": false,
     "categorias": [
@@ -49194,6 +49576,37 @@
     "ultima_actualizacion": "2026-10-06T16:34:48",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1376868",
     "ya_adjudicados": []
+  },
+  "cd55e7033a86f54a6b1fe66e45a555c1": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1394310.doc"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 10 Dec 2026 15:05:11",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "cd55e7033a86f54a6b1fe66e45a555c1",
+    "informe": "informes/cd55e7033a86f54a6b1fe66e45a555c1.md",
+    "keyword": "código ya adjudicado: MANTENIMIENTO DE PAVIMENTO",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "27854/2026",
+    "organismo": null,
+    "primera_deteccion": "2026-12-12T03:31:33",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Licitación Abreviada 27854/2026 Reparación de 3.670m² de pavimentos de calzada en asfalto frío en la ciudad y los servicios satélites de Tacuarembó.»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 27854/2026",
+    "ultima_actualizacion": "2026-12-12T03:31:33",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394310",
+    "ya_adjudicados": [
+      "MANTENIMIENTO DE PAVIMENTO"
+    ]
   },
   "cdfd9934e2f3df17d73983d3029f3455": {
     "cambio_detectado": false,
