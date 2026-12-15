@@ -2205,6 +2205,46 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "0970c99ac74bf54ea24c8d13079acc8e": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_goma"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos de goma"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395047.doc"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 15:05:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "0970c99ac74bf54ea24c8d13079acc8e",
+    "informe": "informes/0970c99ac74bf54ea24c8d13079acc8e.md",
+    "keyword": "acero inoxidable + aluminio + epdm",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "OSE - Obras Sanitarias del Estado",
+    "primera_deteccion": "2026-12-15T07:30:21",
+    "que_es": "Licitación de OSE - Obras Sanitarias del Estado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos de goma. Menciona \"epdm\": «Acero Inoxidable AISI 304 / SS304. Asiento / Empaquetadura: EPDM resiliente apto para agua potable y efluentes. Acoplamient»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 89753/2026",
+    "ultima_actualizacion": "2026-12-15T07:30:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395047",
+    "ya_adjudicados": [
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO"
+    ]
+  },
   "09bde1ed4fce604a6b6da12dc92af99e": {
     "cambio_detectado": false,
     "categorias": [
@@ -8281,6 +8321,35 @@
       "REPARACION DE PISO DE MADERA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
+  },
+  "222c73c6af03a0c39f4d1eaf8f6ba9d1": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1394904.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 11:55:16",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "222c73c6af03a0c39f4d1eaf8f6ba9d1",
+    "informe": "informes/222c73c6af03a0c39f4d1eaf8f6ba9d1.md",
+    "keyword": "contenedor habitable",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-15T07:40:59",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Concurso de Precios 704551/2026 ADECUACIÓN CONTENEDORES CENTRO REGIONALES DE TRASMISIÓN CENTRO»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Concurso de Precios 704551/2026",
+    "ultima_actualizacion": "2026-12-15T07:40:59",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394904",
+    "ya_adjudicados": []
   },
   "225f34d0e6d32a313ac00a16319e9a0c": {
     "cambio_detectado": false,
@@ -28058,6 +28127,41 @@
       "colocación moquette"
     ]
   },
+  "769d65f44e697440d39cea1d90c420ea": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1394366.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 11:35:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "769d65f44e697440d39cea1d90c420ea",
+    "informe": "informes/769d65f44e697440d39cea1d90c420ea.md",
+    "keyword": "moldura + molduras + polipropileno",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-15T07:41:05",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Accesorios de instalación, Material mencionado (revisar contexto). Menciona \"moldura\": «nes de instalación, minimizando la afectación a los muros, molduras y demás elementos de la mampostería existente. Se ha pr»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 620/2026",
+    "ultima_actualizacion": "2026-12-15T07:41:05",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394366",
+    "ya_adjudicados": []
+  },
   "76f7fb33f3196d193831bfc4b4b32302": {
     "cambio_detectado": false,
     "categorias": [
@@ -36917,6 +37021,43 @@
       "PERFIL U DE ALUMINIO"
     ]
   },
+  "959b1b7dd16f6a11f0fde4db7ff904e2": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "normativas"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Normativa/certificación mencionada"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395113.doc"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 23:35:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "959b1b7dd16f6a11f0fde4db7ff904e2",
+    "informe": "informes/959b1b7dd16f6a11f0fde4db7ff904e2.md",
+    "keyword": "en iso",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "OSE - Obras Sanitarias del Estado",
+    "primera_deteccion": "2026-12-15T07:23:45",
+    "que_es": "Licitación de OSE - Obras Sanitarias del Estado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Normativa/certificación mencionada. Menciona \"geotextil\": «esente llamado tiene por objeto la adquisición de bolsas de Geotextil Drenante para la deshidratación de lodos generados en los p»",
+    "score": 35,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 90206/2026",
+    "ultima_actualizacion": "2026-12-15T07:23:45",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395113",
+    "ya_adjudicados": []
+  },
   "95b7aa904923c7dca4d155612d10706c": {
     "cambio_detectado": false,
     "categorias": [
@@ -43042,6 +43183,63 @@
       "ZOCALO EN MDF"
     ]
   },
+  "arce-municipal:i508445": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "errores_comunes",
+      "materiales",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i508445",
+    "informe": "informes/arce-municipal_i508445.md",
+    "keyword": "aluminio + cedro + ceramica",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Municipio de Las Piedras",
+    "primera_deteccion": "2026-12-15T07:46:45",
+    "que_es": "Licitación de Municipio de Las Piedras — busca Abreviatura técnica del rubro, Accesorios de instalación, Material mencionado (revisar contexto), Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «| 0.0 | 0.0 | 0.0 | 0.0 | 0.0 3.07 | COLOCAR BAJADA DE CAÑO PVC DIAM 160, según gráficos | UNIDAD | 0.0 | 0.0 | 0.0 | 0.0»",
+    "score": 45,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 2432/2026",
+    "ultima_actualizacion": "2026-12-15T07:46:45",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508445",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PISO MODULAR DE PVC",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "PERFIL U DE ALUMINIO",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF",
+      "CAMINERO DE PVC",
+      "REPARACION DE PISO DE MADERA"
+    ]
+  },
   "arce-municipal:i508486": {
     "cambio_detectado": false,
     "categorias": [],
@@ -44982,6 +45180,41 @@
       "PERFIL U DE ALUMINIO"
     ]
   },
+  "b60172ead71bc9a2a8698a99640dd744": {
+    "cambio_detectado": false,
+    "categorias": [
+      "contenedores_modulares",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Contenedores habitables, garitas y módulos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1391858.docx"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 08:40:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "b60172ead71bc9a2a8698a99640dd744",
+    "informe": "informes/b60172ead71bc9a2a8698a99640dd744.md",
+    "keyword": "baños químicos",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Transporte y Obras Públicas (MTOP)",
+    "primera_deteccion": "2026-12-15T07:45:45",
+    "que_es": "Licitación de Ministerio de Transporte y Obras Públicas (MTOP) — busca Contenedores habitables, garitas y módulos, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"baño químico\": «ataforma deberá permitir el apoyo completo de la base de un baño químico estándar y dejar el espacio libre necesario para la apertur»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 357/2026",
+    "ultima_actualizacion": "2026-12-15T07:45:45",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391858",
+    "ya_adjudicados": []
+  },
   "b6252a1b982f9204906218c9c124edea": {
     "cambio_detectado": false,
     "categorias": [
@@ -45192,6 +45425,62 @@
       "BALDOSA DE GOMA",
       "PLANCHA DE GOMA EVA",
       "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "b6ee68471213d8e3a4d6f61c023e3420": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "errores_comunes",
+      "materiales",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395100.pdf"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 18:35:07",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "b6ee68471213d8e3a4d6f61c023e3420",
+    "informe": "informes/b6ee68471213d8e3a4d6f61c023e3420.md",
+    "keyword": "código ya adjudicado: DISAN",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-15T07:23:47",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «(12652) Metal, con puntas recubiertas de PVC, longitud 170 mm aprox. Entrega en Polo Educativo Tecnológ»",
+    "score": 55,
+    "simbolo": "★★★",
+    "titulo": "Compra Directa 2026/2026",
+    "ultima_actualizacion": "2026-12-15T07:23:47",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395100",
+    "ya_adjudicados": [
+      "DISAN",
+      "ALFOMBRA DE PVC",
+      "ALFOMBRA DE GOMA",
+      "PISO MODULAR DE PVC",
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "PISO DE GOMA",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
       "GOMA NATURAL EN PLANCHA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
@@ -47821,6 +48110,39 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "c4492eb1f4ce3c7dbfaeed7ce7b966b4": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395006.docx"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 14:10:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "c4492eb1f4ce3c7dbfaeed7ce7b966b4",
+    "informe": "informes/c4492eb1f4ce3c7dbfaeed7ce7b966b4.md",
+    "keyword": "moldura + molduras",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Salud Pública (MSP)",
+    "primera_deteccion": "2026-12-15T07:30:31",
+    "que_es": "Licitación de Ministerio de Salud Pública (MSP) — busca Accesorios de instalación. Menciona \"moldura\": «esistente a golpes y facil limpieza,enteros sin calados,sin molduras y sin aristas internas,tapa revatible con pedal al uso de»",
+    "score": 21,
+    "simbolo": "★",
+    "titulo": "Compra Directa 21191/2026",
+    "ultima_actualizacion": "2026-12-15T07:30:31",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395006",
+    "ya_adjudicados": []
+  },
   "c4c4987f0f7c1b3b15fc04b6794f1a3f": {
     "cambio_detectado": false,
     "categorias": [
@@ -47961,6 +48283,41 @@
     "ya_adjudicados": [
       "GOMA DE LATEX 1.5 ESPESOR 3 MM"
     ]
+  },
+  "c545c1c883e0eafe4047700f258248d8": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1394760.odt"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 14 Dec 2026 09:55:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "c545c1c883e0eafe4047700f258248d8",
+    "informe": "informes/c545c1c883e0eafe4047700f258248d8.md",
+    "keyword": "polipropileno + pp",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-15T07:45:32",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto). Menciona \"polipropileno\": «es del Estado. ANEXO I ÍTEM ARTICULO CANTIDAD 1 BANDEJAS DE POLIPROPILENO DESCARTABLES Bandejas descartables aptas para el contacto d»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 370/2026",
+    "ultima_actualizacion": "2026-12-15T07:45:32",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394760",
+    "ya_adjudicados": []
   },
   "c59135f6b181b0fca9b359d279a669b0": {
     "cambio_detectado": false,
