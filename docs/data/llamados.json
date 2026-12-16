@@ -21652,6 +21652,39 @@
       "ENTREPUERTA METALICA"
     ]
   },
+  "5dc521f52c1cb27fb430be4c100129af": {
+    "cambio_detectado": false,
+    "categorias": [
+      "contenedores_modulares"
+    ],
+    "categorias_etiquetas": [
+      "Contenedores habitables, garitas y módulos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395895.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 15:05:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "5dc521f52c1cb27fb430be4c100129af",
+    "informe": "informes/5dc521f52c1cb27fb430be4c100129af.md",
+    "keyword": "baño químico",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "OSE - Obras Sanitarias del Estado",
+    "primera_deteccion": "2026-12-16T19:51:24",
+    "que_es": "Licitación de OSE - Obras Sanitarias del Estado — busca Contenedores habitables, garitas y módulos. Menciona \"baño químico\": «de 12 meses. 2- mantenimiento barométrico semanal de un baño químico fijo propiedad del Organismo ubicado en esta Unidad, por e»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 90299/2026",
+    "ultima_actualizacion": "2026-12-16T19:51:24",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395895",
+    "ya_adjudicados": []
+  },
   "5e1c7f865127a261b2441d31f0c55ff9": {
     "cambio_detectado": false,
     "categorias": [
@@ -27242,6 +27275,35 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1369493",
     "ya_adjudicados": []
   },
+  "72ff3cedc546f862debf7428cda08481": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1395690.PDF"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 11:30:17",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "72ff3cedc546f862debf7428cda08481",
+    "informe": "informes/72ff3cedc546f862debf7428cda08481.md",
+    "keyword": "contenedor habitable",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "152128/2026",
+    "organismo": null,
+    "primera_deteccion": "2026-12-16T20:17:43",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Licitación Abreviada 152128/2026 Empresa que realice el servicio de limpieza y carga de objetos en Muelle de Terminal Marítima Planta La Teja por el término de hasta 2 (dos) años»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 152128/2026",
+    "ultima_actualizacion": "2026-12-16T20:17:43",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395690",
+    "ya_adjudicados": []
+  },
   "7302a2988d2a8d7083be62738653b2a4": {
     "cambio_detectado": false,
     "categorias": [
@@ -28332,6 +28394,58 @@
     "ultima_actualizacion": "2026-09-11T23:09:26",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371225",
     "ya_adjudicados": []
+  },
+  "776fde8e029f5c58af3c6ce984710852": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "errores_comunes",
+      "materiales",
+      "pisos_flotantes",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1395860.pdf"
+    ],
+    "etiqueta_clasificacion": "Excelente",
+    "fecha_apertura": "2027-01-11",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 15:55:16",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "776fde8e029f5c58af3c6ce984710852",
+    "informe": "informes/776fde8e029f5c58af3c6ce984710852.md",
+    "keyword": "código ya adjudicado: ZOCALO DE MADERA",
+    "nivel": 5,
+    "notificaciones": 1,
+    "numero_licitacion": "192/2026",
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-16T19:49:20",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Abreviatura técnica del rubro, Accesorios de instalación, Material mencionado (revisar contexto), Pisos flotantes/laminados, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro, apertura 2027-01-11. Menciona \"mdf\": «L Cantonera para yeso Tamaño Estandar. 2 30 Unidad PLACA DE MDF CON RECUBRIMIENTO MELAMINICO Blanco - espesor 18 mm.Largo E»",
+    "score": 88,
+    "simbolo": "★★★★★",
+    "titulo": "Licitación Abreviada 192/2026",
+    "ultima_actualizacion": "2026-12-16T19:49:20",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395860",
+    "ya_adjudicados": [
+      "ZOCALO DE MADERA",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "ZOCALO MONOLITICO",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF",
+      "REPARACION DE PISO DE MADERA"
+    ]
   },
   "77e8b2dbd33467d1008fcdced56bd398": {
     "cambio_detectado": false,
@@ -34317,6 +34431,45 @@
       "GOMA NATURAL EN PLANCHA",
       "REPARACION DE PISO DE MADERA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "8c91180fd3e00b5911792894843a4171": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales",
+      "pisos_madera"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Pisos de madera"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395802.docx"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 13:00:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "8c91180fd3e00b5911792894843a4171",
+    "informe": "informes/8c91180fd3e00b5911792894843a4171.md",
+    "keyword": "madera maciza",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-16T20:06:26",
+    "que_es": "Licitación de organismo no identificado — busca Material mencionado (revisar contexto), Pisos de madera. Menciona \"madera maciza\": «RITORIO | Escritorio en L, silla giratoria, dos bibliotecas madera maciza. | 5 ROPA | | 20 LIBROS | 30 cajas aproximadamente | 470»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 291/2026",
+    "ultima_actualizacion": "2026-12-16T20:06:26",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395802",
+    "ya_adjudicados": [
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "REPARACION DE PISO DE MADERA"
     ]
   },
   "8cf8add029b529e685be000b16064c67": {
@@ -42088,6 +42241,44 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "ad1fd79b08f915c69cbcde34a6cfcce8": {
+    "cambio_detectado": false,
+    "categorias": [
+      "marcas",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Marca de mercado mencionada",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1395693.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 12:40:14",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "ad1fd79b08f915c69cbcde34a6cfcce8",
+    "informe": "informes/ad1fd79b08f915c69cbcde34a6cfcce8.md",
+    "keyword": "aluminio + interface",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "669/26",
+    "organismo": "Ministerio de Salud Pública (MSP)",
+    "primera_deteccion": "2026-12-16T20:08:43",
+    "que_es": "Licitación de Ministerio de Salud Pública (MSP) — busca Marca de mercado mencionada, Material mencionado (revisar contexto). Menciona \"aluminio\": «JARRA TÉRMICA PARA DERRETIR PARAFINA, DE ALUMINIO , COMPATIBLE PARA PROCESADOR DE TEJIDOS SLEE MTP. SUB ITEM»",
+    "score": 26,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 669/2026",
+    "ultima_actualizacion": "2026-12-16T20:08:43",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395693",
+    "ya_adjudicados": [
+      "VARILLA DE ALUMINIO",
+      "PERFIL U DE ALUMINIO"
+    ]
+  },
   "ad22a99b384596193dd63adfab48d833": {
     "cambio_detectado": false,
     "categorias": [
@@ -43418,6 +43609,89 @@
     "titulo": "Compra Directa 2422/2026",
     "ultima_actualizacion": "2026-12-12T03:49:58",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508486",
+    "ya_adjudicados": []
+  },
+  "arce-municipal:i508644": {
+    "cambio_detectado": true,
+    "categorias": [
+      "abreviaturas",
+      "errores_comunes",
+      "materiales",
+      "pisos_flotantes",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Pisos vinílicos",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-14",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i508644",
+    "informe": "informes/arce-municipal_i508644.md",
+    "keyword": "acero inoxidable + aglomerado + aluminio",
+    "nivel": 1,
+    "notificaciones": 2,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-16T20:24:47",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos flotantes/laminados, Pisos vinílicos, Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «m y 18 kg/m3 ) + barrera corta vapor + lambriz alveolar de PVC o similar (que no propaga la llama) espesor minimo 9mm. Par»",
+    "score": 15,
+    "simbolo": "★",
+    "titulo": "Compra Directa D200651/2026",
+    "ultima_actualizacion": "2026-12-16T20:25:23",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508644",
+    "ya_adjudicados": [
+      "VINILICO PARA PISO",
+      "CEMENTO PARA PISO VINILICO (ADHESIVO)",
+      "ALFOMBRA DE PVC",
+      "COLOCACION DE VINILICOS",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "PISO MODULAR DE PVC",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ALFOMBRA DE LANA",
+      "PERFIL U DE ALUMINIO",
+      "ZOCALO EN MDF",
+      "CAMINERO DE PVC",
+      "REPARACION DE PISO DE MADERA"
+    ]
+  },
+  "arce-municipal:i508975": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-16",
+    "fecha_visita": null,
+    "fuente_match": "alerta total (mención directa, sin filtro de score)",
+    "id": "arce-municipal:i508975",
+    "informe": "informes/arce-municipal_i508975.md",
+    "keyword": "cancha",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-16T20:25:19",
+    "que_es": "Licitación de Intendencia de Canelones — busca ninguna coincidencia directa de categoría. Texto disponible: «Compra Directa 2542/2026 Intendencia de Canelones — Muro de contención para cancha de Club San Luis, de 6 mts. de largo x 1.20 mt. de alto x 0,20 mt. ancho, con materiales incluidos.»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 2542/2026",
+    "ultima_actualizacion": "2026-12-16T20:25:19",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i508975",
     "ya_adjudicados": []
   },
   "b01bdcc16ebff2c607c0b578da05512d": {
@@ -50464,6 +50738,80 @@
     "ultima_actualizacion": "2026-12-08T22:03:50",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385097",
     "ya_adjudicados": []
+  },
+  "cf451c3805f626f4df9f590af2e3e83d": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "errores_comunes",
+      "materiales",
+      "pisos_flotantes",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Pisos vinílicos",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1395373.pdf"
+    ],
+    "etiqueta_clasificacion": "Buena",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 12:25:10",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "cf451c3805f626f4df9f590af2e3e83d",
+    "informe": "informes/cf451c3805f626f4df9f590af2e3e83d.md",
+    "keyword": "código ya adjudicado: MANTA BAJO PISO DE ESPUMA DE POLIETILENO, ZOCALO PARA PISO FLOTANTE, CEMENTO ADHESIVO PARA CERAMICA, PISO FLOTANTE",
+    "nivel": 4,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-16T20:09:00",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Abreviatura técnica del rubro, Accesorios de instalación, Material mencionado (revisar contexto), Pisos flotantes/laminados, Pisos vinílicos, Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «a termofusión medida: 20mm 4 20 65669 Caja de inspección de PVC sifonada medida: 20x20cm 3 21 7808 Interceptor de grasa de»",
+    "score": 70,
+    "simbolo": "★★★★",
+    "titulo": "Concurso de Precios 1/2026",
+    "ultima_actualizacion": "2026-12-16T20:09:00",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395373",
+    "ya_adjudicados": [
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "ZOCALO PARA PISO FLOTANTE",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "PISO FLOTANTE",
+      "ALFOMBRA DE PVC",
+      "ALFOMBRA DE GOMA",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "PISO MODULAR DE PVC",
+      "PISO DE GOMA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "ALFOMBRA DE LANA",
+      "REDUCTOR PARA PISO FLOTANTE",
+      "CAMINERO DE GOMA",
+      "PERFIL U DE ALUMINIO",
+      "JUNTA PARA PISO FLOTANTE",
+      "BALDOSA DE GOMA",
+      "COLOCACION DE ZOCALO",
+      "PLANCHA DE GOMA EVA",
+      "ZOCALO EN MDF",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
+      "CAMINERO DE ACRILICO",
+      "GOMA NATURAL EN PLANCHA",
+      "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
   },
   "cf49817b0ee3cdf35ae11131cb0f7b6b": {
     "cambio_detectado": false,
@@ -60777,6 +61125,52 @@
       "GOMA DE LATEX 1.5 ESPESOR 3 MM",
       "GOMA NATURAL EN PLANCHA",
       "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "f7e303ffa68b26fcdcaedd87986a7399": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Material mencionado (revisar contexto)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1395255.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 16 Dec 2026 11:30:09",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "f7e303ffa68b26fcdcaedd87986a7399",
+    "informe": "informes/f7e303ffa68b26fcdcaedd87986a7399.md",
+    "keyword": "carpet + carpeta + goma",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-16T20:19:48",
+    "que_es": "Licitación de organismo no identificado — busca Alfombras, Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «ITEM CODIGO ARCE ARTICULO CANTIDAD OBSERVACIONES 1 19 CARPETA CON ELÁSTICO AZUL 300 2 29 LIBRETÓN TIPO TRAVERS SÍN»",
+    "score": 26,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 123/2026",
+    "ultima_actualizacion": "2026-12-16T20:19:48",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395255",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
