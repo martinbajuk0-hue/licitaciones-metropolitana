@@ -2414,6 +2414,41 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "0a2935f29ec60a952bb66da6a3eeab29": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1395297.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 15 Dec 2026 11:20:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "0a2935f29ec60a952bb66da6a3eeab29",
+    "informe": "informes/0a2935f29ec60a952bb66da6a3eeab29.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Relaciones Exteriores (MRREE)",
+    "primera_deteccion": "2026-12-16T04:45:31",
+    "que_es": "Licitación de Ministerio de Relaciones Exteriores (MRREE) — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «r todos los folios que componen la misma engrampados y/o encarpetados. La copia deberá ser igual al original. En caso que la»",
+    "score": 28,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 109782/2026",
+    "ultima_actualizacion": "2026-12-16T04:45:31",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395297",
+    "ya_adjudicados": []
+  },
   "0a4a412b6637e1bc1041a8297834762b": {
     "cambio_detectado": false,
     "categorias": [
@@ -42878,6 +42913,44 @@
     "ultima_actualizacion": "2026-11-30T14:27:21",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507241",
     "ya_adjudicados": []
+  },
+  "arce-municipal:i507296": {
+    "cambio_detectado": true,
+    "categorias": [
+      "accesorios"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-11-30",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i507296",
+    "informe": "informes/arce-municipal_i507296.md",
+    "keyword": "zócalo + zócalos",
+    "nivel": 1,
+    "notificaciones": 2,
+    "numero_licitacion": "electrónico",
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-16T04:54:37",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Accesorios de instalación. Menciona \"zócalo\": «latorias. Artículo 2°. ELEMENTOS A LIMPIAR-SANITIZAR Pisos, zócalos, paredes, muros, techos, escaleras, columnas, mamparas, pu»",
+    "score": 1,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada A200269/2026",
+    "ultima_actualizacion": "2026-12-16T04:55:24",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i507296",
+    "ya_adjudicados": [
+      "ZOCALO PARA PISO FLOTANTE",
+      "ZOCALO DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "ZOCALO MONOLITICO",
+      "COLOCACION DE ZOCALO",
+      "ZOCALO EN MDF"
+    ]
   },
   "arce-municipal:i507530": {
     "cambio_detectado": false,
