@@ -6243,6 +6243,43 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "19f6897d9b168572cf85f09a387b9704": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes",
+      "marcas"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Marca de mercado mencionada",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1385764.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 17 Dec 2026 09:50:11",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "19f6897d9b168572cf85f09a387b9704",
+    "informe": "informes/19f6897d9b168572cf85f09a387b9704.md",
+    "keyword": "carpet + carpeta + interface",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Ambiente (MA)",
+    "primera_deteccion": "2026-12-17T16:25:50",
+    "que_es": "Licitación de Ministerio de Ambiente (MA) — busca Alfombras, Marca de mercado mencionada, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «se presentarán en formato dxf y pdf (en ambos formatos) en carpetas comprimidas (zip, 7z ó .rar) clasificadas por rubros. Lo»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Licitación Abreviada 9/2026",
+    "ultima_actualizacion": "2026-12-17T16:25:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385764",
+    "ya_adjudicados": []
+  },
   "19fcdcb27d83f715f54a69d14b7eeeba": {
     "cambio_detectado": false,
     "categorias": [
@@ -57386,6 +57423,47 @@
     "ya_adjudicados": [
       "VARILLA DE ALUMINIO",
       "PERFIL U DE ALUMINIO"
+    ]
+  },
+  "eaec3703ba5d5d41cbb2f22266e307e1": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_flotantes",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos flotantes/laminados",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1396206.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 17 Dec 2026 13:10:12",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "eaec3703ba5d5d41cbb2f22266e307e1",
+    "informe": "informes/eaec3703ba5d5d41cbb2f22266e307e1.md",
+    "keyword": "mdf + melamina",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Ganadería, Agricultura y Pesca (MGAP)",
+    "primera_deteccion": "2026-12-17T16:18:50",
+    "que_es": "Licitación de Ministerio de Ganadería, Agricultura y Pesca (MGAP) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos flotantes/laminados, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"mdf\": «o Artículo Especificaciones Cantidad 1 73193 Escritorio de MDF sin cajones Anexo I 16 2 57312 Mesa sala de reuniones Anex»",
+    "score": 43,
+    "simbolo": "★★",
+    "titulo": "PFI - Comparación de precios 62026/2026",
+    "ultima_actualizacion": "2026-12-17T16:18:50",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1396206",
+    "ya_adjudicados": [
+      "ZOCALO EN MDF"
     ]
   },
   "eb34b5e0f6f7e05de35621e1ba8fd950": {
