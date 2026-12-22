@@ -34000,6 +34000,41 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371734",
     "ya_adjudicados": []
   },
+  "8b3b4ae1b111f548d2cc3ac581ab962e": {
+    "cambio_detectado": false,
+    "categorias": [
+      "servicios"
+    ],
+    "categorias_etiquetas": [
+      "Servicios"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1397152.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 22 Dec 2026 10:40:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "8b3b4ae1b111f548d2cc3ac581ab962e",
+    "informe": "informes/8b3b4ae1b111f548d2cc3ac581ab962e.md",
+    "keyword": "capacitación técnica al personal",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "690/26",
+    "organismo": null,
+    "primera_deteccion": "2026-12-22T17:38:00",
+    "que_es": "Licitación de organismo no identificado — busca Servicios. Menciona \"capacitación técnica al personal\": «omendados para Stock: | USD / UYU E | Capacitación: Plan de capacitación técnica al personal de la D.N.S.FF.AA. | USD / UYU SUBTOTAL | PRECI…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 690/2026",
+    "ultima_actualizacion": "2026-12-22T17:38:00",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397152",
+    "ya_adjudicados": [
+      "instalación"
+    ]
+  },
   "8b3f297e4e8631ee8b26f0447c35e3f0": {
     "cambio_detectado": false,
     "categorias": [
@@ -40864,6 +40899,35 @@
       "ENTREPUERTA METALICA"
     ]
   },
+  "a54bb03650b2037c1ff3837c5327e9d5": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1397292.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 22 Dec 2026 13:25:08",
+    "fecha_visita": null,
+    "fuente_match": "alerta total (mención directa, sin filtro de score)",
+    "id": "a54bb03650b2037c1ff3837c5327e9d5",
+    "informe": "informes/a54bb03650b2037c1ff3837c5327e9d5.md",
+    "keyword": "cancha",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Durazno",
+    "primera_deteccion": "2026-12-22T17:28:35",
+    "que_es": "Licitación de Intendencia de Durazno — busca ninguna coincidencia directa de categoría. Texto disponible: «1 LLAMADO A EXPRESIONES DE INTERÉS Nº 24/2026 \"ESTACIONAMIENTO DE MOTOS PARA MOVIDA TROPICAL 2027” ENTREGA DE OFERTAS Y APERTURA: 29/12/2026- HORA 10:00 2 1. OBJETO: La Intendencia de Durazno llama a interesados en prestar servicio de “ESTACIONAMIENTO DE MOTOS PARA MOVIDA TROPICAL ” durante el desar…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Llamado a Expresiones de Interés 24/2026",
+    "ultima_actualizacion": "2026-12-22T17:28:35",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397292",
+    "ya_adjudicados": []
+  },
   "a574133306b02efc420faabcb5e7262c": {
     "cambio_detectado": false,
     "categorias": [
@@ -46682,6 +46746,35 @@
       "PROTECTOR EN PVC PARA PISO FLOTANTE",
       "CAMINERO DE PVC"
     ]
+  },
+  "b91991e88a3340e8ece41c911fee0ec6": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1397306.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 22 Dec 2026 13:40:08",
+    "fecha_visita": null,
+    "fuente_match": "alerta total (mención directa, sin filtro de score)",
+    "id": "b91991e88a3340e8ece41c911fee0ec6",
+    "informe": "informes/b91991e88a3340e8ece41c911fee0ec6.md",
+    "keyword": "cancha",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Durazno",
+    "primera_deteccion": "2026-12-22T17:28:32",
+    "que_es": "Licitación de Intendencia de Durazno — busca ninguna coincidencia directa de categoría. Texto disponible: «1 LLAMADO A EXPRESIONES DE INTERÉS Nº 25/2026 \"ESTACIONAMIENTO DE MOTOS PARA FESTIVAL NACIONAL DE FOLCLORE 2027” ENTREGA DE OFERTAS Y APERTURA: 29/12/2026- HORA 11:00 2 1- OBJETO: La Intendencia de Durazno llama a interesados en prestar servicio de “ESTACIONAMIENTO DE MOTOS PARA FESTIVAL NACIONAL DE…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Llamado a Expresiones de Interés 25/2026",
+    "ultima_actualizacion": "2026-12-22T17:28:32",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397306",
+    "ya_adjudicados": []
   },
   "b92176da5bc4b79ef761607460273802": {
     "cambio_detectado": false,
