@@ -25762,6 +25762,35 @@
       "CEMENTO DE CONTACTO"
     ]
   },
+  "6d00541a79363a79aad5b166ea2d3184": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1397397.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 23 Dec 2026 14:45:08",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "6d00541a79363a79aad5b166ea2d3184",
+    "informe": "informes/6d00541a79363a79aad5b166ea2d3184.md",
+    "keyword": "acero inoxidable + algodon + aluminio",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "UDELAR - Universidad de la República",
+    "primera_deteccion": "2026-12-24T01:30:37",
+    "que_es": "Licitación de UDELAR - Universidad de la República — busca ninguna coincidencia directa de categoría. Texto disponible: «Universidad de la República – Inciso 026 Oficinas Centrales – Unidad Ejecutora 01 División Suministros Avda. 18 de Julio 1968 – Planta baja Teléfono: 2400.12.13 interno 2272 E mail: compras@udelar.edu.uy CONCURSO DE PRECIOS Nº 22/2026 APERTURA: 19 de ENERO. Hora 11. ADQUISICIÓN DE HERRAMIENTAS 1.- O…»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Concurso de Precios 22/2026",
+    "ultima_actualizacion": "2026-12-24T01:30:37",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397397",
+    "ya_adjudicados": []
+  },
   "6d02988de4187d81062efeee54246044": {
     "cambio_detectado": false,
     "categorias": [
@@ -44204,6 +44233,75 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "arce-municipal:i509418": {
+    "cambio_detectado": true,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-21",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i509418",
+    "informe": "informes/arce-municipal_i509418.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 2,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-24T01:49:28",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «n cada grupo, haciendo clic al lado derecho en el ícono de carpeta resaltado es posible desplegar el contenido de ese grupo:»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa D203504/2026",
+    "ultima_actualizacion": "2026-12-24T01:50:10",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509418",
+    "ya_adjudicados": []
+  },
+  "arce-municipal:i509420": {
+    "cambio_detectado": true,
+    "categorias": [
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-21",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i509420",
+    "informe": "informes/arce-municipal_i509420.md",
+    "keyword": "vinilo + vinilos",
+    "nivel": 2,
+    "notificaciones": 2,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-24T01:48:56",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"vinilo\": «f Señalética Certi Exterior / Puerta y ventanales Material: Vinilo microperforado impreso Señalética · Certi Exterior / Ventan»",
+    "score": 29,
+    "simbolo": "★★",
+    "titulo": "Compra Directa D203385/2026",
+    "ultima_actualizacion": "2026-12-24T01:50:07",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i509420",
+    "ya_adjudicados": [
+      "PAPEL VINILO",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "b01bdcc16ebff2c607c0b578da05512d": {
     "cambio_detectado": false,
     "categorias": [
@@ -56000,6 +56098,63 @@
       "CEMENTO ADHESIVO PARA CERAMICA",
       "VARILLA DE ALUMINIO",
       "PERFIL U DE ALUMINIO"
+    ]
+  },
+  "e18295a6f6b59e5642a27a21df1844ce": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "errores_comunes",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1397572.doc"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 23 Dec 2026 13:05:10",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "e18295a6f6b59e5642a27a21df1844ce",
+    "informe": "informes/e18295a6f6b59e5642a27a21df1844ce.md",
+    "keyword": "acero inoxidable + aluminio + goma",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-24T01:37:08",
+    "que_es": "Licitación de organismo no identificado — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos, Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «| | |34 |11598 |Alicate cortatubo para PVC hasta 1|Unidad |2 | | | |5/8\"»",
+    "score": 24,
+    "simbolo": "★",
+    "titulo": "Compra Directa 6204/2026",
+    "ultima_actualizacion": "2026-12-24T01:37:08",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397572",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "ALFOMBRA DE GOMA",
+      "PISO MODULAR DE PVC",
+      "PISO DE GOMA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE GOMA",
+      "PERFIL U DE ALUMINIO",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
+      "GOMA NATURAL EN PLANCHA",
+      "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
   "e1b3621fcfa417851b6beeff3db9bfbf": {
