@@ -5283,6 +5283,48 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "15939c1882325e499589cbdeb853c944": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales",
+      "pisos_goma",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)",
+      "Pisos de goma",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398204.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 28 Dec 2026 12:55:15",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "15939c1882325e499589cbdeb853c944",
+    "informe": "informes/15939c1882325e499589cbdeb853c944.md",
+    "keyword": "pavimento de caucho",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Soriano",
+    "primera_deteccion": "2026-12-28T21:22:42",
+    "que_es": "Licitación de Intendencia de Soriano — busca Material mencionado (revisar contexto), Pisos de goma, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"pavimento de caucho\": «Soriano llama a CONCURSO DE PRECIOS para la adquisición de pavimento de caucho para Plazas Infantiles del departamento (600 mts cuadrados»",
+    "score": 41,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 52/2026",
+    "ultima_actualizacion": "2026-12-28T21:22:42",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398204",
+    "ya_adjudicados": [
+      "BALDOSA LISA",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "BALDOSA VINILICA",
+      "BALDOSA DE GOMA"
+    ]
+  },
   "161e5416579ae7e3652ec9303d93c81b": {
     "cambio_detectado": false,
     "categorias": [
@@ -6736,6 +6778,45 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385647",
     "ya_adjudicados": [
       "CEMENTO ADHESIVO PARA CERAMICA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "REPARACION DE PISO DE MADERA"
+    ]
+  },
+  "1cbfd3d8f7e6dbf1be6722d3b7d97958": {
+    "cambio_detectado": false,
+    "categorias": [
+      "accesorios",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Accesorios de instalación",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1398229.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 28 Dec 2026 14:15:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "1cbfd3d8f7e6dbf1be6722d3b7d97958",
+    "informe": "informes/1cbfd3d8f7e6dbf1be6722d3b7d97958.md",
+    "keyword": "madera + moldura",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-28T21:16:21",
+    "que_es": "Licitación de organismo no identificado — busca Accesorios de instalación, Material mencionado (revisar contexto). Menciona \"moldura\": «E CHAPA GALVANIZADA Perfil omega 1 cm x 2.6 m. 3 62033 22 MOLDURA DE ESPUMA PARA INTERIORES Moldura poliestireno recta. 0.»",
+    "score": 14,
+    "simbolo": "★",
+    "titulo": "Compra Directa 10388/2026",
+    "ultima_actualizacion": "2026-12-28T21:16:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398229",
+    "ya_adjudicados": [
       "ZOCALO DE MADERA",
       "PANEL DE MADERA",
       "REPARACION DE PISO DE MADERA"
@@ -10740,6 +10821,51 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1374489",
     "ya_adjudicados": [
       "MANTA BAJO PISO DE ESPUMA DE POLIETILENO"
+    ]
+  },
+  "293cc237dc7dea17234c0715904e04cf": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1349526.pdf"
+    ],
+    "etiqueta_clasificacion": "Dudosa",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 28 Dec 2026 16:15:10",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "293cc237dc7dea17234c0715904e04cf",
+    "informe": "informes/293cc237dc7dea17234c0715904e04cf.md",
+    "keyword": "código ya adjudicado: ESCUADRA DE METAL",
+    "nivel": 3,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio del Interior (MI)",
+    "primera_deteccion": "2026-12-28T20:43:26",
+    "que_es": "Licitación de Ministerio del Interior (MI) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «* Cuchara de albañil – ítems 22, 62, 66 y 102 * Fratacho de PVC – ítems 94 y 95 * Pincel – ítems 35, 72, 84, 88, 96, 105 *»",
+    "score": 54,
+    "simbolo": "★★★",
+    "titulo": "Concurso de Precios 78/2026",
+    "ultima_actualizacion": "2026-12-28T20:43:26",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1349526",
+    "ya_adjudicados": [
+      "ESCUADRA DE METAL",
+      "ALFOMBRA DE PVC",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ALFOMBRA DE LANA",
+      "CAMINERO DE PVC"
     ]
   },
   "29714cc5eeb036a88e89f61f0538f3d3": {
@@ -24741,6 +24867,41 @@
       "ZOCALO EN MDF",
       "REPARACION DE PISO DE MADERA"
     ]
+  },
+  "68030333fff3391dcb6f7ced780784de": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398227.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Mon, 28 Dec 2026 13:40:08",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "68030333fff3391dcb6f7ced780784de",
+    "informe": "informes/68030333fff3391dcb6f7ced780784de.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ANTEL - Administración Nacional de Telecomunicaciones",
+    "primera_deteccion": "2026-12-28T21:20:36",
+    "que_es": "Licitación de ANTEL - Administración Nacional de Telecomunicaciones — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «er todos los folios que componen la misma engrampados y/o encarpetados. La copia deberá ser igual al original. En caso que la»",
+    "score": 28,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109823/2026",
+    "ultima_actualizacion": "2026-12-28T21:20:36",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398227",
+    "ya_adjudicados": []
   },
   "682054d777ea6088c111da175855c0e0": {
     "cambio_detectado": false,
