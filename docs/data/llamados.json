@@ -28655,6 +28655,48 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383159",
     "ya_adjudicados": []
   },
+  "761ac78c809fc4865a48f20d0cf88df4": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1398233.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 29 Dec 2026 10:00:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "761ac78c809fc4865a48f20d0cf88df4",
+    "informe": "informes/761ac78c809fc4865a48f20d0cf88df4.md",
+    "keyword": "acero inoxidable + pvc",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Defensa Nacional (MDN)",
+    "primera_deteccion": "2026-12-29T18:03:36",
+    "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «ITEM DESCRIPCIÓN UNIDAD OBSERVACIÓN CANTIDAD 1 DUCTO U.U DE PVC TIPO MEDIA CAÑA COLOR GRIS 60MMX15MM (2MTS) 1 2 CAFÉ U.U MO»",
+    "score": 31,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 5031/2026",
+    "ultima_actualizacion": "2026-12-29T18:03:36",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398233",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC"
+    ]
+  },
   "763f29359f907a8dc9b8385fc4724a10": {
     "cambio_detectado": false,
     "categorias": [
@@ -60100,6 +60142,52 @@
     "ultima_actualizacion": "2026-08-21T12:56:15",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1360452",
     "ya_adjudicados": []
+  },
+  "f09d1b7fc7d2f81b0d806e0866e6beaa": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Material mencionado (revisar contexto)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398641.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": "2027-01-20",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 29 Dec 2026 13:45:11",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "f09d1b7fc7d2f81b0d806e0866e6beaa",
+    "informe": "informes/f09d1b7fc7d2f81b0d806e0866e6beaa.md",
+    "keyword": "carpet + carpeta + goma",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Intendencia de Montevideo",
+    "primera_deteccion": "2026-12-29T17:48:35",
+    "que_es": "Licitación de Intendencia de Montevideo — busca Alfombras, Material mencionado (revisar contexto), Variante/error ortográfico de un término del rubro, apertura 2027-01-20. Menciona \"carpet\": «ntación. Cada oferta deberá presentarse engrampada y/o encarpetada. La copia deberá ser igual al original. En caso que la»",
+    "score": 44,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109773/2026",
+    "ultima_actualizacion": "2026-12-29T17:48:35",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398641",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
   },
   "f0e10f46f089da8b76dff0ea225ff913": {
     "cambio_detectado": false,
