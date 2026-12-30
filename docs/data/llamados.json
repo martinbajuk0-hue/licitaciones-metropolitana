@@ -23777,6 +23777,35 @@
       "MANTENIMIENTO DE PAVIMENTO"
     ]
   },
+  "63606d1300babe28da411a9f15432c2d": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398687.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 29 Dec 2026 14:55:12",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "63606d1300babe28da411a9f15432c2d",
+    "informe": "informes/63606d1300babe28da411a9f15432c2d.md",
+    "keyword": "contenedor habitable",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "104357/2026",
+    "organismo": null,
+    "primera_deteccion": "2026-12-30T01:59:31",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Licitación Abreviada 104357/2026 Adecuación y ampliación de contenedor»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Licitación Abreviada 104357/2026",
+    "ultima_actualizacion": "2026-12-30T01:59:31",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398687",
+    "ya_adjudicados": []
+  },
   "63915b577fae3bd19307eab271233eca": {
     "cambio_detectado": false,
     "categorias": [
@@ -31306,6 +31335,99 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380852",
     "ya_adjudicados": []
   },
+  "804c72e439ba5669c7a51fa336a1c900": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "accesorios",
+      "alfombras",
+      "errores_comunes",
+      "felpudos",
+      "marcas",
+      "materiales",
+      "paneles_revestimientos",
+      "pisos_flotantes",
+      "pisos_goma",
+      "pisos_madera",
+      "pisos_vinilicos",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Accesorios de instalación",
+      "Alfombras",
+      "Felpudos y camineros",
+      "Marca de mercado mencionada",
+      "Material mencionado (revisar contexto)",
+      "Paneles y revestimientos de pared",
+      "Pisos de goma",
+      "Pisos de madera",
+      "Pisos flotantes/laminados",
+      "Pisos vinílicos",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1398757.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 29 Dec 2026 19:00:09",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "804c72e439ba5669c7a51fa336a1c900",
+    "informe": "informes/804c72e439ba5669c7a51fa336a1c900.md",
+    "keyword": "piso flotante",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "111.718",
+    "organismo": "UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas",
+    "primera_deteccion": "2026-12-30T01:47:05",
+    "que_es": "Licitación de UTE - Administración Nacional de Usinas y Trasmisiones Eléctricas — busca Abreviatura técnica del rubro, Accesorios de instalación, Alfombras, Felpudos y camineros, Marca de mercado mencionada, Material mencionado (revisar contexto), Paneles y revestimientos de pared, Pisos de goma, Pisos de madera, Pisos flotantes/laminados, Pisos vinílicos, Terminología genérica del pliego (revisar manualmente qué producto aplica), Variante/error ortográfico de un término del rubro. Menciona \"pvc\": «ventilación cada 10 m2 del sustrato existente. El caño de PVC perforado será amurado a la losa con material pobre en por»",
+    "score": 36,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 744026/2026",
+    "ultima_actualizacion": "2026-12-30T01:47:05",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398757",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO FLOTANTE",
+      "ALFOMBRA DE GOMA",
+      "BALDOSA LISA",
+      "CEMENTO ADHESIVO PARA PORCELANATO",
+      "ZOCALO PARA PISO FLOTANTE",
+      "PISO MODULAR DE PVC",
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "MANTA BAJO PISO DE ESPUMA DE POLIETILENO",
+      "PISO DE GOMA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "ZOCALO CONFORMADO PARA PISO VINILICO",
+      "VARILLA DE ALUMINIO",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "ZOCALO MONOLITICO",
+      "ALFOMBRA DE LANA",
+      "REDUCTOR PARA PISO FLOTANTE",
+      "BALDOSA VINILICA ALTO TRANSITO",
+      "CAMINERO DE GOMA",
+      "TAPAJUNTAS",
+      "PERFIL U DE ALUMINIO",
+      "BALDOSA VINILICA",
+      "JUNTA PARA PISO FLOTANTE",
+      "CAMINERO DE FIELTRO",
+      "BALDOSA DE GOMA",
+      "COLOCACION DE ZOCALO",
+      "PLANCHA DE GOMA EVA",
+      "ZOCALO EN MDF",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "CAMINERO DE PVC",
+      "CAMINERO DE ACRILICO",
+      "GOMA NATURAL EN PLANCHA",
+      "REPARACION DE PISO DE MADERA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "805bbe93e2e670a431c81b40796f2d02": {
     "cambio_detectado": false,
     "categorias": [
@@ -36136,6 +36258,44 @@
     "ultima_actualizacion": "2026-11-26T19:47:50",
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389881",
     "ya_adjudicados": []
+  },
+  "9073fcf17261b62b5d41f43c2d8fb32b": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1398552.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": "2027-01-05",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Tue, 29 Dec 2026 15:00:16",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "9073fcf17261b62b5d41f43c2d8fb32b",
+    "informe": "informes/9073fcf17261b62b5d41f43c2d8fb32b.md",
+    "keyword": "código ya adjudicado: CEMENTO ADHESIVO PARA CERAMICA",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "BPS - Banco de Previsión Social",
+    "primera_deteccion": "2026-12-30T01:57:29",
+    "que_es": "Licitación de BPS - Banco de Previsión Social — busca Material mencionado (revisar contexto), apertura 2027-01-05. Menciona \"acero inoxidable\": «NCA 5 56 TORNILLO: Tornillos Autoperforantes punta broca acero inoxidable calidad 304/316 medidas 1/8” X ½” 4000 57 Pilas Alcalina»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 569/2026",
+    "ultima_actualizacion": "2026-12-30T01:57:29",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398552",
+    "ya_adjudicados": [
+      "CEMENTO ADHESIVO PARA CERAMICA",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "REPARACION DE PISO DE MADERA"
+    ]
   },
   "909cc9993e2d40e533def89e65e7f831": {
     "cambio_detectado": false,
