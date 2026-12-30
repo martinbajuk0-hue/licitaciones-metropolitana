@@ -19948,6 +19948,43 @@
       "BALDOSA DE GOMA"
     ]
   },
+  "54bfe0ce1e9bef8b4c42af36750b9330": {
+    "cambio_detectado": false,
+    "categorias": [
+      "decks_exterior",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Deck y exterior",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1396497.zip"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 13:15:12",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "54bfe0ce1e9bef8b4c42af36750b9330",
+    "informe": "informes/54bfe0ce1e9bef8b4c42af36750b9330.md",
+    "keyword": "piso exterior",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "UDELAR - Universidad de la República",
+    "primera_deteccion": "2026-12-30T17:33:39",
+    "que_es": "Licitación de UDELAR - Universidad de la República — busca Deck y exterior, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"piso exterior\": «icina (1er Piso) 3 modelo GMV-Q400WM/E-X VRV 1 Oficina (1er Piso Exterior) 4 modelo GMV-Q400WM/E-X VRV 2 Sala A (1er Piso) 5 modelo G»",
+    "score": 19,
+    "simbolo": "★",
+    "titulo": "Compra Directa 100/2026",
+    "ultima_actualizacion": "2026-12-30T17:33:39",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1396497",
+    "ya_adjudicados": [
+      "MANTENIMIENTO EDILICIO"
+    ]
+  },
   "54d95f68057edd1dfe655bec915fc7e6": {
     "cambio_detectado": false,
     "categorias": [
@@ -32100,6 +32137,41 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385269",
     "ya_adjudicados": []
   },
+  "825a795dbf3b97f66bc6469fe921f4c0": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1399003.zip"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 13:50:12",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "825a795dbf3b97f66bc6469fe921f4c0",
+    "informe": "informes/825a795dbf3b97f66bc6469fe921f4c0.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "ANTEL - Administración Nacional de Telecomunicaciones",
+    "primera_deteccion": "2026-12-30T17:31:26",
+    "que_es": "Licitación de ANTEL - Administración Nacional de Telecomunicaciones — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «er todos los folios que componen la misma engrampados y/o encarpetados. La copia deberá ser igual al original. En caso que la»",
+    "score": 25,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109816/2026",
+    "ultima_actualizacion": "2026-12-30T17:31:26",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1399003",
+    "ya_adjudicados": []
+  },
   "82965b185465b2872199df6803e5b759": {
     "cambio_detectado": false,
     "categorias": [
@@ -43825,6 +43897,33 @@
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
   },
+  "aff6cc42b21eef3c1ea17236f2867d17": {
+    "cambio_detectado": false,
+    "categorias": [],
+    "categorias_etiquetas": [],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 10:30:11",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "aff6cc42b21eef3c1ea17236f2867d17",
+    "informe": "informes/aff6cc42b21eef3c1ea17236f2867d17.md",
+    "keyword": "madera + mdf",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-30T17:55:11",
+    "que_es": "Licitación de organismo no identificado — busca ninguna coincidencia directa de categoría. Texto disponible: «Compra Directa 21157/2026 Centro Portal Amarillo llama a Cd. Para la Adquisición de artículos varios.»",
+    "score": 0,
+    "simbolo": "★",
+    "titulo": "Compra Directa 21157/2026",
+    "ultima_actualizacion": "2026-12-30T17:55:11",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398836",
+    "ya_adjudicados": []
+  },
   "arce-municipal:i505834": {
     "cambio_detectado": false,
     "categorias": [
@@ -44747,6 +44846,43 @@
     "ya_adjudicados": [
       "PAPEL VINILO",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
+  "arce-municipal:i510108": {
+    "cambio_detectado": false,
+    "categorias": [
+      "decks_exterior",
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Deck y exterior",
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "2026-12-30",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "arce-municipal:i510108",
+    "informe": "informes/arce-municipal_i510108.md",
+    "keyword": "decks + madera",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": "CUADRILLA",
+    "organismo": "Intendencia de Canelones",
+    "primera_deteccion": "2026-12-30T18:05:59",
+    "que_es": "Licitación de Intendencia de Canelones — busca Deck y exterior, Material mencionado (revisar contexto). Menciona \"decks\": «ntervenciones manuales simples. f) Senderos y pasarelas Y O Decks Construcción y reparación de senderos, miradores, pér»",
+    "score": 3,
+    "simbolo": "★",
+    "titulo": "Compra Directa 2612/2026",
+    "ultima_actualizacion": "2026-12-30T18:05:59",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/i510108",
+    "ya_adjudicados": [
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "REPARACION DE PISO DE MADERA"
     ]
   },
   "b01bdcc16ebff2c607c0b578da05512d": {
@@ -48294,6 +48430,41 @@
       "REPARACION DE PISO DE MADERA",
       "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
     ]
+  },
+  "bcd13b5eab498a80fb0aac62c4b9f66f": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398847.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 10:35:12",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "bcd13b5eab498a80fb0aac62c4b9f66f",
+    "informe": "informes/bcd13b5eab498a80fb0aac62c4b9f66f.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Relaciones Exteriores (MRREE)",
+    "primera_deteccion": "2026-12-30T17:55:08",
+    "que_es": "Licitación de Ministerio de Relaciones Exteriores (MRREE) — busca Alfombras, Variante/error ortográfico de un término del rubro. Menciona \"carpet\": «timada. Cada oferta deberá presentarse engrampada y/o encarpetada. La copia deberá ser igual al original. En caso que la»",
+    "score": 33,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 109746/2026",
+    "ultima_actualizacion": "2026-12-30T17:55:08",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398847",
+    "ya_adjudicados": []
   },
   "bce455cf5c0f9ca9d7b4286ed4196ef6": {
     "cambio_detectado": false,
@@ -60590,6 +60761,41 @@
       "REPARACION DE PISO DE MADERA"
     ]
   },
+  "f161f7322492bcf5632a96f4d08ce3dd": {
+    "cambio_detectado": false,
+    "categorias": [
+      "alfombras",
+      "errores_comunes"
+    ],
+    "categorias_etiquetas": [
+      "Alfombras",
+      "Variante/error ortográfico de un término del rubro"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1398829.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": "2027-01-27",
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 10:00:15",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "f161f7322492bcf5632a96f4d08ce3dd",
+    "informe": "informes/f161f7322492bcf5632a96f4d08ce3dd.md",
+    "keyword": "carpet + carpeta",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": "16/2026",
+    "organismo": "Intendencia de Rocha",
+    "primera_deteccion": "2026-12-30T17:59:21",
+    "que_es": "Licitación de Intendencia de Rocha — busca Alfombras, Variante/error ortográfico de un término del rubro, apertura 2027-01-27. Menciona \"carpet\": «AND) m2 9.000 ,00 V 13 MEZCLA ASFALTICA PARA CARPETA DE RODADURA e=8 cm ton 5.672 ,00 VI 14 EJEC»",
+    "score": 37,
+    "simbolo": "★★",
+    "titulo": "Licitación Pública 16/2026",
+    "ultima_actualizacion": "2026-12-30T17:59:21",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398829",
+    "ya_adjudicados": []
+  },
   "f18d375feb05b6ae649e0f13f25f699c": {
     "cambio_detectado": false,
     "categorias": [
@@ -61859,6 +62065,39 @@
       "ZOCALO DE MADERA",
       "PANEL DE MADERA",
       "REPARACION DE PISO DE MADERA"
+    ]
+  },
+  "f582e47337c8570de3fa789433ec448d": {
+    "cambio_detectado": false,
+    "categorias": [
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 10:45:42",
+    "fecha_visita": null,
+    "fuente_match": "código de artículo ARCE (ya adjudicado)",
+    "id": "f582e47337c8570de3fa789433ec448d",
+    "informe": "informes/f582e47337c8570de3fa789433ec448d.md",
+    "keyword": "código ya adjudicado: CEMENTO ADHESIVO PARA CERAMICA",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": null,
+    "primera_deteccion": "2026-12-30T17:53:04",
+    "que_es": "Licitación de organismo no identificado — busca Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"materiales de construcción\": «Compra Directa 616/2026 Compra materiales de construcción pañol Sección Arquitectura»",
+    "score": 27,
+    "simbolo": "★★",
+    "titulo": "Compra Directa 616/2026",
+    "ultima_actualizacion": "2026-12-30T17:53:04",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398849",
+    "ya_adjudicados": [
+      "CEMENTO ADHESIVO PARA CERAMICA"
     ]
   },
   "f5879ba9dc62df1774fd78cc094be54e": {
