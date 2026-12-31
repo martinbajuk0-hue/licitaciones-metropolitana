@@ -41250,6 +41250,48 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373778",
     "ya_adjudicados": []
   },
+  "a46aacb90c5d8bcdf21df9c1eee125d3": {
+    "cambio_detectado": false,
+    "categorias": [
+      "materiales"
+    ],
+    "categorias_etiquetas": [
+      "Material mencionado (revisar contexto)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pedido_1392464.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 15:05:11",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "a46aacb90c5d8bcdf21df9c1eee125d3",
+    "informe": "informes/a46aacb90c5d8bcdf21df9c1eee125d3.md",
+    "keyword": "goma + pino + pvc",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio de Defensa Nacional (MDN)",
+    "primera_deteccion": "2026-12-31T18:15:27",
+    "que_es": "Licitación de Ministerio de Defensa Nacional (MDN) — busca Material mencionado (revisar contexto). Menciona \"goma\": «21 cable u.u 1 22 cable u.u 1 de 2mm por 4 terminales bajo goma 100 mts. bajo goma 4mm por 4. terminales 300 mts»",
+    "score": 7,
+    "simbolo": "★",
+    "titulo": "Compra Directa 5029/2026",
+    "ultima_actualizacion": "2026-12-31T18:15:27",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392464",
+    "ya_adjudicados": [
+      "ALFOMBRA DE GOMA",
+      "PISO DE GOMA",
+      "CAMINERO DE GOMA",
+      "BALDOSA DE GOMA",
+      "PLANCHA DE GOMA EVA",
+      "GOMA DE LATEX 1.5 ESPESOR 3 MM",
+      "GOMA NATURAL EN PLANCHA",
+      "piso de goma o vinilo en rollo de 1,5 mm, de espesor.-"
+    ]
+  },
   "a4a223f7dd88703901e986c44fd498e6": {
     "cambio_detectado": false,
     "categorias": [
@@ -57286,6 +57328,41 @@
     "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1364193",
     "ya_adjudicados": []
   },
+  "e31742afeeee9d57db0ec02d5e9253f9": {
+    "cambio_detectado": false,
+    "categorias": [
+      "normativas",
+      "terminologia_pliegos"
+    ],
+    "categorias_etiquetas": [
+      "Normativa/certificación mencionada",
+      "Terminología genérica del pliego (revisar manualmente qué producto aplica)"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1387351.pdf"
+    ],
+    "etiqueta_clasificacion": "No presentarse",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Wed, 30 Dec 2026 15:00:16",
+    "fecha_visita": null,
+    "fuente_match": "pliego (PDF/Word/Excel)",
+    "id": "e31742afeeee9d57db0ec02d5e9253f9",
+    "informe": "informes/e31742afeeee9d57db0ec02d5e9253f9.md",
+    "keyword": "certificado de calidad",
+    "nivel": 1,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio del Interior (MI)",
+    "primera_deteccion": "2026-12-31T18:19:34",
+    "que_es": "Licitación de Ministerio del Interior (MI) — busca Normativa/certificación mencionada, Terminología genérica del pliego (revisar manualmente qué producto aplica). Menciona \"memoria constructiva\": «mientos descriptivos que se detallan en el presente pliego, Memoria Constructiva y Descriptiva y plano No será necesaria la presentación de»",
+    "score": 7,
+    "simbolo": "★",
+    "titulo": "Concurso de Precios 117/2026",
+    "ultima_actualizacion": "2026-12-31T18:19:34",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387351",
+    "ya_adjudicados": []
+  },
   "e3a99b2309f6e355a1c1ec7f3b583009": {
     "cambio_detectado": false,
     "categorias": [],
@@ -64000,6 +64077,51 @@
       "CAMINERO DE FIELTRO",
       "CAMINERO DE PVC",
       "CAMINERO DE ACRILICO"
+    ]
+  },
+  "fd749ded9e26c99353ac72abfe5b19c7": {
+    "cambio_detectado": false,
+    "categorias": [
+      "abreviaturas",
+      "materiales",
+      "pisos_vinilicos"
+    ],
+    "categorias_etiquetas": [
+      "Abreviatura técnica del rubro",
+      "Material mencionado (revisar contexto)",
+      "Pisos vinílicos"
+    ],
+    "documentos": [
+      "http://www.comprasestatales.gub.uy/Pliegos/pliego_1386218.pdf"
+    ],
+    "etiqueta_clasificacion": "Poco conveniente",
+    "fecha_apertura": null,
+    "fecha_consultas": null,
+    "fecha_publicacion": "Thu, 31 Dec 2026 11:35:10",
+    "fecha_visita": null,
+    "fuente_match": "título/descripción/ítems",
+    "id": "fd749ded9e26c99353ac72abfe5b19c7",
+    "informe": "informes/fd749ded9e26c99353ac72abfe5b19c7.md",
+    "keyword": "madera + pvc",
+    "nivel": 2,
+    "notificaciones": 1,
+    "numero_licitacion": null,
+    "organismo": "Ministerio del Interior (MI)",
+    "primera_deteccion": "2026-12-31T17:46:30",
+    "que_es": "Licitación de Ministerio del Interior (MI) — busca Abreviatura técnica del rubro, Material mencionado (revisar contexto), Pisos vinílicos. Menciona \"pvc\": «istro y/o adecuación de cortinas de enrollar de madera o PVC ubicadas en sectores o dependencias de Secretaria” MINISTE»",
+    "score": 31,
+    "simbolo": "★★",
+    "titulo": "Concurso de Precios 114/2026",
+    "ultima_actualizacion": "2026-12-31T17:46:30",
+    "url_ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386218",
+    "ya_adjudicados": [
+      "ALFOMBRA DE PVC",
+      "PISO MODULAR DE PVC",
+      "ZOCALO DE MADERA",
+      "PANEL DE MADERA",
+      "PROTECTOR EN PVC PARA PISO FLOTANTE",
+      "CAMINERO DE PVC",
+      "REPARACION DE PISO DE MADERA"
     ]
   },
   "fd7a85d1a861a0b3898f56abc052d3d8": {
